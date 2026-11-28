@@ -4,7 +4,16 @@ seo_title: "GIS Mapping & Automation Services | ZQM Computing"
 description: "GIS subcontracting, QGIS map series, spatial ETL and Web GIS for consulting and operations teams. Inspect example deliverables and scope one project."
 ---
 
-Get a defined GIS task from source data to a reviewable handoff. ZQM Computing provides **GIS mapping services and subcontracted exhibit production** for consulting and engineering teams, alongside GIS workflow automation, spatial data QA and Web GIS development.
+<!-- markdownlint-disable MD033 -->
+<div class="hero">
+  <div class="hero-text">
+    <p>Get a defined GIS task from source data to a reviewable handoff. ZQM Computing provides <strong>GIS mapping services and subcontracted exhibit production</strong> for consulting and engineering teams, alongside GIS workflow automation, spatial data QA and Web GIS development.</p>
+  </div>
+  <div class="hero-media">
+    <img src="/img/computing-hero.webp" alt="Dr. Z, a white-haired scientist in a lab coat, unrolling a topographic quest map on a workbench surrounded by maps, a compass and a globe" width="1200" height="800" loading="lazy">
+  </div>
+</div>
+<!-- markdownlint-enable MD033 -->
 
 Based in New Smyrna Beach, Florida. Project geography, remote delivery and client-specific requirements are reviewed when the work is scoped.
 
