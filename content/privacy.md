@@ -8,7 +8,7 @@ breadcrumb: true
 
 ## What this site collects
 
-**Waitlist email addresses.** New game notification signups are paused; these pages do not collect new waitlist addresses. Addresses submitted through an earlier waitlist may remain in the existing Cloudflare database for the originally selected game. No launch email or automated notification service is currently promised. The addresses are not sold, shared, or added to unrelated lists. You can request removal below.
+**Waitlist email addresses.** New game notification signups are open. If you join the waitlist for a game, your email address is stored in the Lab's Cloudflare database for that game so we can email you when it launches. The addresses are not sold, shared, or added to unrelated lists. You can request removal below.
 
 **Emails you send us.** If you email the Lab at [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com), we keep your message so we can answer it and coordinate your event.
 

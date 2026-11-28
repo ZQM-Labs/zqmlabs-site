@@ -17,4 +17,6 @@ Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) offer
 
 ## Waitlist for the next edition
 
-Kits for the next edition aren't on sale yet. To join the waitlist, email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Wisp%20waitlist%20-%20next%20edition) with the kit format you are interested in.
+Kits for the next edition aren't on sale yet. Join the waitlist and we'll email you when they launch.
+
+{{< waitlist game="snowflake-secret" source="demo" >}}
