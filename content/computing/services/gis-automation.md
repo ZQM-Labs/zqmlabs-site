@@ -5,6 +5,22 @@ description: "Scope a GIS workflow audit or spatial ETL pilot for recurring clea
 service_type: "GIS workflow automation and spatial ETL"
 breadcrumb_title: "GIS workflow automation"
 lastmod: 2026-11-21
+faq:
+  - q: "What GIS work is worth automating?"
+    a: >-
+      If the same clicks happen every week, or across dozens of files, or
+      for every project, automate it. If it is a one-off, do not. The test
+      is repetition: repeat frequency, file count, and project count.
+  - q: "How much does a GIS automation pilot cost?"
+    a: >-
+      Automation pilots start from $3,000. The pilot proves the workflow on
+      a small slice before a larger program of $25,000+. Every engagement is
+      priced after review.
+  - q: "What tools do you use to automate GIS work?"
+    a: >-
+      Python + GeoPandas/QGIS/ArcGIS Pro, chosen around the agreed inputs
+      and output. The work is applied modeling and workflow automation, not
+      standalone machine learning.
 ---
 
 ## Start with the GIS task your team repeats
@@ -86,6 +102,31 @@ Input identity: SHA-256 `c6ec806a…1a2a4`. Tooling: Python 3.12 standard librar
 Read the full rendered report: [qa_report.html](/computing/demonstrators/qa-report/qa_report) — a complete standalone document, inline styles, no external dependencies. Run it yourself: [qa_report.py](/computing/demonstrators/qa-report/qa_report.py) (download; it reads the GeoPackage above).
 
 These are computed checks against a public-data sample, not customer results or proof of a complete production integration. They demonstrate traceable checks, not a measured percentage improvement or labor saving.
+
+## Is your GIS work worth automating?
+
+<details>
+<summary>What GIS work is worth automating?</summary>
+
+If the same clicks happen every week, or across dozens of files, or for every project — automate it. If it is a one-off,
+do not.
+
+</details>
+
+<details>
+<summary>How much does a GIS automation pilot cost?</summary>
+
+Automation pilots start from $3,000. The pilot proves the workflow on a small slice before a larger program of $25,000+.
+Every engagement is priced after review.
+
+</details>
+
+<details>
+<summary>What tools do you use to automate GIS work?</summary>
+
+Python + GeoPandas/QGIS/ArcGIS Pro, chosen around the agreed inputs and output.
+
+</details>
 
 ## Scope, price and delivery decisions
 

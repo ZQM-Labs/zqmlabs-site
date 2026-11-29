@@ -11,6 +11,15 @@ faq:
     a: "An adult per team is the rule for groups with children — the adult holds the phone, reads the puzzles, and keeps the team together. Youth groups need their own adult leaders; the Lab supplies the game, not the supervision. See the youth-group guide for the full picture."
   - q: "What happens if it rains?"
     a: "Florida showers pass. A multi-day event window lets teams pick a dry moment, and the Lab will extend a window if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one weather plan that fails."
+  - q: "What can families play outdoors without screens?"
+    a: >-
+      A location quest. The printed kit carries the story and the puzzles,
+      one phone holds the route for the adults — no app, no accounts, no
+      screens in kids' hands. Family Night is $49.
+  - q: "Do kids need their own phones?"
+    a: >-
+      No. One phone per team, held by the adult. The adult reads the puzzles
+      and keeps the team together; the kids solve them.
 ---
 
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
@@ -24,7 +33,7 @@ Parenting blogs list dozens of outdoor games. Most of them are a ball and a vagu
 One household, one evening, one phone. A six-stop quest around your neighborhood or a local park: the kids solve the puzzles, the adults hold the phone and keep the team moving. The Cozy level is built for young children — no scares, no hard puzzles, just the story.
 
 - **Group size:** one household, four to eight players.
-- **Kit:** Family Night, $49 — or $25 with code FAMILY25 at checkout.
+- **Kit:** Family Night, $49.
 - **Setup:** about an hour — print the signs, hand out the team code, start.
 
 ### Neighborhood
@@ -51,6 +60,12 @@ A class, a grade, or a whole school on a field-trip day. Teams of four to eight 
 - **Kit:** Community, $199, or contact the Lab for a school event.
 - **Setup:** about an hour, plus the route and permissions agreed with the Lab and the school beforehand.
 
+## A screen-free family game night
+
+A real outdoor game the whole family plays together — not another screen. The printed kit carries the story
+and the puzzles; one phone holds the route for the adults. No app, no accounts, no screens in kids' hands.
+Family Night is $49 for one household, one evening, one phone.
+
 ## Safety and accessibility planning
 
 Outdoor games fail on safety when nobody planned for it. Plan for these before the day, not on it:
@@ -72,7 +87,7 @@ Florida weather is a planning input, not a surprise:
 
 ## Which tier fits
 
-- **One household:** Family Night, $49 — or $25 with code FAMILY25 at checkout.
+- **One household:** Family Night, $49.
 - **A neighborhood or community event:** Community, $199.
 - **A fundraiser:** Community, $199, with the fundraiser split (families pay $15, your community keeps $5 of every sale).
 - **A school event:** Community, $199, or [contact the Lab](/contact/) for a school booking.
@@ -80,3 +95,48 @@ Florida weather is a planning input, not a surprise:
 ## Try the demo first
 
 Every guide on this site ends the same way, because it is the honest way to choose: play the [free browser demo](/games/hunt-for-wisps/) first. Six stops, four comfort levels, no app, no account. Then look at the [tiers](/tiers/) and [flat-fee pricing](/pricing/) and pick the kit that fits your group.
+
+## Questions about family and community games
+
+<details>
+<summary>What ages can play a location quest?</summary>
+
+All of them, on the same quest. Four comfort levels (Cozy, Spooky, After Dark, Overdrive) let children and
+adults play together — a family with young kids plays Cozy, the same route at a harder level for older
+players. Teams are four to eight people, one phone per team.
+
+</details>
+
+<details>
+<summary>How much supervision do kids need?</summary>
+
+An adult per team is the rule for groups with children — the adult holds the phone, reads the puzzles, and
+keeps the team together. Youth groups need their own adult leaders; the Lab supplies the game, not the
+supervision. See the youth-group guide for the full picture.
+
+</details>
+
+<details>
+<summary>What happens if it rains?</summary>
+
+Florida showers pass. A multi-day event window lets teams pick a dry moment, and the Lab will extend a window
+if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one
+weather plan that fails.
+
+</details>
+
+<details>
+<summary>What can families play outdoors without screens?</summary>
+
+A location quest. The printed kit carries the story and the puzzles, one phone holds the route for the adults
+— no app, no accounts, no screens in kids' hands. Family Night is $49.
+
+</details>
+
+<details>
+<summary>Do kids need their own phones?</summary>
+
+No. One phone per team, held by the adult. The adult reads the puzzles and keeps the team together; the kids
+solve them.
+
+</details>

@@ -1,7 +1,45 @@
 ---
 title: "Pricing — flat fees for your quest"
 description: "Host a ZQM Labs location quest: Family Night $49, Community $199, Office Team $349, Office Event $499. One-time flat fees, no subscriptions. Buy your kit — checkout is live."
+faq:
+  - q: "How much does a scavenger hunt cost?"
+    a: >-
+      One flat price per kit, not per person: Family Night $49, Community
+      $199, Office Team $349, Office Event $499. Your kit is ready to use as
+      soon as you check out — no per-player fees, no app to install, just a
+      printed kit and a phone. Try the free browser demo before you buy.
+  - q: "Are there per-player fees?"
+    a: >-
+      No. Every kit is one flat fee for the whole group, however many players
+      take part. A 20-person office group pays $349 flat for Office Team,
+      compared with $500–$1,000+ at per-person competitors.
 ---
+
+## How much does a scavenger hunt cost?
+
+One flat price per kit, not per person: Family Night $49, Community $199, Office Team $349, Office Event $499.
+Your kit is ready to use as soon as you check out — no per-player fees, no app to install, just a printed kit
+and a phone. A 20-person office group pays $349 flat, compared with $500–$1,000+ at per-person competitors.
+Try the [free browser demo](/games/hunt-for-wisps/play/?demo=1) before you buy.
+
+## Questions about scavenger hunt costs
+
+<details>
+<summary>How much does a scavenger hunt cost?</summary>
+
+One flat price per kit, not per person: Family Night $49, Community $199, Office Team $349, Office Event $499.
+Your kit is ready to use as soon as you check out — no per-player fees, no app to install, just a printed kit
+and a phone. Try the [free browser demo](/games/hunt-for-wisps/play/?demo=1) before you buy.
+
+</details>
+
+<details>
+<summary>Are there per-player fees?</summary>
+
+No. Every kit is one flat fee for the whole group, however many players take part. A 20-person office group
+pays $349 flat for Office Team, compared with $500–$1,000+ at per-person competitors.
+
+</details>
 
 ## How much does an office scavenger hunt cost?
 
