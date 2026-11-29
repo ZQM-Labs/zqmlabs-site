@@ -6,7 +6,7 @@ description: "How to run a ZQM Labs scavenger hunt as a PTA, HOA, or community f
 breadcrumb: true
 howto:
   name: "How to run a scavenger hunt fundraiser"
-  description: "Run a ZQM Labs Community kit as a fundraiser: families pay $15, and your community keeps $5 of every sale."
+  description: "Coordinate a Community kit fundraiser with the Lab: families pay $15, and your community keeps $5 of every sale."
   steps:
     - name: "Agree the terms with the Lab"
       text: >-
@@ -37,7 +37,7 @@ howto:
 
 ## How the fundraiser model works
 
-Run a ZQM Labs Community kit as a fundraiser. The published split is simple: **families pay $15, and your community keeps $5 of every sale**. You set the price above $15 if you like — the split is fixed, the upside is yours.
+A Community kit can anchor a fundraiser. The published split is simple: **families pay $15, and your community keeps $5 of every sale**. You set the price above $15 if you like — coordinate the current terms with the Lab first.
 
 The kit itself is the [Community tier — $199 flat](/tiers/), for unlimited families. Fundraising arrangements are available for qualifying events; **coordinate the current terms with the Lab before promoting a fundraiser**, so the split, the settlement, and your event window are all agreed in writing first.
 

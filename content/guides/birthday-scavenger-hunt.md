@@ -6,7 +6,7 @@ description: "A complete guide to planning a birthday scavenger hunt: choosing t
 breadcrumb: true
 faq:
   - q: "How much does a birthday scavenger hunt cost?"
-    a: "Family Night is $49 flat for one household — use code FAMILY25 at checkout for $24 off, so you play for $25. That is the whole kit: six stops, puzzles, hints, and the printable signs. You print the signs yourself (7 pages; card stock recommended)."
+    a: "Family Night is $49 flat for one household. That is the whole kit: six stops, puzzles, hints, and the printable signs. You print the signs yourself (7 pages; card stock recommended)."
   - q: "How long does setup take?"
     a: "About an hour. Print the signs, place them, hand out the team codes, and start. The route itself is yours to choose — a yard, a block, a park you have permission for — and the Lab's organizer guide walks through it."
   - q: "What ages does a quest suit?"
@@ -52,7 +52,7 @@ howto:
 
 A birthday scavenger hunt is a location quest with a birthday at the end of it: teams follow a trail of stops, solve a puzzle at each one, and finish together — ideally where the cake is. Start with the [free browser demo](/games/hunt-for-wisps/play/?demo=1) and play it yourself first. It is the same game, in your browser, and ten minutes with the demo answers every question a description cannot: how hard the puzzles are, how the hints work, and whether your birthday player will love it.
 
-The quest is **Family Night — $49** for one household, one quest. Use code **FAMILY25** at checkout for $24 off — play for $25. That is the whole kit: six stops, puzzles, three hints at every stop, printable QR signs, team access codes, a one-page organizer guide, and printable finisher badges. You print the signs yourself (7 pages; card stock recommended).
+The quest is **Family Night — $49** for one household, one quest. That is the whole kit: six stops, puzzles, three hints at every stop, printable QR signs, team access codes, a one-page organizer guide, and printable finisher badges. You print the signs yourself (7 pages; card stock recommended).
 
 ## Group size and ages
 
@@ -71,7 +71,7 @@ The quest is **Family Night — $49** for one household, one quest. Use code **F
 
 ## Setup in about an hour
 
-1. **Buy the kit.** Family Night is usable on checkout; the kit arrives by email.
+1. **Buy the kit.** Family Night is $49 for one household.
 2. **Print the signs.** 7 pages; card stock recommended. Print the finisher badges too.
 3. **Place the signs.** Six stops, in your yard, on your block, or in a park you have permission for. Get permission first — a park or a shared space needs its owner's permission before you print signs.
 4. **Hand out team codes.** One phone per team. Show the first team how the demo works, then let them go.
