@@ -4,6 +4,33 @@ seo_title: "Scavenger Hunt Fundraiser Guide for PTAs, HOAs & Community Groups â€
 h1: "Run a scavenger hunt fundraiser for your community"
 description: "How to run a ZQM Labs scavenger hunt as a PTA, HOA, or community fundraiser: the published $15 / $5 split, a worked example, a promotion checklist, and the pitfalls to plan around."
 breadcrumb: true
+howto:
+  name: "How to run a scavenger hunt fundraiser"
+  description: "Run a ZQM Labs Community kit as a fundraiser: families pay $15, and your community keeps $5 of every sale."
+  steps:
+    - name: "Agree the terms with the Lab"
+      text: >-
+        Confirm the split, the settlement, your event window, and who handles
+        money, in writing with the Lab, before a single flyer goes out. The
+        Community kit is $199 flat for unlimited families.
+    - name: "Work the numbers"
+      text: >-
+        At $15 per family with $5 kept by your community, 40 families collect
+        $600 and keep $200, the point where the community's share covers the
+        $199 kit. Confirm the exact settlement with the Lab before you promote
+        a payout figure.
+    - name: "Promote with the checklist"
+      text: >-
+        Pick a weekend window, name the cause, use the channels you already
+        have, link the free browser demo so families can try a quest before
+        they pay, set a sign-up deadline, plan a shared finish, and thank
+        people in public afterwards.
+    - name: "Plan around the pitfalls"
+      text: >-
+        Confirm permissions for parks, school grounds or shared spaces before
+        you print signs. Plan for weather with a multi-day window, check
+        step-free access and supervision, and never advertise a route, date,
+        payout or feature the Lab has not confirmed.
 ---
 
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)

@@ -20,6 +20,45 @@ faq:
       No. ZQM Labs quests run in a phone browser — no app to install, one
       phone per team.
 breadcrumb: true
+howto:
+  name: "How to host your first scavenger hunt"
+  description: "Start with the experience, then decide whether you need to become a host."
+  steps:
+    - name: "See how a quest feels"
+      text: >-
+        Open the Wisp's Lost Lanterns browser demo to explore the story and
+        puzzle mechanics. The demo's fictional stops are not permission to
+        install signs or send groups to a private location.
+    - name: "Study a real six-stop content example"
+      text: >-
+        Download the Wisp's Warm-Up free sample, a public six-stop JSON file
+        with stories, puzzles, hint ladders and fallbacks, and follow the
+        first-quest writing tutorial to validate the pack and prepare a
+        QR-sign configuration.
+    - name: "Decide what kind of host you are"
+      text: >-
+        Confirm supervision, venue rights, age suitability and an accessible
+        route for a school or museum; safe cooperative starts for staff or
+        friends; sources, permissions and community review for a city or
+        visitor group. Every kit needs six permitted stops, verified puzzles,
+        a matching player and QR setup, and a documented field test.
+    - name: "Plan an office team-building scavenger hunt"
+      text: >-
+        Choose a cooperative six-stop puzzle walk rather than a timed race,
+        with one permitted venue, agreed team sizes, accessible alternatives,
+        checked boundaries and crossings, no live-location sharing, and a test
+        walk on supported phones.
+    - name: "How do I know the pack is ready?"
+      text: >-
+        Review the pack and validator result, the physical route and signage,
+        screen-reader and mobile usability, camera and GPS permission denial,
+        offline recovery, weather and safe crossings, and record exact
+        versions and observed outcomes.
+    - name: "Explore a custom event with ZQM Labs"
+      text: >-
+        Send an organizer inquiry with your purpose, venue and city,
+        approximate teams, proposed dates, and supervision and accessibility
+        needs. A conversation is not a confirmed booking.
 ---
 
 <!-- markdownlint-disable MD013 MD033 -->
