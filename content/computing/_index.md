@@ -64,6 +64,12 @@ Screening is **not** a certified survey, engineering opinion, regulatory determi
 
 [Send a Web GIS brief](/computing/inquiry/#web-gis)
 
+### [GIS overflow and QA for in-house teams](/computing/services/gis-overflow/)
+
+**When your GIS team is at capacity and the figure list cannot wait.** Overflow production, secondary QA/QC, GIS architecture and solution design, and custom workflow automation — one defined task at a time, priced as a fixed fee after review.
+
+[Send an overflow brief](/computing/inquiry/)
+
 ## How we work
 
 1. **Send the task.** Share a short, non-sensitive brief with your output, available formats, deadline and reviewer. ZQM Computing is a one-person practice: Alex Zelenski takes on one defined task at a time, and scope, start date and availability are agreed in writing before work begins.

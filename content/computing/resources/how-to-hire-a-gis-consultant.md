@@ -101,7 +101,7 @@ Any one of these is a reason to keep looking.
 
 Send a brief through the [inquiry page](/computing/inquiry/) with the task, the inputs you already have,
 and the deliverable you need. The first reply comes within one business day, and the fixed fee is agreed
-after review — before any work starts.
+after review — before any work starts. For an example of the production work, see [environmental GIS production and preliminary screening](/computing/services/environmental-screening/).
 
 ## Questions about hiring a GIS consultant
 
