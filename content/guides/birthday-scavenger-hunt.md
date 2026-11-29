@@ -11,6 +11,39 @@ faq:
     a: "About an hour. Print the signs, place them, hand out the team codes, and start. The route itself is yours to choose — a yard, a block, a park you have permission for — and the Lab's organizer guide walks through it."
   - q: "What ages does a quest suit?"
     a: "The four comfort levels (Cozy, Spooky, After Dark, Overdrive) let the same quest fit younger players and older ones. Cozy is the level for a children's birthday. Tell the Lab your players' ages if you coordinate a local quest, so the level is set right for them."
+howto:
+  name: "How to run a birthday scavenger hunt"
+  description: "A location quest with a birthday at the end of it: teams follow a trail of stops, solve a puzzle at each one, and finish together where the cake is."
+  steps:
+    - name: "Choosing the quest"
+      text: >-
+        Play the free browser demo yourself first. Ten minutes with it
+        answers how hard the puzzles are, how the hints work, and whether
+        your birthday player will love it. The Family Night kit is $49 for
+        one household, one quest: six stops, puzzles, three hints at every
+        stop, printable QR signs, team access codes, a one-page organizer
+        guide, and finisher badges.
+    - name: "Group size and ages"
+      text: >-
+        One household of up to about 10 players fits Family Night. Split
+        into two teams of four to five with one phone per team. Younger
+        players under 10 play on Cozy with an adult on each team, and the
+        four comfort levels let mixed ages share the same quest.
+    - name: "Timing"
+      text: >-
+        Plan about an hour to ninety minutes for six stops, including the
+        finish, and about an hour of setup before guests arrive. Late
+        afternoon works best in Florida. End where the food is.
+    - name: "Setup in about an hour"
+      text: >-
+        Buy the kit, print the signs and finisher badges, place the six
+        signs where you have permission, hand out the team codes, and stand
+        at the last stop with the cake.
+    - name: "Weather and accessibility"
+      text: >-
+        Have a rain date in mind before you announce it, and keep the signs
+        dry until play starts. Check the route for step-free access, shade,
+        seating and distance, and put an adult with young teams.
 ---
 
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
