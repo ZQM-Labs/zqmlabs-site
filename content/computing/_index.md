@@ -2,6 +2,25 @@
 title: "ZQM Computing — GIS Services"
 seo_title: "GIS Mapping & Automation Services | ZQM Computing"
 description: "GIS subcontracting, QGIS map series, spatial ETL and Web GIS for consulting and operations teams. Inspect example deliverables and scope one project."
+faq:
+  - q: "How much does a custom map cost?"
+    a: >-
+      The $500 First Figure Set is the trial: three report-ready figures for
+      one site, with the full $500 credited toward Production within 30 days,
+      a 50% deposit ($250), a 3-day turnaround, and rush at $750 for next
+      business day. Small scoped tasks start from $250, and typical
+      engagements run $1,000–$1,500. Every engagement is priced after review.
+  - q: "What do I get in a First Figure Set?"
+    a: >-
+      Three report-ready figures for one site: print-ready PDFs plus a
+      GeoPackage and a QGIS project, a signed source register, and one
+      revision round. Delivery is three days from the agreed scope and
+      receipt of all inputs.
+  - q: "Is a $20 online map the same thing?"
+    a: >-
+      No. A decision-ready figure with a QC pass is not the same product as
+      a cheap unreviewed map. The First Figure Set is built to your figure
+      list and style, with a signed source register and a revision round.
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -89,6 +108,34 @@ The $500 is credited in full toward a Production package on the same project wit
 This is figure production for your team's review, not outsourced professional signoff. It does not include an EP signature, Phase I authorship, survey or boundary work, a PE stamp, legal advice, or flood modeling. Work begins with an agreed scope, a 50% deposit ($250) to book, and the balance on delivery. Payment by check (payable to Alex Zelenski) or cash.
 
 [Send a figure-set brief](/computing/inquiry/#map-production) to start.
+
+## Questions about custom map costs
+
+<!-- markdownlint-disable MD033 -->
+<details>
+<summary>How much does a custom map cost?</summary>
+
+The $500 First Figure Set above is the trial — see the full terms in the section above. Small scoped tasks start from $250,
+and typical engagements run $1,000–$1,500. Every engagement is priced after review.
+
+</details>
+
+<details>
+<summary>What do I get in a First Figure Set?</summary>
+
+Three report-ready figures for one site, as described in the section above: print-ready PDFs plus a GeoPackage and a QGIS
+project, a signed source register, and one revision round, delivered in three days from the agreed scope and receipt of all
+inputs.
+
+</details>
+
+<details>
+<summary>Is a $20 online map the same thing?</summary>
+
+No. A decision-ready figure with a QC pass is not the same product as a cheap unreviewed map.
+
+</details>
+<!-- markdownlint-enable MD033 -->
 
 ## Environmental mapping resources
 

@@ -11,8 +11,20 @@ faq:
     a: "An indoor escape room does not care about rain. An outdoor game needs a plan: a multi-day event window lets teams pick a dry moment, and the Lab will extend a window if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one weather plan that fails."
   - q: "Which costs more?"
     a: "It depends on the group. Indoor escape rooms are usually priced per person, which adds up fast for a large team. A ZQM Labs quest is a flat fee — Family Night $49, Community $199, Office Team $349, Office Event $499 — with no per-player charges, so the price does not grow with the headcount."
+  - q: "Which is better for a large group?"
+    a: >-
+      A location quest. Teams of four to eight play the same route in
+      parallel, so a whole company or community can play at once — flat $349
+      for Office Team or $499 for Office Event, no per-player charge, no
+      six-to-eight-person cap. An escape room suits a small team that wants
+      one intense hour indoors.
+  - q: "Do players need to install an app for a location quest?"
+    a: >-
+      No. A location quest runs in a phone browser — no app to install, one
+      phone per team.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
 
 ## Two formats, one idea
@@ -52,6 +64,7 @@ There is a third shape worth knowing about, because it fixes the group-size prob
 | Weather | Immune | The whole game | Needs a plan (see below) |
 | Accessibility | One contained room | Depends on the terrain | Agreed per event with the Lab |
 | Setup for players | None | None | About an hour + coordination |
+| No app | Varies by venue | Varies | No app — phone browser, one phone per team |
 | Cost shape | Usually per person | Per team or per person | Flat fee, no per-player charges |
 | Best for | Small teams, bad weather | Puzzle lovers, one team | Whole groups, families, teams |
 
@@ -78,3 +91,48 @@ Florida weather is a planning input, not a surprise. A multi-day event window le
 ## Try one before you decide
 
 Play the [free browser demo](/games/hunt-for-wisps/) first: six stops, four comfort levels, no app, no account. Then look at the [tiers](/tiers/) and [flat-fee pricing](/pricing/) and pick the format that fits your group — even if the honest answer is a room.
+
+## Questions about hunts vs. escape rooms
+
+<details>
+<summary>How many people can play an outdoor escape game?</summary>
+
+One small team at a time for most outdoor escape formats — the puzzles are built for a group crowded around
+one problem. A location quest scales further: teams of four to eight play the same route in parallel, so a
+whole company or community can play at once.
+
+</details>
+
+<details>
+<summary>What if it rains on the day?</summary>
+
+An indoor escape room does not care about rain. An outdoor game needs a plan: a multi-day event window lets
+teams pick a dry moment, and the Lab will extend a window if a real storm wipes out the weekend — ask, don't
+assume. A single fixed date with no flexibility is the one weather plan that fails.
+
+</details>
+
+<details>
+<summary>Which costs more?</summary>
+
+It depends on the group. Indoor escape rooms are usually priced per person, which adds up fast for a large
+team. A ZQM Labs quest is a flat fee — Family Night $49, Community $199, Office Team $349, Office Event
+$499 — with no per-player charges, so the price does not grow with the headcount.
+
+</details>
+
+<details>
+<summary>Which is better for a large group?</summary>
+
+A location quest. Teams of four to eight play the same route in parallel, so a whole company or community can
+play at once — flat $349 for Office Team or $499 for Office Event, no per-player charge, no six-to-eight-person
+cap. An escape room suits a small team that wants one intense hour indoors.
+
+</details>
+
+<details>
+<summary>Do players need to install an app for a location quest?</summary>
+
+No. A location quest runs in a phone browser — no app to install, one phone per team.
+
+</details>

@@ -35,6 +35,11 @@ faq:
       It was ZQM Labs' Halloween 2026 scavenger hunt. Wisp the will-o'-the-wisp
       has lost six glow lanterns, and teams follow clues and solve puzzles to
       recover them. Try the free browser demo at zqmlabs.com/games/hunt-for-wisps/play/?demo=1.
+  - q: "How many stops does a game have?"
+    a: >-
+      Exactly 6 stops on one route — a complete game, not a list to assemble.
+      The kit includes the ready-made six-stop story, printed signs, team
+      access, and organizer guidance.
   - q: "What does a kit include?"
     a: >-
       The current offer describes printable signs, team access, the
@@ -79,6 +84,12 @@ faq:
       The current Wisp's Lost Lanterns page lists Family Night at $49,
       Community at $199, and Office Team / Office Event at $349 / $499. These are the current tiers; paid kit checkout is live — see the hosting tiers page to buy. Confirm any future price and availability with the Lab, and coordinate with the Lab
       before announcing your event.
+  - q: "How much does a scavenger hunt cost?"
+    a: >-
+      One flat price per kit, not per person: Family Night $49, Community
+      $199, Office Team $349, Office Event $499. Your kit is ready to use as
+      soon as you check out — no per-player fees, no app to install. Try the
+      free browser demo before you buy.
   - q: "Who chooses the route and venue?"
     a: >-
       For an in-person event, organizers must confirm a suitable venue and
@@ -97,6 +108,12 @@ faq:
       For Wisp's Lost Lanterns hosting inquiries, email zqmcomputing@gmail.com
       with your group or organization, location, and dates. For other games,
       use the contact or feedback method listed on that game's page.
+  - q: "How much does a GIS consultant cost?"
+    a: >-
+      A fixed fee after review — small tasks from $250, typical engagements
+      $1,000–$1,500. ZQM Computing does not publish an hourly rate; every
+      engagement is priced as a fixed fee after review. See the GIS
+      consultant cost guide for the full published menu.
 ---
 
 <!-- markdownlint-disable MD013 MD033 -->
@@ -139,6 +156,14 @@ Do not assume features such as global leaderboards, player discovery, multilingu
 <summary>What is Wisp's Lost Lanterns?</summary>
 
 It was ZQM Labs’ Halloween 2026 scavenger hunt. Wisp the will-o'-the-wisp has lost six glow lanterns, and teams follow clues and solve puzzles to recover them. [Try the free browser demo](/games/hunt-for-wisps/play/?demo=1).
+
+</details>
+
+<details>
+<summary>How many stops does a game have?</summary>
+
+Exactly 6 stops on one route — a complete game, not a list to assemble. The kit includes the ready-made
+six-stop story, printed signs, team access, and organizer guidance.
 
 </details>
 
@@ -201,6 +226,15 @@ The current Wisp's Lost Lanterns page lists Family Night at $49, Community at $1
 </details>
 
 <details>
+<summary>How much does a scavenger hunt cost?</summary>
+
+One flat price per kit, not per person: Family Night $49, Community $199, Office Team $349, Office Event $499.
+Your kit is ready to use as soon as you check out — no per-player fees, no app to install, just a printed kit
+and a phone. Try the [free browser demo](/games/hunt-for-wisps/play/?demo=1) before you buy.
+
+</details>
+
+<details>
 <summary>Who chooses the route and venue?</summary>
 
 For an in-person event, organizers must confirm a suitable venue and route for their participants, considering accessibility, supervision, local permissions, weather, and safety. Follow the current game instructions and coordinate responsibilities with the Lab before announcing the event.
@@ -220,5 +254,17 @@ Explore the public [Quest Packs](https://github.com/ZQM-Labs/quest-packs), [Ques
 <summary>Where can I ask a question?</summary>
 
 For Wisp’s Lost Lanterns hosting inquiries, email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com) with your group or organization, location, and dates. For other games, use the contact or feedback method listed on that game's page.
+
+</details>
+
+## GIS services
+
+<details>
+<summary>How much does a GIS consultant cost?</summary>
+
+A fixed fee after review — small tasks from $250, typical engagements $1,000–$1,500. ZQM Computing does not
+publish an hourly rate; every engagement is priced as a fixed fee after review. See
+[how much does a GIS consultant cost](/computing/resources/how-much-does-a-gis-consultant-cost/) for the full
+published menu.
 
 </details>
