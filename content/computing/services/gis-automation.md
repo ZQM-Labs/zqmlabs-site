@@ -23,6 +23,7 @@ faq:
       standalone machine learning.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ## Start with the GIS task your team repeats
 
 Recurring location files, supplier deliveries, database imports and reporting cycles all need a clear input contract and a reliable output. Scope one process first, with an agreed owner and a measurable definition of success.

@@ -27,7 +27,7 @@ faq:
       and the start date are agreed in writing before work begins.
 ---
 
-<!-- markdownlint-disable MD013 -->
+<!-- markdownlint-disable MD013 MD033 -->
 Ask any GIS consultant for six things before hiring: credentials, experience, tools, pricing model,
 process, and payment terms. Alex Zelenski holds GISP #160896, certified and current until January 25,
 2027, with 10+ years of GIS experience including LiDAR since college. Every engagement is priced as a

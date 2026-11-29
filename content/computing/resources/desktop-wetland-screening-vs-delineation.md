@@ -22,6 +22,7 @@ faq:
       where a permit depends on it.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 A preliminary **desktop wetland screening** uses available maps and datasets to flag questions for follow-up. A **field wetland delineation** evaluates site conditions under applicable methods. A **formal jurisdictional or agency determination** is a distinct regulatory process. These activities should not be described interchangeably.
 
 ## What each stage can establish

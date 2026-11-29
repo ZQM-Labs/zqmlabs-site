@@ -22,6 +22,7 @@ faq:
       and keeps the team together; the kids solve them.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
 
 ## Games by group type

@@ -29,7 +29,7 @@ faq:
       you need, and the first reply comes within one business day.
 ---
 
-<!-- markdownlint-disable MD013 -->
+<!-- markdownlint-disable MD013 MD033 -->
 A GIS consultant's cost depends on scope, not hours. ZQM Computing prices every engagement as a fixed fee
 after review: small scoped tasks from $250, typical engagements $1,000–$1,500, automation pilots from
 $3,000, and larger programs $25,000+. You get a fixed price for a defined deliverable before work begins —

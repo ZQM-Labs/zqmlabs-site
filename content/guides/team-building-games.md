@@ -21,6 +21,7 @@ faq:
       team, no per-player charge. The price does not grow with the headcount.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
 
 ## Scavenger hunt for an office party — no app, flat price

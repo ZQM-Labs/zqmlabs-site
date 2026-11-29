@@ -15,6 +15,7 @@ faq:
       compared with $500–$1,000+ at per-person competitors.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ## How much does a scavenger hunt cost?
 
 One flat price per kit, not per person: Family Night $49, Community $199, Office Team $349, Office Event $499.

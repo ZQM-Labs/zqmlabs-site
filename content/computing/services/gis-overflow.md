@@ -31,7 +31,7 @@ faq:
       you need, and the first reply comes within one business day.
 ---
 
-<!-- markdownlint-disable MD013 -->
+<!-- markdownlint-disable MD013 MD033 -->
 ## We already have a GIS team — can you still help?
 
 Yes. ZQM Computing takes on overflow GIS, secondary QA/QC, GIS architecture and solution design, and

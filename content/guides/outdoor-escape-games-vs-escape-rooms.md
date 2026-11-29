@@ -24,6 +24,7 @@ faq:
       phone per team.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
 
 ## Two formats, one idea

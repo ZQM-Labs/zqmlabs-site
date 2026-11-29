@@ -18,6 +18,7 @@ faq:
       phone per team.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ZQM Labs aims to make games that bring people together—and to give players and organizers meaningful ways to help those games improve. Community participation should be useful, safe, and honest about what is available today.
 
 ![Neighbors and teams playing a location quest together in a park](/img/community-evergreen.webp)

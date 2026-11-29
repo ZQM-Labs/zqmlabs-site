@@ -111,6 +111,7 @@ This is figure production for your team's review, not outsourced professional si
 
 ## Questions about custom map costs
 
+<!-- markdownlint-disable MD033 -->
 <details>
 <summary>How much does a custom map cost?</summary>
 
@@ -134,6 +135,7 @@ inputs.
 No. A decision-ready figure with a QC pass is not the same product as a cheap unreviewed map.
 
 </details>
+<!-- markdownlint-enable MD033 -->
 
 ## Environmental mapping resources
 

@@ -22,6 +22,7 @@ faq:
 breadcrumb: true
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 **Start with the experience, then decide whether you need to become a host.**
 
 There are two different searches behind “scavenger hunt without an app”: **a ready-made scavenger hunt kit** for a group that wants to play, and **a build-your-own hunt** for an organizer who wants to create clues. The [current Wisp kits](/tiers/) are the finished-story option; the free tools below help teach an organizer how to author their own. Neither route or activity is automatically approved for a specific venue.
