@@ -79,6 +79,79 @@ their error — never interpreted as "no activity." Absence of
 documents for a district means "not collected," never "nothing
 happened."
 
+## Map dashboard — snapshot of December 14, 2026
+
+<!-- markdownlint-disable MD033 -->
+<link rel="stylesheet" href="/computing/demonstrators/parcel-web-map/vendor/maplibre-gl.css">
+
+The map below renders the current snapshot: the five water
+management district boundaries colored by integration status, and
+the monitored permits with verified coordinates. It is a dated
+snapshot (December 14, 2026), not a live feed and not a released
+dataset. **RAI figures shown with the map are demo data** and are
+labeled demo wherever they appear. Licensing for this derived
+snapshot is **undecided — no license has been granted**, and no
+bulk download is offered; nothing here should be reused as if a
+license had been granted.
+
+<ul>
+<li>Districts integrated: <span id="obs-stat-districts">3 verified + 1 partial + 1 pending of 5</span></li>
+<li>Permits monitored: <span id="obs-stat-permits">3</span> (all SJRWMD, all with verified coordinates)</li>
+<li>RAI items: <span id="obs-stat-rai">20 open (demo), median age 453 days (demo)</span></li>
+<li>Snapshot date: <span id="obs-stat-snapshot">2026-12-14</span></li>
+</ul>
+
+<fieldset>
+<legend>Map layers</legend>
+<label><input type="checkbox" id="obs-toggle-districts" checked> District boundaries</label>
+<label><input type="checkbox" id="obs-toggle-boundaries" checked> Permit boundaries</label>
+<label><input type="checkbox" id="obs-toggle-points" checked> Permit points</label>
+</fieldset>
+
+<fieldset>
+<legend>Basemap</legend>
+<label><input type="radio" name="obs-basemap" id="obs-basemap-streets" checked> Streets</label>
+<label><input type="radio" name="obs-basemap" id="obs-basemap-aerial"> Aerial imagery</label>
+</fieldset>
+
+<p>
+<button type="button" id="obs-fit-permits">Fit to monitored permits</button>
+<button type="button" id="obs-fit-florida">Fit to Florida districts</button>
+</p>
+
+<div id="observatory-map" role="region" aria-label="Map of Florida water management districts by integration status, with monitored permit boundaries and points near Gainesville" style="height:560px;width:100%;max-width:100%;border:1px solid #888;"></div>
+
+<p id="observatory-map-status" role="status">Loading the December 14, 2026 snapshot. If the map does not load, the table below lists the same records; a loading failure means data was not collected in this view, never that nothing happened.</p>
+
+<p><strong>Legend.</strong> District fill: green = integrated and
+verified; amber = partial; gray = verification pending. Blue
+polygons = district-published permit project boundaries
+(screening-grade location-map polygons, not surveyed footprints).
+Red points = derived boundary centroids, for marker placement
+only.</p>
+
+<p><strong>Sources.</strong> District boundaries: SWFWMD public
+WMDBoundary service, retrieved December 14, 2026, generalized for
+web display — general cartographic boundaries, not legal or survey
+boundaries. Permit boundaries: SJRWMD EPermit_ERP public GIS
+(Pending layer), retrieved December 14, 2026; applicant-supplied
+location-map polygons, screening-grade. Basemaps: OpenStreetMap
+contributors (streets) and USDA / USGS The National Map
+Orthoimagery (aerial). Fifteen demo overlay polygons from the seed
+dataset are excluded from these map layers.</p>
+
+### Monitored permits in this snapshot (table)
+
+| Permit | District | Status | Coordinates | RAI summary |
+| --- | --- | --- | --- | --- |
+| SJRWMD-15570-92 — UF Surge Area Flooding | SJRWMD | Issued, petition not final | Verified district-published boundary polygon; centroid derived from it (retrieved 2026-12-14) | 20 open RAI items (demo), median age 453 days as of 2026-12-14 (demo) |
+| SJRWMD-15570-97 — UF 705 Housing Development | SJRWMD | Permitted; no Technical Staff Report posted in the December 2026 public portal corpus | Verified district-published boundary polygon; centroid derived from it (retrieved 2026-12-14) | None extracted in this snapshot |
+| SJRWMD-15570-104 — Graham Stormwater Improvements | SJRWMD | Permitted; no Technical Staff Report posted in the December 2026 public portal corpus | Verified district-published boundary polygon; centroid derived from it (retrieved 2026-12-14) | None extracted in this snapshot |
+
+<script src="/computing/demonstrators/parcel-web-map/vendor/maplibre-gl.js"></script>
+<script src="/observatory/app.js"></script>
+<!-- markdownlint-enable MD033 -->
+
 ## Worked example (demo, labeled demo)
 
 The demo seed is SJRWMD permit 15570 (the Surge / Graham Woods

@@ -1,0 +1,315 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.368405,
+       29.632252
+      ],
+      [
+       -82.368374,
+       29.63052
+      ],
+      [
+       -82.367059,
+       29.630523
+      ],
+      [
+       -82.366379,
+       29.631015
+      ],
+      [
+       -82.366688,
+       29.63122
+      ],
+      [
+       -82.366892,
+       29.631491
+      ],
+      [
+       -82.366924,
+       29.632041
+      ],
+      [
+       -82.367122,
+       29.632373
+      ],
+      [
+       -82.368405,
+       29.632252
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "SJRWMD-15570-92",
+    "permit_id": "SJRWMD-15570-92",
+    "agency": "SJRWMD",
+    "permit_no": "15570",
+    "sequence": "92",
+    "title": "UF Surge Area Flooding (demo)",
+    "applicant_name": "University of Florida",
+    "status": "issued - petition not final",
+    "county": "Alachua",
+    "has_coordinates": true,
+    "geometry_kind": "district_published_project_boundary",
+    "centroid_lon": -82.367582,
+    "centroid_lat": 29.631386,
+    "centroid_method": "planar area centroid of the district-published boundary polygon, computed by this export; marker location only, not a surveyed point",
+    "coordinate_source": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
+    "coordinate_retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+    "coordinate_note": "boundary polygon from the district's public GIS service (applicant-supplied location map, generally 1:24,000 quad/DOQ quality; screening-grade)",
+    "gis_site_name": "UF Surge Area Flooding",
+    "gis_project_name": "UF Surge Area Flooding",
+    "gis_applicant": "University of Florida",
+    "gis_receiving_waterbody": "Kanapaha Lake Outlet",
+    "gis_decision_date": "2026-05-28",
+    "document_count": 90,
+    "demo_document_count": 10,
+    "live_document_count": 80,
+    "rai_item_count": 20,
+    "open_rai_items": 20,
+    "provenance_status": "mixed_demo_and_live",
+    "is_demo": false,
+    "has_demo_documents": true,
+    "source_url": "https://permitting.sjrwmd.com/restapi/api/custom/search/prmtDocs/0/15570/92/0/0",
+    "first_seen": "2026-12-14T04:40:50+00:00",
+    "last_seen": "2026-12-14T04:40:54+00:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.350488,
+       29.646583
+      ],
+      [
+       -82.350917,
+       29.646648
+      ],
+      [
+       -82.351432,
+       29.646177
+      ],
+      [
+       -82.351877,
+       29.646364
+      ],
+      [
+       -82.352178,
+       29.645902
+      ],
+      [
+       -82.352119,
+       29.644979
+      ],
+      [
+       -82.350568,
+       29.645007
+      ],
+      [
+       -82.350499,
+       29.645091
+      ],
+      [
+       -82.350488,
+       29.646583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "SJRWMD-15570-97",
+    "permit_id": "SJRWMD-15570-97",
+    "agency": "SJRWMD",
+    "permit_no": "15570",
+    "sequence": "97",
+    "title": "SJRWMD 15570 sequence 97 (demo - title not in extracted corpus)",
+    "applicant_name": null,
+    "status": "permitted - no TSR posted in Dec 2026 public portal corpus",
+    "county": null,
+    "has_coordinates": true,
+    "geometry_kind": "district_published_project_boundary",
+    "centroid_lon": -82.351269,
+    "centroid_lat": 29.645706,
+    "centroid_method": "planar area centroid of the district-published boundary polygon, computed by this export; marker location only, not a surveyed point",
+    "coordinate_source": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
+    "coordinate_retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+    "coordinate_note": "boundary polygon from the district's public GIS service (applicant-supplied location map, generally 1:24,000 quad/DOQ quality; screening-grade)",
+    "gis_site_name": "UF 705 Housing Development",
+    "gis_project_name": "UF 705 Housing Development",
+    "gis_applicant": "University of Florida",
+    "gis_receiving_waterbody": "Lake Alice",
+    "gis_decision_date": "2025-10-28",
+    "document_count": 23,
+    "demo_document_count": 0,
+    "live_document_count": 23,
+    "rai_item_count": 0,
+    "open_rai_items": 0,
+    "provenance_status": "live_only",
+    "is_demo": false,
+    "has_demo_documents": false,
+    "source_url": "https://permitting.sjrwmd.com/restapi/api/custom/search/prmtDocs/0/15570/97/0/0",
+    "first_seen": "2026-12-14T04:40:50+00:00",
+    "last_seen": "2026-12-14T04:40:59+00:00"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.351773,
+       29.647779
+      ],
+      [
+       -82.351955,
+       29.648208
+      ],
+      [
+       -82.352615,
+       29.648198
+      ],
+      [
+       -82.353098,
+       29.648198
+      ],
+      [
+       -82.353167,
+       29.648166
+      ],
+      [
+       -82.353194,
+       29.647798
+      ],
+      [
+       -82.353237,
+       29.647453
+      ],
+      [
+       -82.353307,
+       29.647462
+      ],
+      [
+       -82.353323,
+       29.64701
+      ],
+      [
+       -82.353071,
+       29.646655
+      ],
+      [
+       -82.352878,
+       29.646418
+      ],
+      [
+       -82.352443,
+       29.646394
+      ],
+      [
+       -82.352293,
+       29.646142
+      ],
+      [
+       -82.352078,
+       29.64542
+      ],
+      [
+       -82.352041,
+       29.644963
+      ],
+      [
+       -82.350566,
+       29.644958
+      ],
+      [
+       -82.350485,
+       29.645033
+      ],
+      [
+       -82.350442,
+       29.645993
+      ],
+      [
+       -82.350405,
+       29.646264
+      ],
+      [
+       -82.350442,
+       29.646599
+      ],
+      [
+       -82.350936,
+       29.646669
+      ],
+      [
+       -82.351472,
+       29.647215
+      ],
+      [
+       -82.351547,
+       29.647364
+      ],
+      [
+       -82.351773,
+       29.647779
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "id": "SJRWMD-15570-104",
+    "permit_id": "SJRWMD-15570-104",
+    "agency": "SJRWMD",
+    "permit_no": "15570",
+    "sequence": "104",
+    "title": "SJRWMD 15570 sequence 104 (demo - title not in extracted corpus)",
+    "applicant_name": null,
+    "status": "permitted - no TSR posted in Dec 2026 public portal corpus",
+    "county": null,
+    "has_coordinates": true,
+    "geometry_kind": "district_published_project_boundary",
+    "centroid_lon": -82.351837,
+    "centroid_lat": 29.64655,
+    "centroid_method": "planar area centroid of the district-published boundary polygon, computed by this export; marker location only, not a surveyed point",
+    "coordinate_source": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
+    "coordinate_retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+    "coordinate_note": "boundary polygon from the district's public GIS service (applicant-supplied location map, generally 1:24,000 quad/DOQ quality; screening-grade)",
+    "gis_site_name": "Graham Stormwater Improvements",
+    "gis_project_name": "Graham Stormwater Improvements",
+    "gis_applicant": "The University of Florida Board of Trustees",
+    "gis_receiving_waterbody": "Lake Alice",
+    "gis_decision_date": "2026-07-24",
+    "document_count": 97,
+    "demo_document_count": 0,
+    "live_document_count": 97,
+    "rai_item_count": 0,
+    "open_rai_items": 0,
+    "provenance_status": "live_only",
+    "is_demo": false,
+    "has_demo_documents": false,
+    "source_url": "https://permitting.sjrwmd.com/restapi/api/custom/search/prmtDocs/0/15570/104/0/0",
+    "first_seen": "2026-12-14T04:40:50+00:00",
+    "last_seen": "2026-12-14T04:41:00+00:00"
+   }
+  }
+ ],
+ "license": "UNDECIDED",
+ "license_note": "UNDECIDED - pending owner decision on the open/commercial boundary; do not redistribute as open data",
+ "permits_total": 3,
+ "permits_with_coordinates": 3,
+ "permits_without_coordinates": 0,
+ "note": "Geometry is the district-published project-boundary polygon where a verified public GIS source has been ingested; permits without verified geometry carry null geometry and a recorded reason. No coordinates are invented, approximated silently, or geocoded. Demo overlay polygons are excluded.",
+ "snapshot_date": "2026-12-14"
+}
