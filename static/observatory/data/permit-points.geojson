@@ -1,0 +1,93 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.367582,
+     29.631386
+    ]
+   },
+   "properties": {
+    "id": "SJRWMD-15570-92",
+    "permit_id": "SJRWMD-15570-92",
+    "agency": "SJRWMD",
+    "permit_no": "15570",
+    "sequence": "92",
+    "title": "UF Surge Area Flooding (demo)",
+    "status": "issued - petition not final",
+    "county": "Alachua",
+    "provenance_status": "mixed_demo_and_live",
+    "is_demo": false,
+    "has_demo_documents": true,
+    "open_rai_items": 20,
+    "document_count": 90,
+    "coordinate_source": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
+    "coordinate_retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+    "centroid_method": "planar area centroid of the district-published boundary polygon, computed by this export; marker location only, not a surveyed point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.351269,
+     29.645706
+    ]
+   },
+   "properties": {
+    "id": "SJRWMD-15570-97",
+    "permit_id": "SJRWMD-15570-97",
+    "agency": "SJRWMD",
+    "permit_no": "15570",
+    "sequence": "97",
+    "title": "SJRWMD 15570 sequence 97 (demo - title not in extracted corpus)",
+    "status": "permitted - no TSR posted in Dec 2026 public portal corpus",
+    "county": null,
+    "provenance_status": "live_only",
+    "is_demo": false,
+    "has_demo_documents": false,
+    "open_rai_items": 0,
+    "document_count": 23,
+    "coordinate_source": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
+    "coordinate_retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+    "centroid_method": "planar area centroid of the district-published boundary polygon, computed by this export; marker location only, not a surveyed point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.351837,
+     29.64655
+    ]
+   },
+   "properties": {
+    "id": "SJRWMD-15570-104",
+    "permit_id": "SJRWMD-15570-104",
+    "agency": "SJRWMD",
+    "permit_no": "15570",
+    "sequence": "104",
+    "title": "SJRWMD 15570 sequence 104 (demo - title not in extracted corpus)",
+    "status": "permitted - no TSR posted in Dec 2026 public portal corpus",
+    "county": null,
+    "provenance_status": "live_only",
+    "is_demo": false,
+    "has_demo_documents": false,
+    "open_rai_items": 0,
+    "document_count": 97,
+    "coordinate_source": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
+    "coordinate_retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+    "centroid_method": "planar area centroid of the district-published boundary polygon, computed by this export; marker location only, not a surveyed point"
+   }
+  }
+ ],
+ "license": "UNDECIDED",
+ "license_note": "UNDECIDED - pending owner decision on the open/commercial boundary; do not redistribute as open data",
+ "note": "Derived marker points: planar area centroids of the verified boundary polygons in permits.geojson. Permits without verified geometry have no point.",
+ "snapshot_date": "2026-12-14"
+}
