@@ -1,11 +1,12 @@
 {
  "title": "ZQM Observatory - Permit Intelligence map summary",
  "snapshot_date": "2026-12-14",
- "generated_at": "2026-12-14T12:35:16.930975+00:00",
+ "generated_at": "2026-12-14T13:43:42.323454+00:00",
  "license": "UNDECIDED",
  "license_note": "UNDECIDED - pending owner decision on the open/commercial boundary; do not redistribute as open data",
  "publisher_note": "ZQM is Alex Zelenski's portfolio pen name, not a registered entity.",
- "method": "Counts and RAI aging derived directly from the local permit-intelligence database; geometry only from the cited verified public GIS sources; demo records labeled demo; demo overlay polygons excluded from map layers.",
+ "method": "Counts and RAI aging derived directly from the local permit-intelligence database; geometry only from the cited verified public GIS sources, full-detail as published with no simplification, generalization, or coordinate rounding; demo records labeled demo; demo overlay polygons excluded from map layers.",
+ "geometry_method": "full-detail geometry as published by the source; no simplification, generalization, or coordinate rounding applied by this export (fetch omits maxAllowableOffset and geometryPrecision so source coordinate precision is returned)",
  "stats": {
   "permits_total": 3,
   "permits_by_agency": {
@@ -143,20 +144,32 @@
    "name": "SJRWMD ERP project boundaries (Pending layer)",
    "url": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
    "layer_url": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1",
-   "retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+   "retrieved_at": "2026-12-14T13:43:01.149578+00:00",
    "features": 3,
-   "note": "Applicant-supplied location-map polygons (generally 1:24,000 USGS quad / DOQ quality per layer description); screening-grade, not surveyed footprints. Robots: permitting.sjrwmd.com disallows /apps, /nwapps, /srapps only; /arcgis02 is allowed."
+   "geometry_method": "full-detail geometry as published by the source; no simplification, generalization, or coordinate rounding applied by this export (fetch omits maxAllowableOffset and geometryPrecision so source coordinate precision is returned)",
+   "note": "Full-detail geometry as published. Applicant-supplied location-map polygons (generally 1:24,000 USGS quad / DOQ quality per layer description); screening-grade, not surveyed footprints. Robots: permitting.sjrwmd.com disallows /apps, /nwapps, /srapps only; /arcgis02 is allowed."
   },
   {
    "name": "Florida water management district boundaries",
    "url": "https://www25.swfwmd.state.fl.us/arcgis12/rest/services/BaseVector/WMDBoundary/MapServer/1/query",
    "layer_url": "https://www25.swfwmd.state.fl.us/arcgis12/rest/services/BaseVector/WMDBoundary/MapServer/1",
-   "retrieved_at": "2026-12-14T12:34:49.640211+00:00",
+   "retrieved_at": "2026-12-14T13:43:01.149578+00:00",
    "features": 5,
-   "note": "SWFWMD public BaseVector/WMDBoundary service; service description states public use is allowed (available 06:00-22:00 daily). Server-generalized with maxAllowableOffset=0.001 degrees and geometryPrecision=5, then simplified locally if needed to stay under 300 KB. www25.swfwmd.state.fl.us has no robots.txt (HTTP 404). FDEP alternate https://ca.dep.state.fl.us/arcgis/rest/services/External_Services/FCO_WaterResourceCautionAreas/MapServer/0 was tried 2026-12-14: layer metadata answered but query requests timed out repeatedly, so it was not used."
+   "geometry_method": "full-detail geometry as published by the source; no simplification, generalization, or coordinate rounding applied by this export (fetch omits maxAllowableOffset and geometryPrecision so source coordinate precision is returned)",
+   "note": "Full-detail geometry as published. SWFWMD public BaseVector/WMDBoundary service; service description states public use is allowed (available 06:00-22:00 daily). www25.swfwmd.state.fl.us has no robots.txt (HTTP 404). FDEP alternate https://ca.dep.state.fl.us/arcgis/rest/services/External_Services/FCO_WaterResourceCautionAreas/MapServer/0 was tried 2026-12-14: layer metadata answered but query requests timed out repeatedly, so it was not used."
   }
  ],
  "monitor_runs_recent": [
+  {
+   "source": "sjrwmd:live",
+   "started_at": "2026-12-14T13:14:23+00:00",
+   "finished_at": "2026-12-14T13:14:30+00:00",
+   "status": "ok",
+   "error": null,
+   "docs_seen": 200,
+   "docs_new": 0,
+   "docs_changed": 0
+  },
   {
    "source": "sjrwmd:live (recorded 2026-12-13; replayed offline during audit-fix reseed)",
    "started_at": "2026-12-14T04:41:07+00:00",
@@ -169,8 +182,8 @@
   }
  ],
  "layers": {
-  "districts.geojson": "five WMD boundaries, simplified for web display",
-  "permits.geojson": "permit inventory; boundary polygon where verified, else null geometry",
-  "permit-points.geojson": "derived boundary-centroid marker points"
+  "districts.geojson": "five WMD boundaries, full-detail geometry as published",
+  "permits.geojson": "permit inventory; full-detail boundary polygon as published where verified, else null geometry",
+  "permit-points.geojson": "derived boundary-centroid marker points (full computed precision, not rounded)"
  }
 }
