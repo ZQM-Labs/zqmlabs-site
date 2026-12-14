@@ -150,6 +150,7 @@ For a project manager preparing a figure list or parcel screening request, start
 - [Environmental permit map checklist](/computing/resources/environmental-permit-map-checklist/) — specify figures, source dates, QA and consultant review.
 - [QGIS Atlas for parcel map series](/computing/resources/qgis-atlas-parcel-map-series/) — plan repeatable parcel-level figures.
 - [Desktop wetland screening vs. delineation](/computing/resources/desktop-wetland-screening-vs-delineation/) — avoid treating public indicator maps as regulatory determinations.
+- [ZQM Observatory](/observatory/) — public permit records structured as mapped, verifiable intelligence; first data product in development, status dated.
 
 ## Work examples
 

@@ -1,0 +1,151 @@
+---
+title: "ZQM Observatory"
+seo_title: "ZQM Observatory — Public Records, Mapped and Verifiable | ZQM Computing"
+description: "The ZQM Observatory turns public data into mapped, verifiable intelligence. Its first data product, Florida permit and RAI intelligence, is in development across all five water management districts."
+breadcrumb_title: "Observatory"
+---
+
+The ZQM Observatory turns public data into mapped, verifiable
+intelligence: land, water, and infrastructure context fused with the
+public record — permits, agency correspondence, and the people and
+firms named in them. Volusia County, Florida is its proving ground,
+and the pattern is built to travel.
+
+It is shared craft, stated plainly: we read the same public record
+any practitioner can read, and we structure it so its provenance,
+gaps, and changes can be checked. Nothing here is collected from
+private, credentialed, or paywalled sources.
+
+**Status, honestly dated:** the Observatory's first data product is
+in development. This page is a summary of what is built and verified
+as of December 14, 2026 — it is not a released dataset, and no bulk
+data is published here.
+
+## First data product: permit & RAI intelligence
+
+Florida environmental resource permit (ERP) records are fragmented
+across agency portals, PDFs, and correspondence. Permit Intelligence
+structures them as a living, verifiable dataset:
+
+- **Ingestion with provenance.** Each document — or, for live
+  collection, each document-index row — is fingerprinted (SHA-256)
+  and stored with its source and retrieval date. New and revised
+  documents produce change events, never silent overwrites.
+- **Conservative classification.** Documents are classified as RAI
+  letter, substantive response, partial response, fee receipt,
+  extension request, administrative, permit issued, technical staff
+  report, plans, or other, with a confidence value and auditable
+  reasons. A fee gate runs first: a fee receipt can never close an
+  RAI item. Mistaking a receipt for an answer is the expensive
+  error, so the asymmetry is deliberate.
+- **RAI item extraction.** Individual agency Requests for Additional
+  Information are extracted with discipline, requested deliverable,
+  and deadline, each linked to its source document.
+- **Reconciliation, not assumption.** Responses are matched against
+  open items with a stated rationale — `addresses`,
+  `partially_addresses`, `does_not_address`, or `fee_only`. An item
+  is "resolved" only on agency or human acceptance, never on a
+  heuristic match alone.
+- **Uncertainty flagged, not asserted.** Consultant and party
+  relationships (applicant, engineer, environmental consultant,
+  agent, landowner) carry confidence; anything below threshold is
+  flagged uncertain — a prompt to verify, not a finding.
+- **Geospatial overlay.** Permit records sit in their parcel,
+  wetland, and watershed context, so "what is being permitted near
+  this watershed, and what did the agency ask for?" is one question,
+  not two research projects.
+
+Extraction and reconciliation are heuristic today (numbering and
+keyword patterns). The confidence attached to an item is a judgment
+band assigned by the extractor's rules, not a measured probability,
+and it is labeled that way wherever it appears.
+
+## District coverage — verified status as of December 13–14, 2026
+
+All five Florida water management districts sit behind one adapter
+interface. A district named here is not necessarily a live
+collection; the status column is the claim, and it is dated.
+
+| District | Status |
+| --- | --- |
+| St. Johns River (SJRWMD) | Integrated and live-verified December 13, 2026. Metadata-index only: the district's robots.txt allows the document index and disallows document downloads, so document files are never fetched. |
+| Suwannee River (SRWMD) | Integrated and verified against known permits; same hosted platform and robots posture — metadata-index only. |
+| Northwest Florida (NWFWMD) | Integrated and verified against known permits; metadata-index only, downloads not fetched. |
+| South Florida (SFWMD) | Partial. Public ArcGIS permit metadata is live-verified; the permit-file document surface sits behind a login, is not collected, and is not circumvented. |
+| Southwest Florida (SWFWMD) | Verification pending. The district is reachable and its robots posture is clean; its ArcGIS backend was outside its 06:00–22:00 ET service window at last check, so verification awaits an in-hours retry. No live collection yet. |
+
+Blocked or failed sources are recorded as collection failures with
+their error — never interpreted as "no activity." Absence of
+documents for a district means "not collected," never "nothing
+happened."
+
+## Worked example (demo, labeled demo)
+
+The demo seed is SJRWMD permit 15570 (the Surge / Graham Woods
+matter, Alachua County), sequences 92 / 97 / 104, built from bounded
+public-record excerpts and labeled demo wherever it appears. In that
+seed, the 20 extracted RAI items for sequence 92 all stand as
+unresolved gaps, and the fee receipt reconciles as `fee_only`
+against all 20 — a receipt is evidence of payment, not an answer.
+There is no Technical Staff Report for these sequences in the
+December 2026 public portal corpus; absence claims are phrased
+against the corpus actually read, never as proof a document does
+not exist.
+
+A corpus-scale scan behind the demo read 2,233 document texts and
+extracted 395 RAI items from 75 RAI letters. That extraction is
+heuristic, its confidence is judgment, and the counts are reported
+as a scan result — not as a verified census.
+
+The local build behind this page passes 249 automated tests. Demo
+records must not be cited as live monitoring.
+
+## Methods: verify before claim
+
+- **Public and open sources only.** Florida ERP records are public
+  records under Florida Chapter 119. Collection is passive and
+  polite: robots.txt is checked before every fetch and disallowed
+  paths are not fetched, the collector identifies itself, requests
+  are paced per host, and blocked surfaces are documented, never
+  circumvented.
+- **Provenance on every product.** Source, retrieval date, and
+  method travel with every record and every output. Revised
+  documents surface as change events; corrections annotate and
+  retired claims stay visible as retired.
+- **Aggregates, not individuals.** Observatory outputs report counts
+  and public permit records. Person-level detail is not an
+  Observatory output.
+- **Limits on the record.** Live collection is metadata-index only
+  until a permitted full-text source exists, so classification of
+  live-collected rows rests on index titles and comments. Full-text
+  work runs on text lawfully in hand — public-record excerpts and
+  customer-supplied files — and the record says which is which.
+
+## Licensing: not yet decided
+
+The data product is in development and **no data license has been
+granted yet**. Where an open dataset would end and any commercial
+layer (dashboard, monitoring workflow, support) would begin is an
+explicit decision still to be made. Until then, nothing on this
+page should be reused as if a license had been granted, and no bulk
+dataset or full snapshot is published here.
+
+## Roadmap
+
+- **Now:** five-district integration with honestly dated status,
+  methods and data-sources documentation, demo seed labeled demo.
+- **Before any data release:** a permitted full-text source for
+  document bodies, the licensing decision above, and real
+  parcel/wetland/watershed overlay layers in place of demo
+  placeholders.
+- **Then:** scheduled collection with visible health reporting
+  (including failures), and Volusia County coverage as the proving
+  ground.
+
+## Talk to us
+
+Questions about the Observatory, permit-record intelligence for a
+project you are tracking, or a watershed you are watching:
+[start with the project inquiry](/computing/inquiry/) or read about
+[ZQM Computing's GIS services](/computing/). ZQM is the portfolio
+name of Alex Zelenski, GISP — the work is his, individually.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff7ea">
-{{- $isComputing := hasPrefix .RelPermalink "/computing/" -}}
+{{- $isComputing := or (hasPrefix .RelPermalink "/computing/") (hasPrefix .RelPermalink "/observatory/") -}}
 {{- $brandName := cond .IsHome "ZQM Computing + ZQM Labs" (cond $isComputing "ZQM Computing" "ZQM Labs") -}}
 {{- $seoTitle := .Params.seo_title -}}
 {{- if not $seoTitle -}}
