@@ -204,19 +204,20 @@ pending-verification labels are part of the claim, not footnotes.
 | Feature | Status | What is public here |
 | --- | --- | --- |
 | District collectors (5 WMDs) | SJRWMD, SRWMD, NWFWMD integrated-verified, metadata-index only (document downloads robots-disallowed, never fetched). SFWMD partial: public ArcGIS permit metadata verified, permit-file documents login-walled and not collected. SWFWMD pending in-hours verification; no live collection yet. | Per-district status table and map choropleth above |
-| RAI extraction | Built, heuristic (numbering and keyword patterns); discipline, requested deliverable, and deadline extracted per item, each linked to its source document. Snapshot RAI items are demo data. | Aggregate counts by discipline, labeled demo |
+| RAI extraction | Built, heuristic (numbering and keyword patterns; no LLM extraction); discipline, requested deliverable, and deadline extracted per item, each linked to its source document, with a timeline view in the private dashboard and an extraction-quality report whose confidence is a judgment band, not a measured probability. Snapshot RAI items are demo data. | Aggregate counts by discipline, labeled demo |
 | RAI reconciliation | Built: responses matched as `addresses`, `partially_addresses`, `does_not_address`, or `fee_only`; a fee receipt can never close an item. | Method summary; demo worked example above |
 | RAI aging and deadlines | Built: age computed from source-document date; deadline tracked per item. In this snapshot, 20 open items (demo), median age 453 days (demo), and no deadlines recorded. | Aging figures on the map panel, labeled demo |
-| Document change detection | Built: every document or index row SHA-256 fingerprinted with source and retrieval date; new and revised documents produce change events, never silent overwrites. | Method summary |
+| Document change detection | Built: every document or index row SHA-256 fingerprinted with source and retrieval date; new and revised documents produce change events, never silent overwrites (210 change events recorded in this snapshot). Document classification is heuristic with a fee gate; title-only live rows that cannot be classified honestly stay unclassified. | Method summary; classification counts in the digest below |
 | Change feed | Built: each snapshot diffs document fingerprints and RAI-item status against the previous snapshot (new / revised / removed documents, RAI status changes). The full feed is not published while licensing is undecided. | Summary-level statement here |
-| Consultant graph | Built as structured records: applicants, engineers, environmental consultants, and agents extracted with confidence; anything below threshold is flagged uncertain. Person-level detail is not an Observatory output. | Aggregate-only description; no person-level data |
-| Evidence and provenance trail | Built: source, retrieval date, and method travel with every record and output; corrections annotate and retired claims stay visible as retired. | Provenance notes adjacent to the map and tables |
+| Consultant graph | Built as structured records: applicants, engineers, environmental consultants, and agents extracted with confidence (8 entities and 13 relationships in this snapshot, 7 flagged uncertain). Anything below threshold is flagged uncertain, never asserted. Person-level detail is not an Observatory output. | Aggregate-only description; no person-level data |
+| Evidence and provenance trail | Built: source, retrieval date, and method travel with every record and output; corrections annotate and retired claims stay visible as retired. The 10 evidence claims in this snapshot are all at "extracted" status — none human-verified yet, and they are labeled that way. | Provenance notes adjacent to the map and tables |
 | GeoJSON living layers | Permit boundaries, derived permit points, and district boundaries are live on the map above, from verified public GIS sources. Parcel, wetland, flood-zone, watershed, and land-use overlay layers exist only as demo placeholders and are excluded from the map until real layers replace them. | Map layers above; demo overlays withheld |
-| STAC catalog | Built internally: a spatiotemporal asset catalog is generated per snapshot. Not published while licensing is undecided. | Existence and status stated here |
+| STAC catalog | Built internally: a spatiotemporal asset catalog is generated per snapshot, with no published assets to link yet. Not published while licensing is undecided. | Existence and status stated here |
 | Intel digest | Built: a dated digest summarizes coverage, open RAI load by discipline, recent record changes, and collection health. | Summary-level figures below |
-| Snapshots and publishing pipeline | Built: versioned, dated snapshots that are never overwritten, with a publish step that regenerates layers, catalog, digest, and change feed. A private operations dashboard exists for internal monitoring; it is not public and is not linked here. | Dated snapshot status on this page |
+| Snapshots and publishing pipeline | Built: versioned, dated snapshots that are never overwritten (latest: December 14, 2026), with a publish step that regenerates layers, catalog, digest, and change feed, and a site-map export that produces the map data files above with demo polygons excluded. A watchlist names the tracked permits per district (the SWFWMD entry is disabled pending verification), and a scheduled daily monitor re-checks the SJRWMD watchlist. A private operations dashboard with per-permit timelines and report export exists for internal monitoring; it is not public and is not linked here. | Dated snapshot status on this page |
 | Methods | Public sources only, robots.txt checked before every fetch, blocked surfaces documented and never circumvented. | Methods section above |
-| Dataset status | In development. Not a released dataset; licensing undecided, no license granted, no bulk data download. | This page |
+| Opportunity radar | Built, demo only: candidate opportunities are demo records with no live source wired; nothing is offered or sent from it. | Demo status stated here |
+| Dataset status | In development, pre-release. Not a released dataset; licensing undecided, no license granted, no bulk data download. | This page |
 
 ### Intel digest (summary level, snapshot of December 14, 2026)
 
@@ -234,6 +235,10 @@ pending-verification labels are part of the claim, not footnotes.
   seeing 200 document-index rows. Blocked or failed sources are
   recorded as collection failures — absence of documents means
   "not collected," never "nothing happened."
+- Classification honesty: of the 210 documents, 166 title-only
+  live rows remain unclassified rather than guessed; the rest
+  classify as plans (16), RAI letters (10), administrative (10),
+  fee receipts (4), and other (4).
 - Change feed: the latest snapshot diff against the previous
   snapshot recorded no new, revised, or removed documents and no
   RAI status changes.
