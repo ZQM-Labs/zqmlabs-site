@@ -151,7 +151,12 @@ dataset are excluded from these map layers.</p>
 | SJRWMD-15570-104 — Graham Stormwater Improvements | SJRWMD | Permitted; no Technical Staff Report posted in the December 2026 public portal corpus | Verified district-published boundary polygon; centroid derived from it (retrieved 2026-12-14) | None extracted in this snapshot |
 
 <script src="/computing/demonstrators/parcel-web-map/vendor/maplibre-gl.js"></script>
-<script src="/observatory/app.js"></script>
+<!-- Cache-bust: app.js is served with Cache-Control max-age=14400, so
+     the ?v= value must change whenever static/observatory/app.js
+     changes (it is the first 12 hex of the file's sha256), or
+     returning browsers will keep executing the previous version
+     against fresh HTML. -->
+<script src="/observatory/app.js?v=5e9ba5d63ab8"></script>
 <!-- markdownlint-enable MD033 -->
 
 ## Worked example (demo, labeled demo)
