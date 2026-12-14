@@ -81,6 +81,7 @@ happened."
 
 ## Map dashboard — snapshot of December 14, 2026
 
+<!-- markdownlint-disable MD033 -->
 <link rel="stylesheet" href="/computing/demonstrators/parcel-web-map/vendor/maplibre-gl.css">
 
 The map below renders the current snapshot: the five water
@@ -149,6 +150,7 @@ dataset are excluded from these map layers.</p>
 
 <script src="/computing/demonstrators/parcel-web-map/vendor/maplibre-gl.js"></script>
 <script src="/observatory/app.js"></script>
+<!-- markdownlint-enable MD033 -->
 
 ## Worked example (demo, labeled demo)
 
