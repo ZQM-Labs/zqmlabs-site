@@ -131,10 +131,12 @@ Red points = derived boundary centroids, for marker placement
 only.</p>
 
 <p><strong>Sources.</strong> District boundaries: SWFWMD public
-WMDBoundary service, retrieved December 14, 2026, generalized for
-web display — general cartographic boundaries, not legal or survey
+WMDBoundary service, retrieved December 14, 2026, at full detail
+as published (no simplification or coordinate rounding applied) —
+general cartographic boundaries, not legal or survey
 boundaries. Permit boundaries: SJRWMD EPermit_ERP public GIS
-(Pending layer), retrieved December 14, 2026; applicant-supplied
+(Pending layer), retrieved December 14, 2026, at full detail as
+published; applicant-supplied
 location-map polygons, screening-grade. Basemaps: OpenStreetMap
 contributors (streets) and USDA / USGS The National Map
 Orthoimagery (aerial). Fifteen demo overlay polygons from the seed

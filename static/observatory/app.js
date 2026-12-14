@@ -154,19 +154,33 @@
         : '');
   }
 
-  function addPopup(layerId, htmlFn) {
-    map.on('click', layerId, function (e) {
-      if (!e.features || !e.features.length) return;
-      new maplibregl.Popup({ maxWidth: '320px' })
-        .setLngLat(e.lngLat)
-        .setHTML(htmlFn(e.features[0].properties))
-        .addTo(map);
-    });
+  /* One click, one popup. The permit point sits inside its boundary
+     polygon, which sits inside a district polygon, and MapLibre fires
+     a layer-scoped click handler for EVERY layer under the cursor --
+     so one handler per layer stacked three popups on a permit click.
+     Instead a single map click handler queries the rendered features
+     once and shows only the highest-priority hit (permit point over
+     permit boundary over district), in one reused Popup instance. */
+  var CLICK_LAYERS = ['permit-points', 'permit-boundaries-fill',
+    'districts-fill'];
+  var popup = new maplibregl.Popup({ maxWidth: '320px' });
+
+  function addHoverCursor(layerId) {
     map.on('mouseenter', layerId, function () {
       map.getCanvas().style.cursor = 'pointer';
     });
     map.on('mouseleave', layerId, function () {
       map.getCanvas().style.cursor = '';
+    });
+  }
+
+  /* Clickable layers that are currently toggled on, in priority
+     order. Toggled-off layers are excluded explicitly rather than
+     relying on the renderer to omit them from query results. */
+  function visibleClickLayers() {
+    return CLICK_LAYERS.filter(function (layerId) {
+      return map.getLayer(layerId) &&
+        map.getLayoutProperty(layerId, 'visibility') !== 'none';
     });
   }
 
@@ -223,15 +237,42 @@
         }
       });
 
-      addPopup('districts-fill', districtPopup);
-      addPopup('permit-boundaries-fill', permitPopup);
-      addPopup('permit-points', function (p) {
-        /* Points carry a subset of properties; merge the boundary
-           feature's properties when available for the full popup. */
-        var match = (permits.features || []).filter(function (f) {
-          return f.properties && f.properties.permit_id === p.permit_id;
-        })[0];
-        return permitPopup(match ? match.properties : p);
+      CLICK_LAYERS.forEach(addHoverCursor);
+
+      map.on('click', function (e) {
+        var layers = visibleClickLayers();
+        var features = layers.length
+          ? map.queryRenderedFeatures(e.point, { layers: layers })
+          : [];
+        /* Highest-priority hit wins, regardless of the order the
+           renderer returns the overlapping features in. */
+        var feature = null;
+        for (var i = 0; i < CLICK_LAYERS.length && !feature; i++) {
+          for (var j = 0; j < features.length; j++) {
+            if (features[j].layer &&
+                features[j].layer.id === CLICK_LAYERS[i]) {
+              feature = features[j];
+              break;
+            }
+          }
+        }
+        popup.remove();
+        if (!feature) return;
+        var html;
+        if (feature.layer.id === 'districts-fill') {
+          html = districtPopup(feature.properties);
+        } else if (feature.layer.id === 'permit-points') {
+          /* Points carry a subset of properties; merge the boundary
+             feature's properties when available for the full popup. */
+          var p = feature.properties;
+          var match = (permits.features || []).filter(function (f) {
+            return f.properties && f.properties.permit_id === p.permit_id;
+          })[0];
+          html = permitPopup(match ? match.properties : p);
+        } else {
+          html = permitPopup(feature.properties);
+        }
+        popup.setLngLat(e.lngLat).setHTML(html).addTo(map);
       });
 
       var coords = (points.features || [])
