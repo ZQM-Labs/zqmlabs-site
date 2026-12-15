@@ -145,6 +145,7 @@ function selfTest() {
     fs.writeFileSync(summaryPath, JSON.stringify(summary));
 
     // Nested aggregate counters must be checked recursively, not just at the top level.
+    summary.stats.rai = { open: 0 };
     summary.stats.rai.open = 1;
     fs.writeFileSync(summaryPath, JSON.stringify(summary));
     assert(checkSnapshot(root).some(failure => failure.includes("published snapshot counts must remain zero")));
