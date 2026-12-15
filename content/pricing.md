@@ -48,7 +48,7 @@ ZQM Labs' published Wisp kits are **Office Team $349** and **Office Event $499**
 
 [Try the free browser demo](/games/hunt-for-wisps/play/?demo=1) · [Choose a current Wisp kit](/tiers/) · [Ask about your group](/contact/).
 
-**Game coordination is required.** Before organizing or participating in a future paid kit event, one organizer should email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Wisp%20Game%20Coordination) with the proposed date/time, location, group size and kit format. Coordinate venue permission, route safety, accessibility and delivery arrangements; the Lab must confirm the event in writing. Payment alone does not confirm a booking.
+**Game coordination is required.** Before organizing or participating in a future paid kit event, one organizer should email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Wisp%20Game%20Coordination) with the proposed date/time, location, group size and kit format. Coordinate venue permission, route safety, accessibility and delivery arrangements; the Lab must confirm the event in writing. Payment alone does not reserve an event; a booking requires written confirmation.
 
 ## Flat-fee tier reference
 

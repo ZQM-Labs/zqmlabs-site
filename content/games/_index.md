@@ -22,8 +22,8 @@ Meet the creatures first in [Z's Zoo](https://zoo.zqmlabs.com), the official bes
 
 ### [Lantern Player](/games/lantern-player/)
 
-**Demo information page** · Lantern Player
-This route explains the lantern-lighting engine and links to the [free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1). It is not a separate playable game release or evidence of paid-kit availability.
+**Information page** · Lantern Player (engine companion; not a playable release)
+This route explains the lantern-lighting engine and links to the [free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1). It is not a separate playable game release or evidence of paid-kit availability. Availability unverified for any separate engine release.
 
 ## Tools
 

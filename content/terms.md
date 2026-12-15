@@ -50,7 +50,7 @@ Full descriptions are on the [hosting tiers](/tiers/) and [pricing](/pricing/) p
 
 ## Fundraisers
 
-A Community kit can be run as a fundraiser: **families pay $15, your community keeps $5 of every sale**. Fundraising arrangements are for qualifying events and must be agreed with the Lab in writing before you promote a fundraiser. See the [scavenger hunt fundraiser guide](/guides/fundraiser-scavenger-hunt/) for a worked example.
+The earlier $15 per family / $5 community split is historical and is not a current fundraiser offer. A fundraiser arrangement requires written scope and terms before promotion. See the [scavenger hunt fundraiser guide](/guides/fundraiser-scavenger-hunt/) for a worked example.
 
 ## Questions
 

@@ -41,6 +41,8 @@ howto:
         weekend.
 ---
 
+**Paid kits are live** — use the [tiers page](/tiers/) to buy a kit.
+
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
 
 ## Running a quest for a youth group

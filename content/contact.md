@@ -30,8 +30,7 @@ For the fastest reply, include:
 **Book a kit.** Community, office, youth group, or a form-your-own event (by arrangement — flat kits are generic, not customized per buyer). See
 [Pricing →](/pricing/) and [Tiers →](/tiers/).
 
-**Run a fundraiser.** Community kits can split revenue: families pay $15,
-your community keeps $5. See [Pricing →](/pricing/).
+**Run a fundraiser.** The earlier $15 per family / $5 community split is historical and is not a current offer. See [Pricing →](/pricing/).
 
 **Join the party-rental waitlist.** Tables, chairs, grills, cornhole, and yard
 games are Phase 2. Get on the list and you'll hear first.
@@ -63,5 +62,4 @@ and the stop number if you have them.
 
 ## Based in
 
-New Smyrna Beach, Volusia County, Florida. Remote support worldwide; local
-events in Volusia County.
+**New Smyrna Beach, Volusia County, Florida.** Remote inquiries are welcome; support coverage and event delivery locations are confirmed in writing for each event before payment or announcement.

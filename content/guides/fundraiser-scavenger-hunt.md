@@ -33,6 +33,8 @@ howto:
         payout or feature the Lab has not confirmed.
 ---
 
+**Paid kits are live** — use the [tiers page](/tiers/) to buy a kit.
+
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
 
 ## How the fundraiser model works
