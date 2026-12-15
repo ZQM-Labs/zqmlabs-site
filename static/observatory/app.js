@@ -13,25 +13,39 @@
     setStatus('Map library unavailable. No permit or district dataset is published in this demonstration.');
     return;
   }
-  var map = new maplibregl.Map({
-    container: 'observatory-map',
-    style: {
-      version: 8,
-      sources: {
-        streets: {
-          type: 'raster',
-          tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
-          tileSize: 256,
-          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-        }
+  if (typeof maplibregl.supported !== 'function' || !maplibregl.supported()) {
+    setStatus('Interactive mapping is unavailable in this browser. No permit or district dataset is published in this demonstration.');
+    mapEl.setAttribute('role', 'img');
+    mapEl.setAttribute('aria-label', 'Interactive map unavailable. No permit or district dataset is published.');
+    return;
+  }
+  var map;
+  try {
+    map = new maplibregl.Map({
+      container: 'observatory-map',
+      style: {
+        version: 8,
+        sources: {
+          streets: {
+            type: 'raster',
+            tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+            tileSize: 256,
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          }
+        },
+        layers: [{ id: 'basemap-streets', type: 'raster', source: 'streets' }]
       },
-      layers: [{ id: 'basemap-streets', type: 'raster', source: 'streets' }]
-    },
-    center: [-82.0, 28.0],
-    zoom: 6,
-    attributionControl: true,
-    cooperativeGestures: true
-  });
+      center: [-82.0, 28.0],
+      zoom: 6,
+      attributionControl: true,
+      cooperativeGestures: true
+    });
+  } catch (error) {
+    setStatus('Interactive map could not be initialized. No permit or district dataset is published in this demonstration.');
+    mapEl.setAttribute('role', 'img');
+    mapEl.setAttribute('aria-label', 'Interactive map could not be initialized. No permit or district dataset is published.');
+    return;
+  }
   map.addControl(new maplibregl.NavigationControl(), 'top-right');
   map.addControl(new maplibregl.FullscreenControl(), 'top-right');
   map.on('load', function () {
