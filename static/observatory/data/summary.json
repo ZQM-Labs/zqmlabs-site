@@ -1,189 +1,27 @@
 {
- "title": "ZQM Observatory - Permit Intelligence map summary",
- "snapshot_date": "2026-12-14",
- "generated_at": "2026-12-14T13:43:42.323454+00:00",
- "license": "UNDECIDED",
- "license_note": "UNDECIDED - pending owner decision on the open/commercial boundary; do not redistribute as open data",
- "publisher_note": "ZQM is Alex Zelenski's portfolio pen name, not a registered entity.",
- "method": "Counts and RAI aging derived directly from the local permit-intelligence database; geometry only from the cited verified public GIS sources, full-detail as published with no simplification, generalization, or coordinate rounding; demo records labeled demo; demo overlay polygons excluded from map layers.",
- "geometry_method": "full-detail geometry as published by the source; no simplification, generalization, or coordinate rounding applied by this export (fetch omits maxAllowableOffset and geometryPrecision so source coordinate precision is returned)",
- "stats": {
-  "permits_total": 3,
-  "permits_by_agency": {
-   "SJRWMD": 3
+  "title": "ZQM Observatory — public demonstration status",
+  "snapshot_date": "2026-12-15",
+  "generated_at": "2026-12-15T00:00:00Z",
+  "license": "No permit or district dataset published",
+  "publisher_note": "Public interface demonstration only.",
+  "method": "Source-derived permit and district features are withheld pending source-specific rights, privacy, and publication review. No inference about agency activity or statewide coverage is made.",
+  "stats": {
+    "permits_total": 0,
+    "permits_with_coordinates": 0,
+    "permits_without_coordinates": 0,
+    "documents_total": 0,
+    "documents_demo": 0,
+    "documents_live": 0,
+    "rai": {
+      "total": 0,
+      "open": 0,
+      "demo_items": 0,
+      "live_items": 0
+    },
+    "geo_features_total": 0
   },
-  "permits_with_coordinates": 3,
-  "permits_without_coordinates": 0,
-  "documents_total": 210,
-  "documents_demo": 10,
-  "documents_live": 200,
-  "rai": {
-   "total": 20,
-   "open": 20,
-   "by_status": {
-    "unresolved_gap": 20
-   },
-   "by_discipline": {
-    "legal/administrative": 1,
-    "operations & maintenance": 8,
-    "species/wildlife": 1,
-    "stormwater": 4,
-    "water quality/nutrients": 1,
-    "wetlands/environmental": 5
-   },
-   "demo_items": 20,
-   "live_items": 0,
-   "items_with_deadline": 0,
-   "items_without_deadline": 20,
-   "age_basis": "days from RAI source-document published_at to the snapshot date; items carry no deadline in the database unless counted above",
-   "age_days_min": 340,
-   "age_days_max": 453,
-   "age_days_median": 453,
-   "age_buckets": {
-    "181_365d": 1,
-    "over_365d": 19
-   },
-   "as_of": "2026-12-14"
-  },
-  "demo_geo_features_excluded": 15,
-  "geo_features_total": 15
- },
- "districts": [
-  {
-   "agency": "NWFWMD",
-   "name": "Northwest Florida Water Management District",
-   "status": "integrated-verified",
-   "note": "/restapi-nw/ prmtDocs index + projectDtls live-verified 2026-12-13; metadata-only",
-   "permits_in_database": 0,
-   "geometry_source": "none wired yet; permits export with null geometry",
-   "watchlist": [
-    {
-     "permit_no": "333789",
-     "sequences": [
-      "1"
-     ],
-     "label": "IND-113-333789-1 Mayburn Bridge Road Subdivision (live-verified 2026-12-13)",
-     "enabled": true
-    }
-   ]
-  },
-  {
-   "agency": "SFWMD",
-   "name": "South Florida Water Management District",
-   "status": "partial",
-   "note": "public ArcGIS ERP application/permit metadata live-verified 2026-12-13; document/RAI surface login-walled, not collected",
-   "permits_in_database": 0,
-   "geometry_source": "public GIS boundary layer wired and exercised 2026-12-14 for watchlist permit 49-116453-P (geometry returned; that permit is not in the database, so it is not exported as a permit)",
-   "watchlist": [
-    {
-     "permit_no": "49-116453-P",
-     "sequences": [],
-     "label": "49-116453-P Cross Prairie Parkway Extension (ArcGIS metadata live-verified 2026-12-13; no documents/RAI)",
-     "enabled": true
-    }
-   ]
-  },
-  {
-   "agency": "SJRWMD",
-   "name": "St. Johns River Water Management District",
-   "status": "integrated-verified",
-   "note": "prmtDocs document-metadata index live-verified 2026-12-13; metadata-only (downloads robots-disallowed)",
-   "permits_in_database": 3,
-   "geometry_source": "verified public GIS boundary layer wired and exercised",
-   "watchlist": [
-    {
-     "permit_no": "15570",
-     "sequences": [
-      "92",
-      "97",
-      "104"
-     ],
-     "label": "Surge / Graham Woods (demo seed + live index)",
-     "enabled": true
-    }
-   ]
-  },
-  {
-   "agency": "SRWMD",
-   "name": "Suwannee River Water Management District",
-   "status": "integrated-verified",
-   "note": "/restapi-sr/ prmtDocs index live-verified 2026-12-13 against two known permits; metadata-only",
-   "permits_in_database": 0,
-   "geometry_source": "none wired yet; permits export with null geometry",
-   "watchlist": [
-    {
-     "permit_no": "ERP-075-255794-1",
-     "sequences": [
-      "1"
-     ],
-     "label": "ERP-075-255794-1 Levy (live-verified 2026-12-13)",
-     "enabled": true
-    }
-   ]
-  },
-  {
-   "agency": "SWFWMD",
-   "name": "Southwest Florida Water Management District",
-   "status": "partial-blocked",
-   "note": "collector built dark (fail-closed); robots posture unverified 2026-12-13 (egress blocked, search host 403); no live verification yet",
-   "permits_in_database": 0,
-   "geometry_source": "none wired yet; permits export with null geometry",
-   "watchlist": [
-    {
-     "permit_no": "900116",
-     "sequences": [],
-     "label": "Application 900116 Betz Farm Street (DISABLED: robots/egress unverified 2026-12-13; collector fail-closed)",
-     "enabled": false
-    }
-   ]
-  }
- ],
- "coordinate_gaps": [],
- "sources": [
-  {
-   "name": "SJRWMD ERP project boundaries (Pending layer)",
-   "url": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1/query",
-   "layer_url": "https://permitting.sjrwmd.com/arcgis02/rest/services/SJRWMD/EPermit_ERP/MapServer/1",
-   "retrieved_at": "2026-12-14T13:43:01.149578+00:00",
-   "features": 3,
-   "geometry_method": "full-detail geometry as published by the source; no simplification, generalization, or coordinate rounding applied by this export (fetch omits maxAllowableOffset and geometryPrecision so source coordinate precision is returned)",
-   "note": "Full-detail geometry as published. Applicant-supplied location-map polygons (generally 1:24,000 USGS quad / DOQ quality per layer description); screening-grade, not surveyed footprints. Robots: permitting.sjrwmd.com disallows /apps, /nwapps, /srapps only; /arcgis02 is allowed."
-  },
-  {
-   "name": "Florida water management district boundaries",
-   "url": "https://www25.swfwmd.state.fl.us/arcgis12/rest/services/BaseVector/WMDBoundary/MapServer/1/query",
-   "layer_url": "https://www25.swfwmd.state.fl.us/arcgis12/rest/services/BaseVector/WMDBoundary/MapServer/1",
-   "retrieved_at": "2026-12-14T13:43:01.149578+00:00",
-   "features": 5,
-   "geometry_method": "full-detail geometry as published by the source; no simplification, generalization, or coordinate rounding applied by this export (fetch omits maxAllowableOffset and geometryPrecision so source coordinate precision is returned)",
-   "note": "Full-detail geometry as published. SWFWMD public BaseVector/WMDBoundary service; service description states public use is allowed (available 06:00-22:00 daily). www25.swfwmd.state.fl.us has no robots.txt (HTTP 404). FDEP alternate https://ca.dep.state.fl.us/arcgis/rest/services/External_Services/FCO_WaterResourceCautionAreas/MapServer/0 was tried 2026-12-14: layer metadata answered but query requests timed out repeatedly, so it was not used."
-  }
- ],
- "monitor_runs_recent": [
-  {
-   "source": "sjrwmd:live",
-   "started_at": "2026-12-14T13:14:23+00:00",
-   "finished_at": "2026-12-14T13:14:30+00:00",
-   "status": "ok",
-   "error": null,
-   "docs_seen": 200,
-   "docs_new": 0,
-   "docs_changed": 0
-  },
-  {
-   "source": "sjrwmd:live (recorded 2026-12-13; replayed offline during audit-fix reseed)",
-   "started_at": "2026-12-14T04:41:07+00:00",
-   "finished_at": "2026-12-14T04:41:07+00:00",
-   "status": "ok",
-   "error": null,
-   "docs_seen": 200,
-   "docs_new": 200,
-   "docs_changed": 0
-  }
- ],
- "layers": {
-  "districts.geojson": "five WMD boundaries, full-detail geometry as published",
-  "permits.geojson": "permit inventory; full-detail boundary polygon as published where verified, else null geometry",
-  "permit-points.geojson": "derived boundary-centroid marker points (full computed precision, not rounded)"
- }
+  "districts": [],
+  "publication_status": "withheld_pending_review",
+  "publication_authorized": false,
+  "note": "Zero features in this public snapshot means no source-derived features are being published here; it does not mean zero permits, zero activity, or complete coverage."
 }
