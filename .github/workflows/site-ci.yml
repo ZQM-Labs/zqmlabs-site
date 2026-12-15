@@ -103,6 +103,10 @@ jobs:
           mv static/experiments/daily-geo-mystery "${RUNNER_TEMP}/daily-geo-mystery-not-published"
       - name: Build Hugo site
         run: hugo --gc --minify
+      - name: Enforce withheld Observatory public snapshot
+        run: |
+          node scripts/check-observatory-public-snapshot.mjs --self-test
+          node scripts/check-observatory-public-snapshot.mjs .
       - name: Verify dual-brand preview routes and commercial boundaries
         run: node --test tests/dual-brand-preview.test.cjs
       - name: Guard published Stripe offer identities and expired-access warnings
