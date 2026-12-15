@@ -47,11 +47,16 @@ function inspectDataDirectory(directory, label, failures) {
   if (!/zero features[\s\S]*does not mean zero permits[\s\S]*zero activity[\s\S]*complete coverage/i.test(summary.note || "")) {
     failures.push(label + "/summary.json: required zero-data interpretation warning is missing");
   }
-  if (!summary.stats || Object.values(summary.stats).some(value =>
-    typeof value === "number" && value !== 0)) {
+  const hasNonZeroCount = value => {
+    if (typeof value === "number") return value !== 0;
+    if (Array.isArray(value)) return value.some(hasNonZeroCount);
+    if (value && typeof value === "object") return Object.values(value).some(hasNonZeroCount);
+    return false;
+  };
+  if (!summary.stats || hasNonZeroCount(summary.stats)) {
     failures.push(label + "/summary.json: published snapshot counts must remain zero");
   }
-  if (Array.isArray(summary.districts) && summary.districts.length !== 0) {
+  if (!Array.isArray(summary.districts) || summary.districts.length !== 0) {
     failures.push(label + "/summary.json: district records must remain withheld");
   }
 }
