@@ -46,6 +46,8 @@ howto:
         seating and distance, and put an adult with young teams.
 ---
 
+**Paid kits are live** — use the [tiers page](/tiers/) to buy a kit.
+
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
 
 ## Choosing the quest

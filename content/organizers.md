@@ -59,7 +59,7 @@ moment. Kit access still expires after the October 30–November 1, 2026 window.
 **A puzzle is too hard for a young team.** Every stop has **three hints**,
 revealed one at a time. Hints never block a finish.
 
-**Something is actually broken.** Email the Lab. Limited, best-effort remote support is included through your event window; it is not a monitored phone line, and replies may be delayed on Halloween.
+**Something is actually broken.** Email the Lab. The archived format included limited, best-effort email support through that event window; it is not a monitored phone line, and replies may be delayed on Halloween.
 
 ## What you never have to do
 

@@ -13,6 +13,8 @@ faq:
     a: "Yes. Four comfort levels (Cozy, Spooky, After Dark, Overdrive) let children and adults play the same quest, and teams of four to eight work best with an adult per team for younger players."
 ---
 
+**Paid kits are live** — use the [tiers page](/tiers/) to buy a kit.
+
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
 
 ## What geocaching is — and who it fits best
@@ -35,7 +37,7 @@ A location quest is a story-driven scavenger hunt built for a group: a team foll
 - **Where:** your venue or a coordinated local setting — not a fixed route someone else chose.
 - **Story:** yes, written for the event. A wandering wisp who lost her lights; a farmer whose pumpkins escaped; a winter festival with a hidden secret.
 - **Device:** the browser. No app to install, no account to make.
-- **Cost:** one flat fee — Family Night $49 (or $25 with code FAMILY25 at checkout), Community $199, Office Team $349, Office Event $499. No per-player charges.
+- **Cost:** one flat fee — Family Night $49 (the former FAMILY25 Halloween promotion is historical and no longer valid), Community $199, Office Team $349, Office Event $499. No per-player charges.
 
 ## How they differ
 
@@ -62,4 +64,4 @@ Say it plainly: if you are a solo player, a container collector, or someone who 
 
 ## Try the demo first
 
-Play the [free browser demo](/games/hunt-for-wisps/) first: six stops, four comfort levels, no app, no account. If your group is in Volusia County, the [local pages](/locations/) show where a quest can be coordinated. Then look at the [Family Night tier](/tiers/) — $49, or $25 with code FAMILY25 at checkout — and pick the kit that fits your group.
+Play the [free browser demo](/games/hunt-for-wisps/) first: six stops, four comfort levels, no app, no account. If your group is in Volusia County, the [local pages](/locations/) show where a quest can be coordinated. Then look at the [Family Night tier](/tiers/) — $49; the former FAMILY25 Halloween promotion is historical and no longer valid — and pick the kit that fits your group.

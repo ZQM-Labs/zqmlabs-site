@@ -8,7 +8,7 @@ faq:
   - q: "How many people can play an outdoor escape game?"
     a: "One small team at a time for most outdoor escape formats — the puzzles are built for a group crowded around one problem. A location quest scales further: teams of four to eight play the same route in parallel, so a whole company or community can play at once."
   - q: "What if it rains on the day?"
-    a: "An indoor escape room does not care about rain. An outdoor game needs a plan: a multi-day event window lets teams pick a dry moment, and the Lab will extend a window if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one weather plan that fails."
+    a: "An indoor escape room does not care about rain. An outdoor game needs a plan: a multi-day event window lets teams pick a dry moment, and ask the Lab to extend a window if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one weather plan that fails."
   - q: "Which costs more?"
     a: "It depends on the group. Indoor escape rooms are usually priced per person, which adds up fast for a large team. A ZQM Labs quest is a flat fee — Family Night $49, Community $199, Office Team $349, Office Event $499 — with no per-player charges, so the price does not grow with the headcount."
   - q: "Which is better for a large group?"
@@ -107,7 +107,7 @@ whole company or community can play at once.
 <summary>What if it rains on the day?</summary>
 
 An indoor escape room does not care about rain. An outdoor game needs a plan: a multi-day event window lets
-teams pick a dry moment, and the Lab will extend a window if a real storm wipes out the weekend — ask, don't
+teams pick a dry moment, and ask the Lab to extend a window if a real storm wipes out the weekend — ask, don't
 assume. A single fixed date with no flexibility is the one weather plan that fails.
 
 </details>

@@ -10,7 +10,7 @@ faq:
   - q: "How much supervision do kids need?"
     a: "An adult per team is the rule for groups with children — the adult holds the phone, reads the puzzles, and keeps the team together. Youth groups need their own adult leaders; the Lab supplies the game, not the supervision. See the youth-group guide for the full picture."
   - q: "What happens if it rains?"
-    a: "Florida showers pass. A multi-day event window lets teams pick a dry moment, and the Lab will extend a window if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one weather plan that fails."
+    a: "Florida showers pass. A multi-day event window lets teams pick a dry moment, and ask the Lab to extend a window if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one weather plan that fails."
   - q: "What can families play outdoors without screens?"
     a: >-
       A location quest. The printed kit carries the story and the puzzles,
@@ -21,6 +21,8 @@ faq:
       No. One phone per team, held by the adult. The adult reads the puzzles
       and keeps the team together; the kids solve them.
 ---
+
+**Paid kits are live** — use the [tiers page](/tiers/) to buy a kit.
 
 <!-- markdownlint-disable MD013 MD033 -->
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
@@ -120,7 +122,7 @@ supervision. See the youth-group guide for the full picture.
 <details>
 <summary>What happens if it rains?</summary>
 
-Florida showers pass. A multi-day event window lets teams pick a dry moment, and the Lab will extend a window
+Florida showers pass. A multi-day event window lets teams pick a dry moment, and ask the Lab to extend a window
 if a real storm wipes out the weekend — ask, don't assume. A single fixed date with no flexibility is the one
 weather plan that fails.
 
