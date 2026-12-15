@@ -144,6 +144,20 @@ function selfTest() {
     summary.publication_authorized = false;
     fs.writeFileSync(summaryPath, JSON.stringify(summary));
 
+    // Nested aggregate counters must be checked recursively, not just at the top level.
+    summary.stats.rai.open = 1;
+    fs.writeFileSync(summaryPath, JSON.stringify(summary));
+    assert(checkSnapshot(root).some(failure => failure.includes("published snapshot counts must remain zero")));
+    summary.stats.rai.open = 0;
+    fs.writeFileSync(summaryPath, JSON.stringify(summary));
+
+    // Missing district metadata is not a valid withheld snapshot.
+    delete summary.districts;
+    fs.writeFileSync(summaryPath, JSON.stringify(summary));
+    assert(checkSnapshot(root).some(failure => failure.includes("district records must remain withheld")));
+    summary.districts = [];
+    fs.writeFileSync(summaryPath, JSON.stringify(summary));
+
     const appPath = path.join(root, "public", "observatory", "app.js");
     fs.writeFileSync(appPath, 'fetch("/observatory/data/permits.geojson")');
     assert(checkSnapshot(root).some(failure => failure.includes("must not retrieve Observatory data")));
