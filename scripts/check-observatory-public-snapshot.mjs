@@ -26,6 +26,8 @@ const forbiddenTextPatterns = [
   { label: "street address pattern", pattern: /\b\d{1,6}\s+[A-Z][A-Za-z0-9.'#\-\s]{2,45}\b(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd|Court|Ct|Way|Trail|Highway|Hwy)\b/i }
 ];
 const sensitiveJsonKeyPattern = /(?:^|_)(?:name|nm|email|e_mail|phone|telephone|tel|address|addr|applicant|owner|contact|permittee|representative|agent|engineer)(?:$|_)/i;
+// Only the explicitly configured public site contact is exempt from generic email-pattern detection.
+const allowedPublicContactEmails = new Set(["zqmcomputing@gmail.com"]);
 const MAX_PUBLIC_FILE_BYTES = 5 * 1024 * 1024;
 
 function readJson(file, failures) {
@@ -71,8 +73,12 @@ function inspectDataDirectory(directory, label, failures) {
 }
 
 function inspectSensitiveText(content, label, failures) {
+  const sanitized = [...allowedPublicContactEmails].reduce(
+    (value, email) => value.replaceAll(email, ""),
+    content
+  );
   for (const item of forbiddenTextPatterns) {
-    if (item.pattern.test(content)) failures.push(label + ": contains " + item.label);
+    if (item.pattern.test(sanitized)) failures.push(label + ": contains " + item.label);
   }
 }
 
@@ -216,7 +222,9 @@ function selfTest() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "zqm-observatory-gate-"));
   try {
     writeFixture(root);
-    assert.deepEqual(checkSnapshot(root), [], "valid withheld snapshot should pass");
+    const publicIndex = path.join(root, "public", "observatory", "index.html");
+    fs.writeFileSync(publicIndex, '<a href="mailto:zqmcomputing@gmail.com">Contact</a>');
+    assert.deepEqual(checkSnapshot(root), [], "valid withheld snapshot and configured public contact should pass");
 
     const publicPermits = path.join(root, "public", "observatory", "data", "permits.geojson");
     fs.writeFileSync(publicPermits, JSON.stringify({ type: "FeatureCollection", features: [{ type: "Feature" }] }));
