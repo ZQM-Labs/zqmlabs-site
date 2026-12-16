@@ -21,10 +21,11 @@ const forbiddenJsonKeys = new Set([
   "latitude", "longitude", "lat", "lon"
 ]);
 const forbiddenTextPatterns = [
-  { label: "email address pattern", pattern: /[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/i },
-  { label: "phone number pattern", pattern: /\\b(?:\\+?1[-.\\s]?)?(?:\\(\\d{3}\\)|\\d{3})[-.\\s]?\\d{3}[-.\\s]?\\d{4}\\b/ },
-  { label: "street address pattern", pattern: /\\b\\d{1,6}\\s+[A-Z][A-Za-z0-9.'#\\-\\s]{2,45}\\b(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd|Court|Ct|Way|Trail|Highway|Hwy)\\b/i }
+  { label: "email address pattern", pattern: /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i },
+  { label: "phone number pattern", pattern: /\b(?:\+?1[-.\s]?)?(?:\(\d{3}\)|\d{3})[-.\s]?\d{3}[-.\s]?\d{4}\b/ },
+  { label: "street address pattern", pattern: /\b\d{1,6}\s+[A-Z][A-Za-z0-9.'#\-\s]{2,45}\b(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd|Court|Ct|Way|Trail|Highway|Hwy)\b/i }
 ];
+const sensitiveJsonKeyPattern = /(?:^|_)(?:name|nm|email|e_mail|phone|telephone|tel|address|addr|applicant|owner|contact|permittee|representative|agent|engineer)(?:$|_)/i;
 const MAX_PUBLIC_FILE_BYTES = 5 * 1024 * 1024;
 
 function readJson(file, failures) {
@@ -102,7 +103,8 @@ function inspectJsonTree(value, label, failures, fileKind) {
     failures.push(label + ": every published GeoJSON FeatureCollection must be empty pending review");
   }
   for (const [key, child] of Object.entries(value)) {
-    if (forbiddenJsonKeys.has(key.toLowerCase())) {
+    const normalizedKey = key.replace(/([a-z0-9])([A-Z])/g, "$1_$2").toLowerCase();
+    if (forbiddenJsonKeys.has(key.toLowerCase()) || sensitiveJsonKeyPattern.test(normalizedKey)) {
       failures.push(label + ": contains withheld field " + key);
     }
     if (key === "features" && Array.isArray(child) && child.length !== 0) {
@@ -257,12 +259,16 @@ function selfTest() {
     fs.mkdirSync(path.dirname(contact), { recursive: true });
     fs.writeFileSync(contact, JSON.stringify({
       owner_name: "Sensitive",
+      INSP_ENG_AD_NAME: "Sensitive",
+      MAIL_ADDR: "123 Example Street",
       email: "person@example.com",
       phone: "555-555-0100",
       address: "123 Example Street"
     }));
     const contactFailures = checkSnapshot(root);
     assert(contactFailures.some(failure => failure.includes("withheld field owner_name")));
+    assert(contactFailures.some(failure => failure.includes("withheld field INSP_ENG_AD_NAME")));
+    assert(contactFailures.some(failure => failure.includes("withheld field MAIL_ADDR")));
     assert(contactFailures.some(failure => failure.includes("email address pattern")));
     assert(contactFailures.some(failure => failure.includes("phone number pattern")));
     assert(contactFailures.some(failure => failure.includes("street address pattern")));
