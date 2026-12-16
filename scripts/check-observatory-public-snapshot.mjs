@@ -11,9 +11,20 @@ const forbiddenPublicText = [
   "UF 705 Housing Development", "15570"
 ];
 const forbiddenJsonKeys = new Set([
-  "applicant", "applicant_name", "email", "phone", "source_url",
-  "document_text", "local_path", "latitude", "longitude", "lat", "lon"
+  "applicant", "applicant_name", "applicantname", "owner", "owner_name",
+  "ownername", "property_owner", "permittee", "permittee_name",
+  "contact", "contact_name", "contact_email", "email", "email_address",
+  "phone", "phone_number", "telephone", "home_telephone", "address",
+  "street_address", "mailing_address", "physical_address",
+  "representative", "authorized_representative", "person_name",
+  "agent", "engineer", "source_url", "document_text", "local_path",
+  "latitude", "longitude", "lat", "lon"
 ]);
+const forbiddenTextPatterns = [
+  { label: "email address pattern", pattern: /[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/i },
+  { label: "phone number pattern", pattern: /\\b(?:\\+?1[-.\\s]?)?(?:\\(\\d{3}\\)|\\d{3})[-.\\s]?\\d{3}[-.\\s]?\\d{4}\\b/ },
+  { label: "street address pattern", pattern: /\\b\\d{1,6}\\s+[A-Z][A-Za-z0-9.'#\\-\\s]{2,45}\\b(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd|Court|Ct|Way|Trail|Highway|Hwy)\\b/i }
+];
 const MAX_PUBLIC_FILE_BYTES = 5 * 1024 * 1024;
 
 function readJson(file, failures) {
@@ -58,6 +69,12 @@ function inspectDataDirectory(directory, label, failures) {
   }
 }
 
+function inspectSensitiveText(content, label, failures) {
+  for (const item of forbiddenTextPatterns) {
+    if (item.pattern.test(content)) failures.push(label + ": contains " + item.label);
+  }
+}
+
 function inspectText(file, label, failures) {
   let content;
   try { content = fs.readFileSync(file, "utf8"); }
@@ -70,6 +87,7 @@ function inspectText(file, label, failures) {
       failures.push(label + ": contains withheld permit reference " + token);
     }
   }
+  inspectSensitiveText(content, label, failures);
   return content;
 }
 
@@ -126,6 +144,7 @@ function scanPublicTree(root, failures) {
         continue;
       }
       const content = buffer.toString("utf8");
+      inspectSensitiveText(content, label, failures);
       for (const token of forbiddenPublicText) {
         if (content.toLowerCase().includes(token.toLowerCase())) {
           failures.push(label + ": contains withheld permit reference " + token);
@@ -233,6 +252,21 @@ function selfTest() {
     assert(nestedFailures.some(failure => failure.includes("every published GeoJSON FeatureCollection must be empty")));
     assert(nestedFailures.some(failure => failure.includes("withheld field applicant_name")));
     fs.rmSync(path.dirname(nested), { recursive: true, force: true });
+
+    const contact = path.join(root, "public", "observatory", "assets", "contact.json");
+    fs.mkdirSync(path.dirname(contact), { recursive: true });
+    fs.writeFileSync(contact, JSON.stringify({
+      owner_name: "Sensitive",
+      email: "person@example.com",
+      phone: "555-555-0100",
+      address: "123 Example Street"
+    }));
+    const contactFailures = checkSnapshot(root);
+    assert(contactFailures.some(failure => failure.includes("withheld field owner_name")));
+    assert(contactFailures.some(failure => failure.includes("email address pattern")));
+    assert(contactFailures.some(failure => failure.includes("phone number pattern")));
+    assert(contactFailures.some(failure => failure.includes("street address pattern")));
+    fs.rmSync(path.dirname(contact), { recursive: true, force: true });
 
     const contentPath = path.join(root, "content", "observatory.md");
     fs.writeFileSync(contentPath, "Previously published SJRWMD-15570-92 record.");
