@@ -1,27 +1,24 @@
 #!/usr/bin/env node
-// Fail closed if the public Observatory snapshot stops being explicitly withheld.
+// Fail closed if any generated Observatory asset exposes withheld source data.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
-const requiredCollections = [
-  "permits.geojson",
-  "permit-points.geojson",
-  "districts.geojson"
-];
+const requiredCollections = ["permits.geojson", "permit-points.geojson", "districts.geojson"];
 const forbiddenPublicText = [
-  "SJRWMD-15570",
-  "UF Surge Area Flooding",
-  "Graham Stormwater Improvements",
-  "UF 705 Housing Development",
-  "15570"
+  "SJRWMD-15570", "UF Surge Area Flooding", "Graham Stormwater Improvements",
+  "UF 705 Housing Development", "15570"
 ];
+const forbiddenJsonKeys = new Set([
+  "applicant", "applicant_name", "email", "phone", "source_url",
+  "document_text", "local_path", "latitude", "longitude", "lat", "lon"
+]);
+const MAX_PUBLIC_FILE_BYTES = 5 * 1024 * 1024;
 
 function readJson(file, failures) {
-  try {
-    return JSON.parse(fs.readFileSync(file, "utf8"));
-  } catch (error) {
+  try { return JSON.parse(fs.readFileSync(file, "utf8")); }
+  catch (error) {
     failures.push(file + ": invalid or unreadable JSON (" + error.message + ")");
     return null;
   }
@@ -63,9 +60,8 @@ function inspectDataDirectory(directory, label, failures) {
 
 function inspectText(file, label, failures) {
   let content;
-  try {
-    content = fs.readFileSync(file, "utf8");
-  } catch (error) {
+  try { content = fs.readFileSync(file, "utf8"); }
+  catch (error) {
     failures.push(label + ": missing or unreadable (" + error.message + ")");
     return;
   }
@@ -75,6 +71,77 @@ function inspectText(file, label, failures) {
     }
   }
   return content;
+}
+
+function inspectJsonTree(value, label, failures, fileKind) {
+  if (!value || typeof value !== "object") return;
+  if (Array.isArray(value)) {
+    for (const child of value) inspectJsonTree(child, label, failures, fileKind);
+    return;
+  }
+  if (fileKind === "geojson" && value.type === "FeatureCollection" &&
+      (!Array.isArray(value.features) || value.features.length !== 0)) {
+    failures.push(label + ": every published GeoJSON FeatureCollection must be empty pending review");
+  }
+  for (const [key, child] of Object.entries(value)) {
+    if (forbiddenJsonKeys.has(key.toLowerCase())) {
+      failures.push(label + ": contains withheld field " + key);
+    }
+    if (key === "features" && Array.isArray(child) && child.length !== 0) {
+      failures.push(label + ": non-empty feature arrays are prohibited pending review");
+    }
+    if (key === "districts" && Array.isArray(child) && child.length !== 0) {
+      failures.push(label + ": district records are prohibited pending review");
+    }
+    inspectJsonTree(child, label, failures, fileKind);
+  }
+}
+
+function scanPublicTree(root, failures) {
+  if (!fs.existsSync(root)) {
+    failures.push(root + ": generated Observatory directory is missing");
+    return;
+  }
+  const visit = directory => {
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      const file = path.join(directory, entry.name);
+      const label = path.relative(root, file).split(path.sep).join("/");
+      const stat = fs.lstatSync(file);
+      if (stat.isSymbolicLink()) {
+        failures.push(label + ": symlinks are prohibited in generated Observatory output");
+        continue;
+      }
+      if (entry.isDirectory()) { visit(file); continue; }
+      if (!entry.isFile()) {
+        failures.push(label + ": unsupported filesystem entry in generated Observatory output");
+        continue;
+      }
+      if (stat.size > MAX_PUBLIC_FILE_BYTES) {
+        failures.push(label + ": exceeds the public artifact scan size limit");
+        continue;
+      }
+      const buffer = fs.readFileSync(file);
+      if (buffer.includes(0)) {
+        failures.push(label + ": binary asset is not permitted in the withheld Observatory output");
+        continue;
+      }
+      const content = buffer.toString("utf8");
+      for (const token of forbiddenPublicText) {
+        if (content.toLowerCase().includes(token.toLowerCase())) {
+          failures.push(label + ": contains withheld permit reference " + token);
+        }
+      }
+      if (/\.(?:json|geojson)$/i.test(file)) {
+        try {
+          const parsed = JSON.parse(content);
+          inspectJsonTree(parsed, label, failures, /\.geojson$/i.test(file) ? "geojson" : "json");
+        } catch (error) {
+          failures.push(label + ": invalid JSON (" + error.message + ")");
+        }
+      }
+    }
+  };
+  visit(root);
 }
 
 function inspectApp(file, label, failures) {
@@ -97,6 +164,7 @@ export function checkSnapshot(root) {
   inspectApp(path.join(built, "app.js"), "public/observatory/app.js", failures);
   inspectText(path.join(built, "index.html"), "public/observatory/index.html", failures);
   inspectText(path.join(root, "content", "observatory.md"), "content/observatory.md", failures);
+  scanPublicTree(built, failures);
   return failures;
 }
 
@@ -118,9 +186,7 @@ function writeFixture(root) {
     fs.writeFileSync(path.join(directory, "summary.json"), JSON.stringify(summary));
     for (const name of requiredCollections) fs.writeFileSync(path.join(directory, name), JSON.stringify(empty));
   }
-  for (const directory of [source, built]) {
-    fs.writeFileSync(path.join(directory, "app.js"), "/* basemap-only shell */");
-  }
+  for (const directory of [source, built]) fs.writeFileSync(path.join(directory, "app.js"), "/* basemap-only shell */");
   fs.writeFileSync(path.join(built, "index.html"), "<html><body>Withheld pending review. Zero features do not imply zero activity.</body></html>");
   fs.writeFileSync(path.join(root, "content", "observatory.md"), "The Observatory public demonstration.");
 }
@@ -133,7 +199,7 @@ function selfTest() {
 
     const publicPermits = path.join(root, "public", "observatory", "data", "permits.geojson");
     fs.writeFileSync(publicPermits, JSON.stringify({ type: "FeatureCollection", features: [{ type: "Feature" }] }));
-    assert(checkSnapshot(root).some(failure => failure.includes("must be an empty FeatureCollection")));
+    assert(checkSnapshot(root).some(failure => failure.includes("empty FeatureCollection")));
     fs.writeFileSync(publicPermits, JSON.stringify({ type: "FeatureCollection", features: [] }));
 
     const summaryPath = path.join(root, "static", "observatory", "data", "summary.json");
@@ -142,17 +208,10 @@ function selfTest() {
     fs.writeFileSync(summaryPath, JSON.stringify(summary));
     assert(checkSnapshot(root).some(failure => failure.includes("publication_authorized must be false")));
     summary.publication_authorized = false;
-    fs.writeFileSync(summaryPath, JSON.stringify(summary));
-
-    // Nested aggregate counters must be checked recursively, not just at the top level.
-    summary.stats.rai = { open: 0 };
-    summary.stats.rai.open = 1;
+    summary.stats.rai = { open: 1 };
     fs.writeFileSync(summaryPath, JSON.stringify(summary));
     assert(checkSnapshot(root).some(failure => failure.includes("published snapshot counts must remain zero")));
     summary.stats.rai.open = 0;
-    fs.writeFileSync(summaryPath, JSON.stringify(summary));
-
-    // Missing district metadata is not a valid withheld snapshot.
     delete summary.districts;
     fs.writeFileSync(summaryPath, JSON.stringify(summary));
     assert(checkSnapshot(root).some(failure => failure.includes("district records must remain withheld")));
@@ -163,6 +222,17 @@ function selfTest() {
     fs.writeFileSync(appPath, 'fetch("/observatory/data/permits.geojson")');
     assert(checkSnapshot(root).some(failure => failure.includes("must not retrieve Observatory data")));
     fs.writeFileSync(appPath, "/* basemap-only shell */");
+
+    const nested = path.join(root, "public", "observatory", "assets", "hidden-records.geojson");
+    fs.mkdirSync(path.dirname(nested), { recursive: true });
+    fs.writeFileSync(nested, JSON.stringify({
+      type: "FeatureCollection",
+      features: [{ type: "Feature", properties: { applicant_name: "Sensitive" }, geometry: null }]
+    }));
+    const nestedFailures = checkSnapshot(root);
+    assert(nestedFailures.some(failure => failure.includes("every published GeoJSON FeatureCollection must be empty")));
+    assert(nestedFailures.some(failure => failure.includes("withheld field applicant_name")));
+    fs.rmSync(path.dirname(nested), { recursive: true, force: true });
 
     const contentPath = path.join(root, "content", "observatory.md");
     fs.writeFileSync(contentPath, "Previously published SJRWMD-15570-92 record.");
