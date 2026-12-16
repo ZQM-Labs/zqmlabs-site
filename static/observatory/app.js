@@ -9,18 +9,13 @@
   function setStatus(message) {
     if (statusEl) statusEl.textContent = message;
   }
-  if (typeof maplibregl === 'undefined') {
-    setStatus('Map library unavailable. No permit or district dataset is published in this demonstration.');
-    return;
-  }
-  if (typeof maplibregl.supported !== 'function' || !maplibregl.supported()) {
-    setStatus('Interactive mapping is unavailable in this browser. No permit or district dataset is published in this demonstration.');
-    mapEl.setAttribute('role', 'img');
-    mapEl.setAttribute('aria-label', 'Interactive map unavailable. No permit or district dataset is published.');
-    return;
-  }
   var map;
   try {
+    if (typeof maplibregl === 'undefined' ||
+        typeof maplibregl.supported !== 'function' ||
+        !maplibregl.supported()) {
+      throw new Error('Map rendering is unsupported.');
+    }
     map = new maplibregl.Map({
       container: 'observatory-map',
       style: {
@@ -46,8 +41,20 @@
     mapEl.setAttribute('aria-label', 'Interactive map could not be initialized. No permit or district dataset is published.');
     return;
   }
-  map.addControl(new maplibregl.NavigationControl(), 'top-right');
-  map.addControl(new maplibregl.FullscreenControl(), 'top-right');
+  try {
+    map.addControl(new maplibregl.NavigationControl(), 'top-right');
+    map.addControl(new maplibregl.FullscreenControl(), 'top-right');
+  } catch (error) {
+    setStatus('Interactive map controls could not be initialized. No permit or district dataset is published in this demonstration.');
+    mapEl.setAttribute('role', 'img');
+    mapEl.setAttribute('aria-label', 'Interactive map controls unavailable. No permit or district dataset is published.');
+    return;
+  }
+  map.on('error', function () {
+    setStatus('The basemap or map service is unavailable. No permit or district dataset is published in this demonstration.');
+    mapEl.setAttribute('role', 'img');
+    mapEl.setAttribute('aria-label', 'Basemap unavailable. No permit or district dataset is published.');
+  });
   map.on('load', function () {
     setStatus('Demonstration map shell loaded. Permit and district features are withheld pending source-rights, privacy, and publication review. No activity or coverage conclusion can be drawn from this empty map.');
   });
