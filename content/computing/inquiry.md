@@ -8,50 +8,15 @@ description: "Send a short GIS project brief: the task, available inputs, desire
 
 Briefs go to [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
 
-First reply within one business day.
-
 New engagements are being accepted; start dates are agreed in writing when the scope is set.
 
 To book a 15-minute scoping call, email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=ZQM%20Computing%20scoping%20call) with a short description of your scope.
 
-## Typical pricing
+## Pricing and scope
 
-Typical engagements, scoped and priced after review:
+The first commercial offer is a **$500 fixed-fee preliminary desktop GIS screening** for one defined study area and one screening question. The written scope confirms permitted inputs, outputs, source and coverage limitations, QA, revision allowance and target delivery window before work begins.
 
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours $125/hr; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
-
-Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash.
-
-Email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=ZQM%20Computing%20project%20inquiry) about GIS production, preliminary parcel screening, workflow automation, PostGIS, Web GIS or a geospatial API.
-
-A short description is enough to begin — for example, a map/figure set, desktop screening, data cleanup, workflow automation or Web GIS. Copy this brief into your email, or click the button above it and paste:
-
-<!-- markdownlint-disable MD033 -->
-<button type="button" class="btn" data-copy-target="brief-generic">Copy this brief</button>
-<!-- markdownlint-enable MD033 -->
-
-> **Name and organisation:** …
->
-> **I need:** …
->
-> **The output will be used for:** …
->
-> **Available inputs:** …
->
-> **Desired output:** …
->
-> **Figure or parcel count (if known):** …
->
-> **Timing and review:** …
-{#brief-generic}
-
-For map production, a non-sensitive figure list helps. For automation, describe the current manual steps, how often they repeat and where errors or delays occur. If you have a required client environment, include it.
-
-{{< cta subject="ZQM Computing project inquiry" text="Email your project brief" body="Name and organisation: \nI need: \nThe output will be used for: \nAvailable inputs: \nDesired output: \nFigure or parcel count (if known): \nTiming and review: " >}}
+Other GIS production, workflow automation and Web GIS work is quoted after review. Fees, availability and timing depend on the actual task, source readiness, deliverables and acceptance requirements. No hourly rate, retainer, rush fee or standard turnaround is offered on this page.
 
 ## Map production
 
