@@ -1,6 +1,6 @@
 ---
 title: "Alex Zelenski, GISP"
-seo_title: "Alex Zelenski, GISP | Environmental Planning & GIS | ZQM Computing"
+seo_title: "Alex Zelenski, GISP | ZQM Computing"
 description: "Meet Alex Zelenski, GISP: environmental planning, permitting support, conservation research, GIS automation and geospatial development in Florida."
 breadcrumb_title: "Alex Zelenski"
 professional_profile: true
