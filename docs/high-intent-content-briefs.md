@@ -101,5 +101,5 @@ US national estimates from November 15, 2026: GIS consulting services 90 searche
 ## Primary references
 
 - [Google: useful content and accurate authorship](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-- [Google: AI search eligibility and existing SEO practices](https://developers.google.com/search/docs/appearance/ai-features)
+- [Google: AI search eligibility and existing SEO practices](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Google: spam policies, including doorway and scaled-content abuse](https://developers.google.com/search/docs/essentials/spam-policies)
