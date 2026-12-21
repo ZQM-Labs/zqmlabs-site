@@ -95,6 +95,7 @@ Figure count, source readiness, data licensing, output formats, review needs and
 Start with one defined study area and one screening question. The $500 fixed-fee starting offer is a preliminary, desktop-only GIS screening using agreed, permitted source data.
 
 Before work begins, a written scope confirms:
+
 - The study-area boundary and single screening question.
 - Permitted inputs and source availability.
 - The agreed output, such as a context map, source-by-source screening matrix and concise findings summary.
