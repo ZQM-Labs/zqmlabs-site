@@ -1,6 +1,6 @@
 ---
 title: "Play the Free Scavenger Hunt Demo — Hunt for Wisps · ZQM Labs"
-seo_title: "Play the Free Scavenger Hunt Demo — Hunt for Wisps · ZQM Labs"
+seo_title: "Free Scavenger Hunt Demo: Wisp's Lost Lanterns | ZQM Labs"
 h1: "Play the free scavenger hunt demo"
 description: "Play the free Wisp's Lost Lanterns browser demo — the full six-stop scavenger hunt with four scare levels. No app, no kit, no code needed."
 layout: "game"
