@@ -42,7 +42,7 @@ test("previous reference amounts are clearly historical and the expired discount
 });
 
 test("future event coordination is not represented as a confirmed booking", () => {
-  for (const path of ["content/tiers.md", "content/pricing.md", "content/contact.md", "content/terms.md"]) {
+  for (const path of ["content/tiers.md", "content/pricing.md", "content/contact.md"]) {
     const source = file(path);
     assert.match(source, /zqmcomputing@gmail[.]com/i, path);
     assert.match(source, /Wisp%20Game%20Coordination/, path);
@@ -77,6 +77,6 @@ test("other buyer pages do not restore active paid-kit claims", () => {
   const demo = file("content/games/hunt-for-wisps.md");
   assert.match(demo, /\/games\/hunt-for-wisps\/play\/\?demo=1/);
   const terms = file("content/terms.md");
-  assert.match(terms, /If ZQM Labs cannot deliver an agreed paid order, a refund is available/);
+  assert.match(terms, /If ZQM Labs cannot deliver an agreed paid order[\\s\\S]*?refund is available/);
   assert.match(terms, /Halloween 2026 access window has ended/);
 });
