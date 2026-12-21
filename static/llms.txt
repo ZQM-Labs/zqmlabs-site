@@ -26,7 +26,7 @@ Computing work is scoped against defined inputs, outputs, acceptance criteria an
 - Pricing and availability: https://zqmlabs.com/pricing/
 - Scavenger-hunt format comparison: https://zqmlabs.com/compare/
 
-The free Wisp browser demo is available. Paid kit checkout is currently unavailable. Previously published kit prices are historical references, not active offers, purchase links or booking commitments. The Halloween 2026 event window has ended; no next-edition date or launch-notification email is promised. Waitlist signups are paused.
+The free Wisp browser demo is available. Paid kit checkout is currently unavailable. Previously published kit prices are historical references, not active offers, purchase links or booking commitments. The Halloween 2026 event window has ended; no next-edition date or launch-notification email is promised. Wisp waitlist signups are paused.
 
 ## Site policies and references
 
