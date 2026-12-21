@@ -15,7 +15,7 @@ Start with the user task: finding a location, exploring an approved dataset, que
 
 See the work before you brief it: [an accessible map of 45 real public parks in New Smyrna Beach](#see-an-accessible-project-map) — keyboard-navigable, WCAG 2.1 AA.
 
-Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
+Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current through January 25, 2027.
 
 ## Define one useful interface
 
