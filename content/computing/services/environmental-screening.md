@@ -1,6 +1,6 @@
 ---
 title: "Environmental GIS Maps and Preliminary Parcel Screening"
-seo_title: "Environmental GIS Subcontracting & Parcel Maps | ZQM Computing"
+seo_title: "Environmental GIS Subcontract Maps | ZQM Computing"
 description: "Environmental GIS mapping services for permit exhibits, QGIS parcel map series, data QA and preliminary desktop screening, scoped for consultant review."
 service_type: "Environmental GIS map production and preliminary parcel screening"
 breadcrumb_title: "Environmental GIS production"
