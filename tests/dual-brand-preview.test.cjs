@@ -99,7 +99,7 @@ test("Computing inquiries remain brand-specific and noncommittal, with the brief
   assert.match(page, /inquiry-form-status/);
   assert.match(page, /id="?inquiry-website"?/);
   assert.doesNotMatch(page, /checkout\.stripe\.com|buy\.stripe\.com/i);
-  assert.match(page, /First reply within one business day/i);
+  assert.doesNotMatch(page, /First reply within one business day/i);
   assert.ok(hasLink(page, "/labs/"));
 });
 
