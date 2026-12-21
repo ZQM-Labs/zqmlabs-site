@@ -7,7 +7,7 @@ Reviewed November 15, 2026. The public profile is client-facing; the portfolio r
 | Public statement | Evidence and attribution |
 | --- | --- |
 | Environmental-science/geography degree and career chronology | [Islamorada qualifications, page 14](https://www.islamorada.fl.us/DocumentCenter/View/2612/23-02-06-Lori-Lehr-Inc---RFP-22-15-Watershed-Management-Plan_) and owner-maintained career documents; overlapping university/industry dates are retained |
-| GISP credential | [GISCI active registry](https://www.gisci.org/Already-a-GISP/GISP-Registry/pagesize/10/Country/us/GISP/active/Region/Florida?page=52), checked November 15, 2026; no certificate number is published |
+| GISP credential | [GISCI active registry](https://www.gisci.org/Already-a-GISP/GISP-Registry/pagesize/50/Country/us/GISP/Active/Region/Florida?page=11), checked November 15, 2026; no certificate number is published |
 | Monroe personal GIS/model/report credit | [Stetson University institutional account](https://www2.stetson.edu/today/2021/04/3-year-effort-by-stetson-professor-results-in-35-discount-in-flood-insurance-for-residents-of-monroe-county-florida/); shared county outcomes are not personal guarantees |
 | Lake County | [Full report](https://www.researchgate.net/publication/373711829_Natural_Lands_Inventory_and_Planning_Strategies_Review_in_Support_of_Resilient_Green_Space_Conservation_in_Lake_County_Florida), technical Appendix A author page, rather than the master-report metadata |
 | Osceola County | [Technical report](https://www.researchgate.net/publication/386540351_Conservation_Planning_for_Biodiversity_and_Flood_Resilience_in_Osceola_County_Florida), named coauthor; no claim of sole method ownership |
