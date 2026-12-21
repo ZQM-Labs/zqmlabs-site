@@ -1,8 +1,8 @@
 ---
 title: "Terms — ZQM Labs"
 seo_title: "Terms — ZQM Labs"
-h1: "Terms of use and kit terms"
-description: "Plain-language terms for using zqmlabs.com, playing the free demo, and buying a hosting kit."
+h1: "Terms of use and kit availability"
+description: "Terms for site use, the free Wisp demo and historical hosting-kit references. Paid kit checkout is currently unavailable."
 breadcrumb: true
 ---
 
@@ -14,27 +14,26 @@ A demo being playable does not mean a paid event package is available, or that a
 
 **Participant and organizer coordination.** Before a kit-based Wisp event, the group's designated organizer must email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Wisp%20Game%20Coordination) with the kit format, date/time and time zone, city/venue, team count and any relevant accessibility or support needs. Participants should coordinate with the Lab through that organizer. ZQM Labs must confirm the event window, venue/route arrangements, delivery and support terms in writing. Payment alone does not reserve a date or authorize a physical venue.
 
-## Hosting kits
+## Historical hosting-kit terms
 
-Hosting kits are **one-time flat fees for your event window**:
+The former Wisp hosting format used one-time flat-fee kits for an agreed event window. The previous published reference amounts were:
 
-- Family Night — **$49** (one household). The earlier FAMILY25 Halloween promotion is historical and no longer valid.
-- Community — **$199** (unlimited families).
-- Office Team — **$349**. Office Event — **$499**.
-- Youth Groups — ask the Lab about current availability and pricing.
-- Form-Your-Own — quoted per event.
+- Family Night — **$49**.
+- Community — **$199**.
+- Office Team — **$349**.
+- Office Event — **$499**.
 
-Full descriptions are on the [hosting tiers](/tiers/) and [pricing](/pricing/) pages. If these terms and those pages ever disagree, the prices on the pricing page are the current ones — and the Lab will confirm the price for your event before you promote it.
+These amounts are historical references only. They are not current prices, active offers, quotes or booking commitments. The former FAMILY25 promotion has expired. Youth Groups and Form-Your-Own arrangements were discussed by inquiry and are not current purchasable tiers.
 
-**Purchases live:** Paid kit checkout is open. The Halloween 2026 access window has ended, and kits are now sold for your own agreed event window. Prices on the [pricing page](/pricing/) are current; the Lab confirms the price for your event before you promote it.
+**Current availability:** Paid kit checkout is currently unavailable. The Halloween 2026 access window has ended. Do not use an old payment link or price reference as an active purchase offer. Any future offer will be published only after the purchase, entitlement, delivery, support, refund and restore path has current acceptance evidence.
 
-**Refunds and changes.** If ZQM Labs cannot deliver an agreed paid order, a refund is available. Other cancellations, reschedules, and refund requests are handled under the agreed event-specific terms and applicable law; no waiver of statutory rights is intended.
+**Existing paid-order obligations.** If ZQM Labs cannot deliver an agreed paid order that was previously accepted, a refund is available. Other cancellations, reschedules and refund requests for an existing order are handled under the agreed event-specific terms and applicable law; no waiver of statutory rights is intended.
 
-**Kit access expires after the event window.** A kit is for the event window agreed with the Lab — it is not an open-ended license.
+**Event-window access.** Any previously agreed kit access expires after the event window in the written order; it is not an open-ended license.
 
-**Day-of support is limited.** Remote support is available through your event window as described on the pricing page; same-day, on-site support is not included.
+**Support.** Remote support for an existing order is limited to what was agreed for that event window. Same-day or on-site support was not included in the historical kit format.
 
-**Custom or bespoke kits are not included.** A kit is the published tier as described. A custom route, custom story, or custom game is a separate conversation — ask the Lab, and expect a separate quote.
+**Customization.** The historical kit used the same ready-made story for each buyer. Custom route design, custom story writing and onsite facilitation were not included.
 
 ## What's not included
 
