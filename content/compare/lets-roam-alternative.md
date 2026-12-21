@@ -12,7 +12,7 @@ Let's Roam is good at what it does. If you are visiting a big city and want a re
 There are two different trips here:
 
 - **Go to their route.** You buy tickets to a pre-built hunt in one of 3,000+ cities. Let's Roam is built for this.
-- **Organize a self-guided kit.** You want a finished story and can prepare a venue and event window agreed with the Lab. ZQM Labs offers ready-made Wisp kits.
+- **Inspect a finished quest format.** The free Wisp browser demo shows a ready-made story. Paid kit checkout is currently unavailable, and no future event window is confirmed.
 
 If your group is in Daytona Beach, New Smyrna Beach, or any town without a Let's Roam template — or if the event is at a venue you chose, not a city they mapped — read on. If you are visiting a big city and want a hunt ready to go, stop here — Let's Roam is your answer, and you should use it.
 
