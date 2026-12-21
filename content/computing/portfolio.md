@@ -1,6 +1,6 @@
 ---
 title: "Environmental & Geospatial Project Portfolio"
-seo_title: "Alex Zelenski GIS & Environmental Planning Portfolio | ZQM Computing"
+seo_title: "GIS & Environmental Planning Portfolio | ZQM Computing"
 description: "Source-linked project credits for Alex Zelenski, GISP: watershed GIS, conservation planning, asset inventories, environmental policy and geospatial development."
 breadcrumb_title: "Project portfolio"
 lastmod: 2026-11-15
