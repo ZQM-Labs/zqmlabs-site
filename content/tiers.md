@@ -27,6 +27,7 @@ The former FAMILY25 promotion has expired. The prior fundraiser split was an ill
 ## What the Wisp kit format has included
 
 The previous ready-made format described:
+
 - A six-stop Wisp story, played in a phone browser.
 - Printable QR signs and team access instructions.
 - An organizer guide and printable finisher badges.
@@ -37,6 +38,7 @@ These are descriptions of the previous format, not confirmation that a current p
 ## Required coordination for any future event
 
 Before announcing a future event, one designated organizer should email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Wisp%20Game%20Coordination) with:
+
 - The group or organization and approximate participant/team count.
 - A proposed date and time, including time zone.
 - The city or proposed venue.
