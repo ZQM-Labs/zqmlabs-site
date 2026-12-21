@@ -1,8 +1,8 @@
 ---
 title: "Outdoor Games for Families, Neighborhoods & Community Groups — ZQM Labs"
-seo_title: "Outdoor Games for Families, Neighborhoods & Community Groups — ZQM Labs"
+seo_title: "Outdoor Games for Families & Groups | ZQM Labs"
 h1: "Outdoor games for families, neighborhoods, and community groups"
-description: "A practical guide to outdoor games for family nights, neighborhoods, and community groups — group sizes, safety, accessibility, weather plans, and which kit fits."
+description: "Compare outdoor games for family nights, neighborhoods and community groups by group size, setup and access."
 breadcrumb: true
 faq:
   - q: "What ages can play a location quest?"
