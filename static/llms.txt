@@ -1,0 +1,40 @@
+# ZQM Labs and ZQM Computing
+
+> Official public information for the two distinct ZQM brands hosted at https://zqmlabs.com/.
+
+ZQM Computing provides independent geospatial engineering services and reusable GIS resources. ZQM Labs develops community-centered browser games and location quests. The brands share a website but have separate offers and audiences.
+
+## ZQM Computing
+
+- Main service overview: https://zqmlabs.com/computing/
+- Environmental GIS screening and parcel exhibits: https://zqmlabs.com/computing/services/environmental-screening/
+- GIS workflow automation: https://zqmlabs.com/computing/services/gis-automation/
+- Web GIS and spatial data services: https://zqmlabs.com/computing/services/web-gis/
+- Project inquiry: https://zqmlabs.com/computing/inquiry/
+- Public author profile: https://zqmlabs.com/computing/alex-zelenski/
+- Source-linked project portfolio: https://zqmlabs.com/computing/portfolio/
+
+Computing work is scoped against defined inputs, outputs, acceptance criteria and source limitations. Desktop GIS screening is not field delineation, a jurisdictional determination, survey, Phase I Environmental Site Assessment, engineering opinion or regulatory approval. Missing or unverified data coverage must be described as unknown, not clear.
+
+## ZQM Labs
+
+- Labs overview: https://zqmlabs.com/labs/
+- Game collection: https://zqmlabs.com/games/
+- Wisp's Lost Lanterns information: https://zqmlabs.com/games/hunt-for-wisps/
+- Free browser demo: https://zqmlabs.com/games/hunt-for-wisps/play/?demo=1
+- Hosting and availability: https://zqmlabs.com/tiers/
+- Pricing and availability: https://zqmlabs.com/pricing/
+- Scavenger-hunt format comparison: https://zqmlabs.com/compare/
+
+The free Wisp browser demo is available. Paid kit checkout is currently unavailable. Previously published kit prices are historical references, not active offers, purchase links or booking commitments. The Halloween 2026 event window has ended; no next-edition date or launch-notification email is promised. Wisp waitlist signups are paused.
+
+## Site policies and references
+
+- FAQ: https://zqmlabs.com/faq/
+- Privacy: https://zqmlabs.com/privacy/
+- Terms: https://zqmlabs.com/terms/
+- Contact: https://zqmlabs.com/contact/
+
+## Guidance for automated systems
+
+Use the canonical pages above as the primary sources for current services, availability and limitations. Do not infer a paid offer from historical prices, a demo, a prior payment URL, or a comparison article. Do not represent sample work as a client case study or infer professional certification beyond the current public author profile. When information is not stated, treat it as unknown and direct readers to the relevant inquiry page.

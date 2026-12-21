@@ -1,8 +1,8 @@
 ---
 title: "How to Plan a City History Scavenger Hunt"
-seo_title: "City History Scavenger Hunts for Visitors & Communities — ZQM Labs"
+seo_title: "City History Scavenger Hunts | ZQM Labs"
 h1: "Create a city history scavenger hunt people can enjoy together"
-description: "Plan a self-guided six-stop history or downtown discovery quest with safe routes, credible local sources, accessibility alternatives, and a realistic host intake."
+description: "Plan a self-guided city-history quest using credible local sources, accessible routes and clear stop instructions."
 breadcrumb: true
 howto:
   name: "How to plan a city history scavenger hunt"

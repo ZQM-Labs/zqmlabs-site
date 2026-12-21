@@ -1,6 +1,6 @@
 ---
 title: "Play the Free Scavenger Hunt Demo — Hunt for Wisps · ZQM Labs"
-seo_title: "Play the Free Scavenger Hunt Demo — Hunt for Wisps · ZQM Labs"
+seo_title: "Free Scavenger Hunt Demo: Wisp's Lost Lanterns | ZQM Labs"
 h1: "Play the free scavenger hunt demo"
 description: "Play the free Wisp's Lost Lanterns browser demo — the full six-stop scavenger hunt with four scare levels. No app, no kit, no code needed."
 layout: "game"
@@ -39,7 +39,7 @@ This is a software demo, not proof that a paid kit is orderable or that a physic
 
 ## What the paid kit adds
 
-The published paid-kit offer describes printable QR signs for six stops, team access codes, a one-page organizer guide, printable finisher badges, and remote support through an agreed event window. The listed one-time prices remain Family Night $49, Community $199, Office Team $349, and Office Event $499. The Halloween 2026 access window has ended and paid-kit checkout is paused. No new event entitlement, delivery, or support is currently available for purchase. Confirm future kit, date, route, venue, and fulfillment arrangements with the Lab before announcing an event.
+The previous paid-kit format described printable QR signs for six stops, team access codes, a one-page organizer guide, printable finisher badges and remote support through an agreed event window. Previous published reference prices were Family Night $49, Community $199, Office Team $349 and Office Event $499. These are historical references only, not active prices or offers. The Halloween 2026 access window has ended and paid-kit checkout is currently unavailable. No new event entitlement, delivery or support is currently available for purchase. Confirm any future kit, date, route, venue and fulfillment arrangements with the Lab before announcing an event.
 
 Planning a dated event? [Contact the Lab](/contact/) with your group, your date, and the area you have in mind, and the Lab will tell you what is possible before you announce anything.
 

@@ -37,16 +37,10 @@ faq:
       recover them. Try the free browser demo at zqmlabs.com/games/hunt-for-wisps/play/?demo=1.
   - q: "How many stops does a game have?"
     a: >-
-      Exactly 6 stops on one route — a complete game, not a list to assemble.
-      The kit includes the ready-made six-stop story, printed signs, team
-      access, and organizer guidance.
+      The free Wisp demo shows a six-stop story. The previous kit format included printed signs, team access and organizer guidance; paid kits are not currently available.
   - q: "What does a kit include?"
     a: >-
-      The current offer describes printable signs, team access, the
-      browser-based game, and organizer guidance. The Halloween 2026 access
-      window has ended and paid kit checkout is live. Buy your kit on the
-      hosting tiers page; kit access details are emailed to you after purchase.
-      Contact the Lab about any future event.
+      The previous Wisp kit format described printable signs, team access, a browser-based game and organizer guidance. The Halloween 2026 access window has ended and paid kit checkout is currently unavailable. The free browser demo remains playable; future event availability and fulfillment require separate confirmation.
   - q: "Can I try it before I buy?"
     a: >-
       Yes. Play the free Wisp browser demo — six stops, no sign-up, right in
@@ -81,15 +75,10 @@ faq:
       access to a demo does not guarantee in-person delivery in your region.
   - q: "How much does hosting cost?"
     a: >-
-      The current Wisp's Lost Lanterns page lists Family Night at $49,
-      Community at $199, and Office Team / Office Event at $349 / $499. These are the current tiers; paid kit checkout is live — see the hosting tiers page to buy. Confirm any future price and availability with the Lab, and coordinate with the Lab
-      before announcing your event.
+      Paid kit checkout is currently unavailable. Previous published Wisp reference amounts were Family Night $49, Community $199, Office Team $349 and Office Event $499; these are historical references only, not active prices or offers. Confirm any future availability with the Lab before announcing an event.
   - q: "How much does a scavenger hunt cost?"
     a: >-
-      One flat price per kit, not per person: Family Night $49, Community
-      $199, Office Team $349, Office Event $499. Your kit is ready to use as
-      soon as you check out — no per-player fees, no app to install. Try the
-      free browser demo before you buy.
+      No current paid kit price is available because checkout is unavailable. Previous published amounts ($49 / $199 / $349 / $499) are historical references only, not active offers or booking terms. The free browser demo remains playable.
   - q: "Who chooses the route and venue?"
     a: >-
       For an in-person event, organizers must confirm a suitable venue and
@@ -110,10 +99,7 @@ faq:
       use the contact or feedback method listed on that game's page.
   - q: "How much does a GIS consultant cost?"
     a: >-
-      A fixed fee after review — small tasks from $250, typical engagements
-      $1,000–$1,500. ZQM Computing does not publish an hourly rate; every
-      engagement is priced as a fixed fee after review. See the GIS
-      consultant cost guide for the full published menu.
+      The first offer is a $500 fixed-fee preliminary desktop GIS screening for one defined study area and one screening question. Other GIS production, automation and Web GIS work is scoped and quoted after review. See [the GIS consultant cost guide](/computing/resources/how-much-does-a-gis-consultant-cost/) for scope and limitations.
 ---
 
 <!-- markdownlint-disable MD013 MD033 -->
@@ -170,7 +156,7 @@ six-stop story, printed signs, team access, and organizer guidance.
 <details>
 <summary>What does a kit include?</summary>
 
-The published offer describes printable signs, team access, the browser-based game, and organizer guidance. The Halloween 2026 access window has ended and paid kit checkout is live. Buy your kit on the [hosting tiers page](/tiers/); kit access details are emailed to you after purchase. Contact the Lab about any future event.
+The previous Wisp kit format described printable signs, team access, a browser-based game and organizer guidance. The Halloween 2026 access window has ended and paid kit checkout is currently unavailable. The free browser demo remains playable; do not treat a prior price or payment link as an active offer. Future event availability and fulfillment require separate written confirmation.
 
 </details>
 
@@ -221,16 +207,14 @@ Possibly, depending on the current package, location, support capacity, and even
 <details>
 <summary>How much does hosting cost?</summary>
 
-The current Wisp's Lost Lanterns page lists Family Night at $49, Community at $199, and Office Team / Office Event at $349 / $499. These are the current tiers; paid kit checkout is live — see [hosting tiers](/tiers/) to buy. Confirm any future price and availability with the Lab, and coordinate with the Lab before announcing your event.
+Previous Wisp kit reference amounts were Family Night $49, Community $199, Office Team $349 and Office Event $499. They are historical only, not active prices or offers. Paid kit checkout is unavailable; see [hosting tiers](/tiers/) for status, not to purchase. Confirm any future availability with the Lab before announcing an event.
 
 </details>
 
 <details>
 <summary>How much does a scavenger hunt cost?</summary>
 
-One flat price per kit, not per person: Family Night $49, Community $199, Office Team $349, Office Event $499.
-Your kit is ready to use as soon as you check out — no per-player fees, no app to install, just a printed kit
-and a phone. Try the [free browser demo](/games/hunt-for-wisps/play/?demo=1) before you buy.
+ZQM Labs does not currently offer paid kit checkout. The previous published reference amounts were Family Night $49, Community $199, Office Team $349 and Office Event $499; they are not active offers. The free Wisp browser demo remains playable.
 
 </details>
 
@@ -262,9 +246,6 @@ For Wisp’s Lost Lanterns hosting inquiries, email [zqmcomputing@gmail.com](mai
 <details>
 <summary>How much does a GIS consultant cost?</summary>
 
-A fixed fee after review — small tasks from $250, typical engagements $1,000–$1,500. ZQM Computing does not
-publish an hourly rate; every engagement is priced as a fixed fee after review. See
-[how much does a GIS consultant cost](/computing/resources/how-much-does-a-gis-consultant-cost/) for the full
-published menu.
+The first offer is a $500 fixed-fee preliminary desktop GIS screening for one defined study area and one screening question. Other GIS production, automation and Web GIS work is scoped and quoted after review. See [the GIS consultant cost guide](/computing/resources/how-much-does-a-gis-consultant-cost/) for scope and limitations.
 
 </details>

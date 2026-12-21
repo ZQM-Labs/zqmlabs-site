@@ -1,6 +1,6 @@
 ---
 title: "Outdoor Group Games With Friends — No New App Required"
-seo_title: "Outdoor Group Games With Friends: Safe Scavenger Hunts — ZQM Labs"
+seo_title: "Outdoor Games With Friends: No-App Hunts | ZQM Labs"
 h1: "Outdoor group games with friends, without a new app"
 description: "Compare friendly outdoor puzzle walks and GPS scavenger hunts, and learn why safe team challenges work better than real-time chasing in public places."
 breadcrumb: true

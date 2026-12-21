@@ -1,8 +1,8 @@
 ---
 title: "Scavenger Hunt Apps and Kits Compared — ZQM Labs"
-seo_title: "Scavenger Hunt Apps Compared: Platforms, City Hunts & Hosted Quests — ZQM Labs"
+seo_title: "Scavenger Hunt Apps Compared | ZQM Labs"
 h1: "Scavenger hunt apps and kits, compared honestly"
-description: "Compare scavenger hunt apps and hosted quest kits — GooseChase, Let's Roam, Scavify, PlayTours, and ZQM Labs — by price, who builds the hunt, and who each one fits. Prices checked 2026-11-13."
+description: "Compare scavenger hunt apps and hosted quest formats — GooseChase, Let's Roam, Scavify, PlayTours, and the free ZQM Labs Wisp demo. Competitor prices checked December 20, 2026."
 ---
 
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
@@ -19,21 +19,21 @@ None of these is the "best" one in the abstract. The right one depends on what y
 
 | Option | What it is | How it charges | Best for |
 | --- | --- | --- | --- |
-| **GooseChase** | A builder platform. You create missions — photo, video, GPS, text — and players complete them in the app or a browser. | Free for up to 3 participants. A single Experience starts at $99, one-time, for up to 10 participants. Subscriptions for multiple experiences exist; prices are not published. | Organizers who want to author their own missions and run them repeatedly, and who are happy to build before they play. |
-| **Let's Roam** | Pre-built city hunts plus facilitated team building. You buy tickets to a ready-made route in one of 3,000+ cities, or book a corporate event. | Consumer team tickets: a single hunt for up to 2 players lists at $66.64; up to 6 players lists at $111.09. Team building starts at $35 per person in person, $23 per person for virtual workshops. | Groups who want a ready-made hunt in a big city with no setup, or a facilitated corporate event. |
-| **Scavify** | A builder platform with turn-key packages. You can start from a blank template, buy a pre-built package, or hire their team to run it. | Pricing on request — no published prices; custom quote per event. Third-party estimates: roughly $430 for a small event, roughly $1,080 for 60 players. | Organizations that want a polished, branded app event and have the budget for it. |
-| **PlayTours** | A builder platform priced by concurrent devices. You build the hunt; players join from a browser link or QR code. | Free for 25 concurrent devices (watermarked, all features). Paid tiers $35 to $395 per month by concurrent devices. Billed monthly; subscribe for the month of your event. | Organizers who build their own hunts and run them often enough for a monthly plan to make sense. |
-| **ZQM Labs** | A finished, story-driven quest kit. Dr. Z, the Lab's mad-scientist Game Master, builds each quest around a story — six stops, a puzzle at each, four comfort levels — and your group just plays it. One phone per team, no app to install. | Published flat fees, one-time: Family Night $49, Community $199, Office Team $349, Office Event $499. No per-player charge, no subscription. | Families, neighborhoods, and teams who want a story to play, not a builder to learn. |
+| **GooseChase** | A builder platform. You create missions — photo, video, GPS, text — and players complete them in the app or a browser. | Free for up to 3 participants (up to 24 hours). Single-event upgrades: $99 for 10 participants, $299 for 40, $499 for 100, and $749 for 175; one Experience for up to 30 days. Subscription pricing is quote-based. | Organizers who want to author their own missions and run them repeatedly, and who are happy to build before they play. |
+| **Let's Roam** | Pre-built city hunts plus facilitated team building. You buy tickets to a ready-made route in one of 3,000+ cities, or book a corporate event. | Consumer group ticket: up to 6 players, listed at $111.09 before promotions. In-person team building starts at $35 per person; virtual workshops start at $23 per person. Promotions and taxes may change the amount paid. | Groups who want a ready-made hunt in a big city with no setup, or a facilitated corporate event. |
+| **Scavify** | A builder platform with turn-key packages. You can start from a blank template, buy a pre-built package, or hire their team to run it. | Pricing is not published; request a quote. No third-party estimate is used in this comparison. | Organizations that want a polished, branded app event and have the budget for it. |
+| **PlayTours** | A builder platform priced by concurrent devices. You build the hunt; players join from a browser link or QR code. | Free for up to 25 concurrent devices with a watermark. Paid monthly tiers include $35 for 5 concurrent devices (20 total devices/month) and $79 for 60 concurrent devices (100 total devices/month); higher tiers are listed on the vendor page. | Organizers who build their own hunts and run them often enough for a monthly plan to make sense. |
+| **ZQM Labs** | A free browser demo of a finished, story-driven six-stop quest, with one phone per team and no app to install. | Paid kit checkout is currently unavailable. Previous published reference amounts ($49 / $199 / $349 / $499) are historical only, not active prices or offers. | People who want to inspect the Wisp demo; future hosted-kit availability is not currently confirmed. |
 
-Prices checked 2026-11-13 on each vendor's own site. Competitor prices change; confirm on the vendor's site before you buy.
+Competitor prices checked 2026-12-20 on each vendor's official pricing pages. Prices, promotions, taxes and plan details can change; confirm directly with the vendor. Sources: [GooseChase pricing](https://goosechase.com/pricing) and [single-event price details](https://support.goosechase.com/en/articles/4571290-how-much-does-a-goosechase-experience-cost); [Let's Roam team-building pricing](https://www.letsroam.com/team-building/pricing) and [consumer scavenger-hunt tickets](https://www.letsroam.com/activities/type/scavenger_hunt); [Scavify pricing](https://www.scavify.com/pricing); [PlayTours pricing](https://www.playtours.app/pricing).
 
 ## How the price actually works out
 
-The headline price is rarely the whole story. Work it out for your group:
+The headline price is only one part of the decision. Compare the product and the work your organizer must do:
 
-- **A family of four, one evening.** A ZQM Labs Family Night kit is a $49 flat fee for the household. A GooseChase single Experience starts at $99. A Let's Roam team ticket for up to 6 players lists at $111.09. The flat-fee kit is the cheapest way to play a finished quest once.
-- **A team of 20, one event.** Let's Roam team building starts at $35 per person — $700 for 20 people. A ZQM Labs Office Team kit is $349 flat for the group. A GooseChase single Experience starts at $99 for up to 10 participants, so a group of 20 needs a larger tier or a subscription (price unpublished). Scavify does not publish prices — pricing is a custom quote (third-party estimates put a small event at roughly $430).
-- **Running hunts every month.** A monthly platform makes sense here. PlayTours at $35 to $79 a month covers repeated events; GooseChase subscriptions exist for frequent organizers. A ZQM Labs kit is priced per event, so it is not the cheapest way to run a hunt every week — it is the cheapest way to run one finished quest, once, well.
+- **A family group.** GooseChase has a free tier for up to three participants and a $99 single-event upgrade for up to 10. Let's Roam lists a group ticket for up to six players at $111.09 before promotions. ZQM Labs currently offers only the free Wisp demo; there is no paid kit to compare as a current purchase.
+- **A team of 20.** Let's Roam's in-person team-building service starts at $35 per person. GooseChase's published single-event tiers include 40 participants for $299. Scavify requires a quote. ZQM Labs paid kit checkout is unavailable, so no current paid group price is stated.
+- **Recurring events.** PlayTours uses monthly concurrent-device pricing, while GooseChase offers subscriptions for multiple Experiences. Compare the participant/device caps, event duration, authoring work and renewal terms before choosing.
 
 ## What ZQM Labs is not
 
@@ -46,18 +46,18 @@ Fairness cuts both ways, so here is where the Lab is not the answer:
 
 ## What a ZQM Labs quest is
 
-Flat-fee Wisp kits use the same finished story for every buyer. They are self-guided by your organizer; custom story writing and onsite facilitation are not included in the published office-kit offer. Confirm current kit contents and event arrangements on the [tiers page](/tiers/).
+The previous Wisp kit format used the same finished story for each buyer and was self-guided by the organizer. Custom story writing and onsite facilitation were not included in the historical format. Paid kit checkout is currently unavailable; see the [hosting page](/tiers/) for current status.
 
 Six stops. A story that connects them — Wisp, the Game Master's escaped first creation, leading players through it. A puzzle at each stop, three hints per stop, and four comfort levels (Li'l Z Cozy, Classic Z Spooky, Mad Z After Dark, Full Madness Overdrive) so the same quest fits children, families, and adults after dark. One phone per team, played in a browser, works offline at the stops. No app to install, no per-player charge, no subscription.
 
-**Paid kit checkout is live.** The October 30–November 1, 2026 Halloween event window has ended, and kits are available to buy on the [hosting tiers page](/tiers/). The flat fees above are the Lab's published tiers. [Contact ZQM Labs](/contact/) to discuss a future event — confirm scope, price, and availability in writing before announcing anything.
+**Paid kit checkout is currently unavailable.** The October 30–November 1, 2026 Halloween event window has ended. Previous published kit prices are historical references, not active offers. The free browser demo remains playable. [Contact ZQM Labs](/contact/) only to discuss possible future availability; no event date, price or booking is confirmed.
 
 ## Try it before you decide
 
 [Play the free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1) — six stops, no sign-up, right in your browser. It is the fastest way to tell whether a finished quest is what your group wants, or whether you would rather build your own.
 
-*Competitor prices checked 2026-11-13 on each vendor's own site: [GooseChase](https://goosechase.com/friends-and-family-holiday-party), [Let's Roam team building](https://www.letsroam.com/team-building/pricing), [Let's Roam consumer tickets](https://www.letsroam.com/scavenger-hunt/rouen-france), [Scavify](https://www.scavify.com/christmas-scavenger-hunt), [PlayTours](https://www.playtours.app/pricing). ZQM Labs prices are the published tiers on [the hosting tiers page](/tiers/). Prices change; confirm on each vendor's site before you buy.*
+*Competitor prices checked 2026-12-20 on official vendor pages: [GooseChase](https://goosechase.com/pricing), [Let's Roam team building](https://www.letsroam.com/team-building/pricing), [Let's Roam consumer tickets](https://www.letsroam.com/activities/type/scavenger_hunt), [Scavify](https://www.scavify.com/pricing), and [PlayTours](https://www.playtours.app/pricing). ZQM Labs paid kit checkout is currently unavailable; historical reference prices are not active offers.*
 
 ## Need GIS services instead?
 
-Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) offers GIS services for consulting and operations teams — production packages typically $1,000–$1,500, scoped after review.
+Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) scopes and quotes each project after review.
