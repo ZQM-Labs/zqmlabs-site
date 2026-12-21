@@ -67,12 +67,12 @@ test("Hugo discovery artifacts are emitted and point to the canonical sitemap", 
 });
 
 test("other buyer pages do not restore active paid-kit claims", () => {
-  const pages = ["content/faq.md", "content/compare/_index.md", "content/compare/scavenger-hunt-apps.md",
+  const pages = ["content/faq.md", "content/contact.md", "content/terms.md", "content/games/hunt-for-wisps.md", "content/compare/_index.md", "content/compare/scavenger-hunt-apps.md",
     "content/locations/new-smyrna-beach.md", "content/locations/daytona-beach.md",
     "content/locations/port-orange.md", "content/locations/deland.md", "content/locations/ormond-beach.md"];
   for (const path of pages) {
     const source = file(path);
-    assert.doesNotMatch(source, /checkout is live|available to buy|current published tier prices|paid kit options are listed/i, path);
+    assert.doesNotMatch(source, /Purchases live|Paid kit checkout is open|checkout is live|available to buy|current published tier prices|paid kit options are listed|Book a kit/i, path);
   }
   const demo = file("content/games/hunt-for-wisps.md");
   assert.match(demo, /\/games\/hunt-for-wisps\/play\/\?demo=1/);
