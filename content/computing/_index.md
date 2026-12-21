@@ -61,18 +61,22 @@ The first conversation establishes fit and missing information. A diagnostic, im
 
 Figure count, source readiness, data licensing, output formats, review needs and deployment responsibilities affect the scope. A written estimate follows that review; a target deadline is confirmed with the work, rather than assumed from a generic turnaround. [Send the brief for the service you need](/computing/inquiry/).
 
-## Typical pricing
+## A bounded GIS starting offer — $500
 
-Typical engagements, scoped and priced after review:
+Start with one defined study area and one screening question. The $500 fixed-fee starting offer is a preliminary, desktop-only GIS screening using agreed, permitted source data.
 
-- **Bounded desktop screening — starting at $500.** One agreed geography and screening question; source/coverage limitations, QA and deliverables are fixed by a written scope, not this example price.
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours $125/hr; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
+Before work begins, a written scope confirms:
+- The study-area boundary and single screening question.
+- Permitted inputs and source availability.
+- The agreed output, such as a context map, source-by-source screening matrix and concise findings summary.
+- Source dates, coverage gaps, uncertainty and QA checks to be recorded.
+- Revision allowance, fee and target delivery window.
 
-Every engagement is scoped and priced after review. Response timing is confirmed when the inquiry is received. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a brief](/computing/inquiry/).
+The offer does not include fieldwork, wetland delineation, a jurisdictional determination, survey or boundary certification, Phase I Environmental Site Assessment, engineering opinion, legal advice or regulatory approval. Missing source coverage remains unknown; it is not evidence that a constraint is absent.
+
+Other GIS production, workflow automation and Web GIS projects are separately scoped and quoted after review. No standard hourly rate, retainer, rush fee or turnaround is represented here.
+
+[Discuss the $500 starting offer](/computing/inquiry/) · [Inspect the six-parcel public-data sample](/computing/services/environmental-screening/#see-the-exhibit-structure).
 
 ## Environmental mapping resources
 
