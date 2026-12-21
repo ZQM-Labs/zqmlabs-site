@@ -1,7 +1,7 @@
 ---
 title: "How Much Does a GIS Consultant Cost?"
 seo_title: "How Much Does a GIS Consultant Cost? | ZQM Computing"
-description: "A GIS consultant's cost depends on scope, not hours. ZQM Computing prices every engagement as a fixed fee after review: small tasks from $250 and typical engagements $1,000–$1,500."
+description: "GIS consulting costs depend on scope, data readiness, deliverables and QA. See the bounded $500 desktop screening offer and service limits."
 breadcrumb_title: "GIS consultant cost"
 faq:
   - q: "How much does a GIS consultant cost?"
