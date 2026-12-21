@@ -11,8 +11,8 @@ There are three ways to run a scavenger hunt: build one yourself on a platform, 
 - [Let's Roam alternative](/compare/lets-roam-alternative/) — a ready-made self-guided kit versus a booked city hunt: compare setup, format and confirmed event arrangements.
 - [Scavenger hunt apps compared](/compare/scavenger-hunt-apps/) — GooseChase, Let's Roam, Scavify, PlayTours, and ZQM Labs side by side on price, format, and who does the work.
 
-Not sure which fits? Play the [free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1), then [contact the Lab](/contact/) about a future event. Paid kits return with the next edition — [join the waitlist by email](mailto:zqmcomputing@gmail.com?subject=Wisp%20waitlist%20-%20next%20edition).
+Not sure which fits? Play the [free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1), then [contact the Lab](/contact/) about a future event. Paid kit checkout is currently unavailable and waitlist signups are paused. The free demo remains playable; no next-edition date or launch email is promised.
 
 ## Need GIS services instead?
 
-Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) offers GIS services for consulting and operations teams — production packages typically $1,000–$1,500, scoped after review.
+Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) offers GIS services for consulting and operations teams — projects scoped and quoted after review.
