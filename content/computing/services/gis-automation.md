@@ -1,6 +1,6 @@
 ---
 title: "GIS Workflow Automation and Spatial ETL"
-seo_title: "GIS Workflow Automation & Spatial ETL Services | ZQM Computing"
+seo_title: "GIS Workflow Automation & Spatial ETL | ZQM Computing"
 description: "Scope a GIS workflow audit or spatial ETL pilot for recurring cleanup, format conversion and PostGIS imports. Get QA evidence, code and an operator handoff."
 service_type: "GIS workflow automation and spatial ETL"
 breadcrumb_title: "GIS workflow automation"
