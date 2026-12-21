@@ -1,11 +1,11 @@
 ---
 title: "Scavenger Hunt Comparisons — ZQM Labs"
-description: "How a finished ZQM Labs location quest compares with building your own on GooseChase or booking a Let's Roam city hunt — plus a side-by-side of scavenger hunt apps and kits."
+description: "Compare scavenger-hunt platforms, city hunts and hosted quest formats by price, setup work, group size and availability."
 ---
 
 ## Compare before you choose
 
-There are three ways to run a scavenger hunt: build one yourself on a platform, book a guided city hunt, or host a finished quest at your own venue. ZQM Labs is the third kind — a complete, story-driven quest you host where you already are, playable in a phone browser with no app to install.
+There are three common models: build a hunt on a platform, book a guided city hunt, or use a ready-made hosted quest. ZQM Labs currently offers a free browser demo of its Wisp story; paid kit checkout is unavailable, so the demo should not be treated as a purchasable hosted event.
 
 - [GooseChase alternative](/compare/goosechase-alternative/) — a finished quest versus building your own on GooseChase: what you do yourself, what arrives ready, and what each costs.
 - [Let's Roam alternative](/compare/lets-roam-alternative/) — a ready-made self-guided kit versus a booked city hunt: compare setup, format and confirmed event arrangements.
