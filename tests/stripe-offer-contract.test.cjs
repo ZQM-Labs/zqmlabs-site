@@ -55,6 +55,17 @@ test("future event coordination is not represented as a confirmed booking", () =
   assert.match(tierSource, /A prior payment link does not reserve a date/);
 });
 
+test("Hugo discovery artifacts are emitted and point to the canonical sitemap", () => {
+  const robots = file("public/robots.txt");
+  const sitemap = file("public/sitemap.xml");
+  const llms = file("public/llms.txt");
+  assert.match(robots, /Sitemap:\\s*https:\/\/zqmlabs[.]com\/sitemap[.]xml/i);
+  assert.match(sitemap, /<urlset|<sitemapindex/i);
+  assert.match(llms, /ZQM Computing/);
+  assert.match(llms, /ZQM Labs/);
+  assert.match(llms, /Paid kit checkout is currently unavailable/);
+});
+
 test("other buyer pages do not restore active paid-kit claims", () => {
   const pages = ["content/faq.md", "content/compare/_index.md", "content/compare/scavenger-hunt-apps.md",
     "content/locations/new-smyrna-beach.md", "content/locations/daytona-beach.md",
