@@ -3,24 +3,21 @@ title: "ZQM Computing — GIS Services"
 seo_title: "GIS Mapping & Automation Services | ZQM Computing"
 description: "GIS subcontracting, QGIS map series, spatial ETL and Web GIS for consulting and operations teams. Inspect example deliverables and scope one project."
 faq:
-  - q: "How much does a custom map cost?"
+  - q: "What does the $500 GIS starting offer include?"
     a: >-
-      The $500 First Figure Set is the trial: three report-ready figures for
-      one site, with the full $500 credited toward Production within 30 days,
-      a 50% deposit ($250), a 3-day turnaround, and rush at $750 for next
-      business day. Small scoped tasks start from $250, and typical
-      engagements run $1,000–$1,500. Every engagement is priced after review.
-  - q: "What do I get in a First Figure Set?"
+      One defined study area and one screening question, assessed through a
+      preliminary desktop GIS review. Scope, permitted inputs, outputs,
+      limitations, QA, revision allowance and timing are confirmed in writing
+      before work begins.
+  - q: "Is desktop screening a wetland delineation or regulatory determination?"
     a: >-
-      Three report-ready figures for one site: print-ready PDFs plus a
-      GeoPackage and a QGIS project, a signed source register, and one
-      revision round. Delivery is three days from the agreed scope and
-      receipt of all inputs.
-  - q: "Is a $20 online map the same thing?"
+      No. It is preliminary desktop screening using identified sources. It is
+      not field delineation, a jurisdictional determination, a survey,
+      engineering opinion or regulatory approval.
+  - q: "How are other GIS projects priced?"
     a: >-
-      No. A decision-ready figure with a QC pass is not the same product as
-      a cheap unreviewed map. The First Figure Set is built to your figure
-      list and style, with a signed source register and a revision round.
+      Other production, automation and Web GIS work is scoped and quoted after
+      review of the task, inputs, outputs and acceptance requirements.
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -93,55 +90,22 @@ The first conversation establishes fit and missing information. A diagnostic, im
 
 Figure count, source readiness, data licensing, output formats, review needs and deployment responsibilities affect the scope. A written estimate follows that review; a target deadline is confirmed with the work, rather than assumed from a generic turnaround. [Send the brief for the service you need](/computing/inquiry/).
 
-## Typical pricing
+## A bounded GIS starting offer — $500
 
-Typical engagements, scoped and priced after review:
+Start with one defined study area and one screening question. The $500 fixed-fee starting offer is a preliminary, desktop-only GIS screening using agreed, permitted source data.
 
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours are billed at the full project rate, including other project expenses; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
+Before work begins, a written scope confirms:
+- The study-area boundary and single screening question.
+- Permitted inputs and source availability.
+- The agreed output, such as a context map, source-by-source screening matrix and concise findings summary.
+- Source dates, coverage gaps, uncertainty and QA checks to be recorded.
+- Revision allowance, fee and target delivery window.
 
-Every engagement is scoped and priced after review. First reply within one business day. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a brief](/computing/inquiry/).
+The offer does not include fieldwork, wetland delineation, a jurisdictional determination, survey or boundary certification, Phase I Environmental Site Assessment, engineering opinion, legal advice or regulatory approval. Missing source coverage remains unknown; it is not evidence that a constraint is absent.
 
-## Start with a First Figure Set — from $500
+Other GIS production, workflow automation and Web GIS projects are separately scoped and quoted after review. No standard hourly rate, retainer, rush fee or turnaround is represented here.
 
-Three report-ready figures for one site, built to your figure list and style, from $500. Print-ready PDFs plus GeoPackage and a QGIS project, a signed source register with retrieval dates and coverage gaps, and one revision round for corrections against the brief. Delivered in three days from the agreed scope and receipt of all inputs. Rush available: $750, next business day.
-
-The $500 is credited in full toward a Production package on the same project within 30 days. If your brief does not fit this fixed scope, it is quoted instead under the published menu.
-
-This is figure production for your team's review, not outsourced professional signoff. It does not include an EP signature, Phase I authorship, survey or boundary work, a PE stamp, legal advice, or flood modeling. Work begins with an agreed scope, a 50% deposit ($250) to book, and the balance on delivery. Payment by check (payable to Alex Zelenski) or cash.
-
-[Send a figure-set brief](/computing/inquiry/#map-production) to start.
-
-## Questions about custom map costs
-
-<!-- markdownlint-disable MD033 -->
-<details>
-<summary>How much does a custom map cost?</summary>
-
-The $500 First Figure Set above is the trial — see the full terms in the section above. Small scoped tasks start from $250,
-and typical engagements run $1,000–$1,500. Every engagement is priced after review.
-
-</details>
-
-<details>
-<summary>What do I get in a First Figure Set?</summary>
-
-Three report-ready figures for one site, as described in the section above: print-ready PDFs plus a GeoPackage and a QGIS
-project, a signed source register, and one revision round, delivered in three days from the agreed scope and receipt of all
-inputs.
-
-</details>
-
-<details>
-<summary>Is a $20 online map the same thing?</summary>
-
-No. A decision-ready figure with a QC pass is not the same product as a cheap unreviewed map.
-
-</details>
-<!-- markdownlint-enable MD033 -->
+[Discuss the $500 starting offer](/computing/inquiry/) · [Inspect the six-parcel public-data sample](/computing/services/environmental-screening/#see-the-exhibit-structure).
 
 ## Environmental mapping resources
 
