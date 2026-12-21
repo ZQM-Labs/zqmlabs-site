@@ -1,6 +1,6 @@
 ---
 title: "Scavenger Hunt Apps and Kits Compared — ZQM Labs"
-seo_title: "Scavenger Hunt Apps Compared: Platforms, City Hunts & Hosted Quests — ZQM Labs"
+seo_title: "Scavenger Hunt Apps Compared | ZQM Labs"
 h1: "Scavenger hunt apps and kits, compared honestly"
 description: "Compare scavenger hunt apps and hosted quest formats — GooseChase, Let's Roam, Scavify, PlayTours, and the free ZQM Labs Wisp demo. Competitor prices checked December 20, 2026."
 ---
