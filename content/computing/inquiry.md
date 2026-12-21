@@ -6,7 +6,7 @@ description: "Send a short GIS project brief: the task, available inputs, desire
 
 ## Start with the task you need done
 
-Briefs go to [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
+Briefs go to [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current through January 25, 2027.
 
 New engagements are being accepted; start dates are agreed in writing when the scope is set.
 
