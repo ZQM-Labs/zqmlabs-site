@@ -1,6 +1,6 @@
 ---
 title: "A Let's Roam Alternative: Your Venue, Your Quest — ZQM Labs"
-seo_title: "Let's Roam Alternative: A Scavenger Hunt at Your Own Venue — ZQM Labs"
+seo_title: "Let's Roam Alternative: Your Own Venue | ZQM Labs"
 h1: "Looking for a Let's Roam alternative?"
 description: "Compare a city hunt with a ready-made Wisp kit. Review the story, organizer setup, current prices and venue arrangements before choosing."
 ---
@@ -20,17 +20,17 @@ If your group is in Daytona Beach, New Smyrna Beach, or any town without a Let's
 
 Let's Roam sells ready-made, app-guided hunts in 3,000+ cities, plus facilitated team building. You pick a city, buy tickets, and follow their route — trivia, photo missions, and landmarks, usually 1.5 to 2 hours and around 7 stops. It is a polished, proven format, and it needs no setup from you.
 
-**What it costs (checked 2026-11-11 on letsroam.com):** consumer hunts are sold as team tickets. A single hunt for up to 2 players lists at $66.64; for up to 6 players it lists at $111.09. (Sale prices run lower — a 55%-off sale was live on the day we checked.) A 1-year pass for unlimited hunts lists at $155.53 for 2 players and $199.98 for 6 players. Team building starts at $35 per person in person, $23 per person for virtual workshops, and $35 per person for virtual fun and games.
+**What it costs (checked 2026-12-20 on official Let's Roam pages):** a consumer group ticket for up to 6 players is listed at $111.09 before promotions. In-person team building starts at $35 per person; virtual workshops start at $23 per person. Promotions, pass pricing, taxes and availability can change; confirm directly with [Let's Roam team-building pricing](https://www.letsroam.com/team-building/pricing) and its [consumer scavenger-hunt listings](https://www.letsroam.com/activities/type/scavenger_hunt).
 
 **What you get:** their city, their route, their stops. The hunt is the same for every group that buys it. That is the point of it — a ready-made product, available now, in a city they already mapped.
 
 ## ZQM Labs, plainly
 
-ZQM Labs supplies the same ready-made Wisp's Lost Lanterns story for each flat-fee kit buyer. It has six stops, a puzzle and three hints at each stop, and four comfort levels. One phone per team runs the game in a browser, with no app to install. A kit purchase does not include custom story writing or onsite facilitation; venue suitability, organizer setup and the event window need confirmation.
+The free Wisp browser demo lets you inspect the same ready-made Wisp's Lost Lanterns story. Paid kit checkout is currently unavailable; previous paid-kit formats used the same story for each buyer. It has six stops, a puzzle and three hints at each stop, and four comfort levels. One phone per team runs the game in a browser, with no app to install. A kit purchase does not include custom story writing or onsite facilitation; venue suitability, organizer setup and the event window need confirmation.
 
-**What it costs:** published flat fees, one-time — Family Night $49, Community $199, Office Team $349, Office Event $499. No per-player charge, no subscription. Each published tier has a flat fee. Confirm the appropriate tier and group format before announcing an event.
+**What it costs:** ZQM Labs paid kit checkout is currently unavailable. Previous published reference amounts ($49 / $199 / $349 / $499) are historical only, not active prices or offers. No current paid group price or booking is available.
 
-**What you get:** the current finished Wisp story and the materials described for your tier. The same story is supplied to each buyer; agreeing a venue or stop placement does not mean the story is customized.
+**What you get in the free demo:** a browser-based preview of the six-stop Wisp story. Previous kit materials are not currently orderable; agreeing a venue or stop placement did not mean the story was customized.
 
 ## The honest split
 
@@ -45,20 +45,20 @@ ZQM Labs supplies the same ready-made Wisp's Lost Lanterns story for each flat-f
 
 ## The price, worked out
 
-For a family of six playing once: a Let's Roam team ticket for up to 6 players lists at $111.09. A ZQM Labs Family Night kit is $49 flat for the household — less than half, for a finished six-stop story at your own place.
+For a family of six playing once: Let's Roam lists a consumer group ticket for up to six players at $111.09 before promotions. ZQM Labs has no current paid-kit price because checkout is unavailable; compare only the free demo experience.
 
-For a team of 20 at a corporate event: Let's Roam team building starts at $35 per person — $700 for 20 people. A ZQM Labs Office Team kit lists at $349 flat. It is a self-guided kit rather than a facilitated event; confirm that the proposed group, venue and format are supported before comparing the fees.
+For a team of 20 at a corporate event: Let's Roam in-person team building starts at $35 per person. ZQM Labs paid kit checkout is unavailable, so no current group price can be compared. The free Wisp demo is self-guided and is not a substitute for a facilitated corporate event.
 
 For a group visiting a city, a published city route may suit the day. For a group considering a Wisp kit, compare the finished story, required preparation and confirmed event arrangements as well as the listed fee.
 
 ## What to do next
 
-**Paid kit checkout is live.** The October 30–November 1, 2026 Halloween event window has ended; kits are now available for your own event window. Buy your kit on [the tiers page](/tiers/) — Family Night $49, Community $199, Office Team $349, Office Event $499. [Contact ZQM Labs](/contact/) to discuss your event — confirm scope, price, and availability in writing before announcing anything. The Lab is based in New Smyrna Beach, in Volusia County, Florida, and its first activation ran there; ask about your location before you plan around it.
+**Paid kit checkout is currently unavailable.** The October 30–November 1, 2026 Halloween event window has ended. Previous published kit prices are historical references, not active offers. The free browser demo remains playable. [Contact ZQM Labs](/contact/) only to discuss possible future availability; no event date, price or booking is confirmed. The Lab is based in New Smyrna Beach, in Volusia County, Florida; a local demo does not guarantee a supported route or event.
 
 If you want to feel the difference before you decide, [play the free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1): six stops, no sign-up, right in your browser. It is a finished quest at your own pace — you will know within ten minutes whether your group wants a city route or a story at their own place.
 
-*Let's Roam prices checked 2026-11-11 on [letsroam.com](https://www.letsroam.com/team-building/pricing) and [its hunt pages](https://www.letsroam.com/scavenger-hunt/rouen-france). ZQM Labs prices are the published tiers on [the hosting tiers page](/tiers/). Prices change; confirm on each vendor's site before you buy.*
+*Let's Roam prices checked 2026-12-20 on its [official team-building pricing](https://www.letsroam.com/team-building/pricing) and [consumer hunt listings](https://www.letsroam.com/activities/type/scavenger_hunt). ZQM Labs paid kit checkout is currently unavailable; historical price references are not active offers.*
 
 ## Need GIS services instead?
 
-Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) offers GIS services for consulting and operations teams — production packages typically $1,000–$1,500, scoped after review.
+Need GIS mapping, automation or Web GIS work? [ZQM Computing](/computing/) scopes and quotes each project after review.
