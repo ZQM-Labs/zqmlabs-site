@@ -1,7 +1,7 @@
 ---
 title: "GIS Overflow and QA for In-House Teams"
 seo_title: "GIS Overflow Support for In-House Teams | ZQM Computing"
-description: "Overflow GIS, secondary QA/QC, GIS architecture, and custom workflow automation for firms that already have an in-house GIS team. Typical engagements $1,000–$1,500, priced as a fixed fee after review."
+description: "GIS overflow support for consulting teams: production mapping, secondary QA/QC, spatial data engineering and workflow automation."
 service_type: "GIS overflow and QA for in-house teams"
 breadcrumb_title: "GIS overflow"
 lastmod: 2026-11-28
