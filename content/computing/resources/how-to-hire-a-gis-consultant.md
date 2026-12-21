@@ -31,7 +31,7 @@ faq:
 Ask any GIS consultant for six things before hiring: credentials, experience, tools, pricing model,
 process, and payment terms. Alex Zelenski holds GISP #160896, certified and current until January 25,
 2027, with 10+ years of GIS experience including LiDAR since college. Every engagement is priced as a
-fixed fee after review, and the first reply comes within one business day.
+fixed fee after review, and Response timing is confirmed after review; no first-response SLA is promised.
 
 The checklist below is written for any consultant you are considering. Alex's answers are on the same
 page, so you can see exactly how he measures up against the questions you should be asking.
@@ -68,17 +68,13 @@ for repeatable workflows.
 Ask whether the price is a fixed fee for a defined deliverable, or an open-ended meter that runs until
 the work stops.
 
-ZQM Computing does not publish an hourly rate and does not sell hours. Every engagement is priced after
-review as a fixed fee for a defined deliverable, agreed in writing before work begins. Small scoped tasks
-start from $250, typical engagements run $1,000–$1,500, automation pilots start from $3,000, and larger
-programs start at $25,000+.
+The $500 fixed-fee starting offer covers one defined study area and one preliminary desktop GIS screening question. Other production, automation and Web GIS work is scoped and quoted after review. No standard hourly rate, retainer or general price menu is published.
 
 ### 5. Process
 
-Ask what happens after you first make contact: how fast you hear back, and what is agreed before work
-starts.
+Ask what happens after you first make contact: what response and delivery timing is realistic, and what is agreed before work starts.
 
-The first reply comes within one business day. Scope, fee, and start date are agreed in writing before
+Response timing is confirmed after review; no first-response SLA is promised. Scope, fee, and start date are agreed in writing before
 work begins.
 
 ### 6. Payment
@@ -100,7 +96,7 @@ Any one of these is a reason to keep looking.
 ## How to start
 
 Send a brief through the [inquiry page](/computing/inquiry/) with the task, the inputs you already have,
-and the deliverable you need. The first reply comes within one business day, and the fixed fee is agreed
+and the deliverable you need. Response timing is confirmed after review; no first-response SLA is promised, and the fixed fee is agreed
 after review — before any work starts. For an example of the production work, see [environmental GIS production and preliminary screening](/computing/services/environmental-screening/).
 
 ## Questions about hiring a GIS consultant
