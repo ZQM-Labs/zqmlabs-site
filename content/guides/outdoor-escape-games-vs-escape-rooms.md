@@ -1,8 +1,8 @@
 ---
 title: "Outdoor Escape Games vs. Escape Rooms: Which Fits Your Group? — ZQM Labs"
-seo_title: "Outdoor Escape Games vs. Escape Rooms: Which Fits Your Group? — ZQM Labs"
+seo_title: "Outdoor Escape Games vs. Escape Rooms | ZQM Labs"
 h1: "Outdoor escape games vs. escape rooms"
-description: "Outdoor escape games and indoor escape rooms compared honestly — group size, venue, weather, accessibility, setup time, and cost — including when an indoor room fits better."
+description: "Compare outdoor escape games and indoor escape rooms by group size, venue, weather, accessibility and setup."
 breadcrumb: true
 faq:
   - q: "How many people can play an outdoor escape game?"
