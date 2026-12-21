@@ -1,7 +1,7 @@
 ---
 title: "How to Hire a GIS Consultant"
 seo_title: "How to Hire a GIS Consultant | ZQM Computing"
-description: "A buyer's checklist for hiring a GIS consultant: check GISP certification, experience, tools, pricing model, process, and payment terms — with Alex Zelenski's answers on the same page."
+description: "A practical checklist for hiring a GIS consultant: verify relevant experience, data handling, deliverables, QA, licensing and acceptance terms."
 breadcrumb_title: "How to hire a GIS consultant"
 faq:
   - q: "What should I ask a GIS consultant before hiring?"
