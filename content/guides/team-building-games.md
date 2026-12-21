@@ -2,7 +2,7 @@
 title: "Outdoor Team Building Games — ZQM Labs"
 seo_title: "Outdoor Team Building Games — ZQM Labs"
 h1: "Outdoor team building games"
-description: "Compare outdoor team building game formats honestly — ready-made self-guided kits, DIY platform hunts, fixed city template hunts, and indoor options — and pick by group size, venue, and setup time."
+description: "Compare outdoor team-building games, from ready-made quests to DIY platforms and facilitated events, by setup and group needs."
 breadcrumb: true
 faq:
   - q: "How long does a ZQM Labs team-building quest take to set up?"
