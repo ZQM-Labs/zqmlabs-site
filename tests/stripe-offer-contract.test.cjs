@@ -59,7 +59,7 @@ test("Hugo discovery artifacts are emitted and point to the canonical sitemap", 
   const robots = file("public/robots.txt");
   const sitemap = file("public/sitemap.xml");
   const llms = file("public/llms.txt");
-  assert.match(robots, /Sitemap:\\s*https:\/\/zqmlabs[.]com\/sitemap[.]xml/i);
+  assert.match(robots, /Sitemap:\s*https:\/\/zqmlabs[.]com\/sitemap[.]xml/i);
   assert.match(sitemap, /<urlset|<sitemapindex/i);
   assert.match(llms, /ZQM Computing/);
   assert.match(llms, /ZQM Labs/);
@@ -77,6 +77,6 @@ test("other buyer pages do not restore active paid-kit claims", () => {
   const demo = file("content/games/hunt-for-wisps.md");
   assert.match(demo, /\/games\/hunt-for-wisps\/play\/\?demo=1/);
   const terms = file("content/terms.md");
-  assert.match(terms, /If ZQM Labs cannot deliver an agreed paid order[\\s\\S]*?refund is available/);
+  assert.match(terms, /If ZQM Labs cannot deliver an agreed paid order[\s\S]*?refund is available/);
   assert.match(terms, /Halloween 2026 access window has ended/);
 });
