@@ -48,7 +48,7 @@ The Lab must confirm any future event window, venue or route arrangements, deliv
 
 ## Waitlist status
 
-Waitlist signups are currently paused. There is no confirmed next-edition launch date or promised launch-notification email. Existing waitlist records are not changed by this page update.
+The Wisp next-edition waitlist is currently paused. There is no confirmed next-edition launch date or promised launch-notification email. Existing waitlist records are not changed by this page update.
 
 ## Other games
 
