@@ -29,7 +29,7 @@ test("brand ordering guard rejects missing and reversed headings", () => {
 });
 
 test("preview homepage gives each brand a route and keeps the direct Wisp demo", () => {
-  const homeSource = file("content/_index.md");
+  const homeSource = fs.readFileSync(path.join(root, "content/_index.md"), "utf8");
   assert.match(homeSource, /A bounded GIS starting offer — \$500/);
   assert.doesNotMatch(homeSource, /\$125\/hr|\$1,000\/month|from \$250|from \$3,000|First Figure Set|First reply within one business day/i);
 
