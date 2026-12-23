@@ -53,6 +53,8 @@ Send a brief through the [project inquiry page](/computing/inquiry/) with the ta
 
 ## Questions about GIS overflow
 
+
+<!-- markdownlint-disable MD033 -->
 <details>
 <summary>We already have a GIS team — can you still help?</summary>
 
@@ -73,3 +75,4 @@ Each task is scoped and quoted after review. No standard hourly rate or retainer
 No fixed first-response time is promised. The target delivery window is agreed in writing after review.
 
 </details>
+<!-- markdownlint-enable MD033 -->
