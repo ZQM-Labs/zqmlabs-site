@@ -1,108 +1,96 @@
 ---
 title: "How Much Does a GIS Consultant Cost?"
 seo_title: "How Much Does a GIS Consultant Cost? | ZQM Computing"
-description: "A GIS consultant's cost depends on scope, not hours. ZQM Computing prices every engagement as a fixed fee after review: small tasks from $250 and typical engagements $1,000–$1,500."
+description: "GIS consulting costs depend on scope, data readiness, deliverables and QA. See the bounded $500 desktop screening offer and service limits."
 breadcrumb_title: "GIS consultant cost"
 faq:
   - q: "How much does a GIS consultant cost?"
     a: >-
-      It depends on scope, not hours. ZQM Computing prices every engagement
-      as a fixed fee after review: small scoped tasks from $250, typical
-      engagements $1,000–$1,500, automation pilots from $3,000, and larger
-      programs $25,000+. You get a fixed price for a defined deliverable
-      before work begins.
+      The first offer is a $500 fixed-fee preliminary desktop GIS screening
+      for one defined study area and one screening question. Other work is
+      scoped and quoted after review.
   - q: "Do you charge by the hour?"
     a: >-
-      No. ZQM Computing does not publish an hourly rate and does not sell
-      hours. Every engagement is priced after review as a fixed fee for a
-      defined deliverable, so the price is agreed before work begins.
-  - q: "What does a typical engagement cost?"
+      No standard hourly rate or retainer is published. Other projects are
+      scoped and quoted after review, with the fee and deliverables agreed
+      in writing before work begins.
+  - q: "What changes the project fee?"
     a: >-
-      A typical engagement costs $1,000–$1,500. That is the published range
-      for a defined scope of GIS production work, priced as a fixed fee
-      after review. Small scoped tasks start from $250, and larger programs
-      start at $25,000+.
-  - q: "How fast will I hear back?"
+      Study-area size, source readiness, figure count, data licensing,
+      output formats, QA and review needs, deployment and acceptance
+      requirements all affect the scope.
+  - q: "How quickly will you respond?"
     a: >-
-      You will hear back within one business day. Send a brief through the
-      inquiry page with the task, the inputs you have, and the deliverable
-      you need, and the first reply comes within one business day.
+      No fixed first-response time is promised. The target delivery window
+      is agreed in writing after the task, inputs and acceptance needs are
+      reviewed.
 ---
 
-<!-- markdownlint-disable MD013 MD033 -->
-A GIS consultant's cost depends on scope, not hours. ZQM Computing prices every engagement as a fixed fee
-after review: small scoped tasks from $250, typical engagements $1,000–$1,500, automation pilots from
-$3,000, and larger programs $25,000+. You get a fixed price for a defined deliverable before work begins —
-not an open-ended hourly meter.
+A GIS consultant's cost depends on the work to be completed, the source data available and the evidence required at handoff. A useful estimate starts with a defined question and deliverable—not an assumed hourly rate.
 
 ## What changes the fee
 
-Five things move the price, and all five are settled during review, before any fee is agreed:
+- **Study area and complexity.** One defined site differs from a multi-parcel or multi-jurisdiction project.
+- **Source readiness.** Clean, documented inputs differ from files that need repair, reprojection, reconciliation or licensing review.
+- **Deliverables.** A single context map, a figure series, a GeoPackage and a PostGIS integration require different work and acceptance checks.
+- **QA and review.** Source registers, reason-coded exclusions, reproducible checks and reviewer notes affect the handoff.
+- **Deployment and operation.** A file delivery differs from an application, hosted service or operator-supported workflow.
 
-- **Figure count.** One map costs less than a series of figures for a report or a permit application.
-- **Source readiness.** Clean, documented inputs cost less to work with than files that need repair,
-  re-projection, or reconciliation before any mapping starts.
-- **Formats.** The deliverable format matters — a print-ready figure, a GeoPackage, and a PostGIS
-  import are different scopes with different checks.
-- **Review needs.** A deliverable that needs a documented QA pass, a source register, or a
-  reconciliation of inputs against outputs takes more review time than a single unchecked figure.
-- **Deployment.** Work that ends in a handed-over file is scoped differently from work that has to
-  run in a live system or be handed over with an operator runbook.
+These factors are considered during scoping. No generic rate card should substitute for the actual inputs, deliverables and acceptance criteria.
 
-None of these is priced by the hour. Each one is part of the fixed fee agreed for the defined scope.
+## A bounded starting offer — $500
 
-## The published menu
+The first commercial offer is a **$500 fixed-fee preliminary desktop GIS screening** for one defined study area and one screening question.
 
-| Engagement | Price |
-| --- | --- |
-| Small scoped task | From $250 |
-| Typical engagement | $1,000–$1,500 |
-| Automation pilot | From $3,000 |
-| Larger program | $25,000+ |
-| Retainer | $1,000/mo for 10 reserved hrs |
+The written scope confirms:
 
-Every engagement is priced after review. The menu above is the published range; the exact fixed fee for
-your task is agreed in writing before work begins.
+- The study-area boundary and single screening question.
+- Permitted source inputs and source availability.
+- The agreed output, such as a context map, source-by-source screening matrix and concise findings summary.
+- Source dates, coverage gaps, uncertainty and QA checks.
+- Revision allowance, fee and target delivery window.
+
+This offer is desktop-only. It is not fieldwork, wetland delineation, a jurisdictional determination, survey or boundary certification, Phase I Environmental Site Assessment, engineering opinion, legal advice or regulatory approval. Missing source coverage remains unknown, not clear.
+
+## Other GIS projects
+
+Production mapping, parcel map series, workflow automation, spatial ETL and Web GIS are separately scoped and quoted after review. No standard hourly rate, retainer, rush fee or general project price menu is published. A fee and target schedule are agreed in writing for the specific work.
 
 ## How to start
 
-Send a brief through the [inquiry page](/computing/inquiry/) with the task, the inputs you already have,
-and the deliverable you need. The first reply comes within one business day, and the fixed fee is agreed
-after review — before any work starts. For an example of the production work, see [environmental GIS production and preliminary screening](/computing/services/environmental-screening/).
+Send a brief through the [project inquiry page](/computing/inquiry/) with the question, study area, available inputs and desired output. Response timing and a target delivery window are confirmed after reviewing the brief; no first-response SLA is promised.
+
+For an example of the production approach, see [environmental GIS production and preliminary screening](/computing/services/environmental-screening/).
 
 ## Questions about GIS consultant cost
 
+
+<!-- markdownlint-disable MD033 -->
 <details>
 <summary>How much does a GIS consultant cost?</summary>
 
-It depends on scope, not hours. ZQM Computing prices every engagement as a fixed fee after review: small
-scoped tasks from $250, typical engagements $1,000–$1,500, automation pilots from $3,000, and larger
-programs $25,000+. You get a fixed price for a defined deliverable before work begins.
+The first offer is a $500 fixed-fee preliminary desktop GIS screening for one defined study area and one screening question. Other GIS production, automation and Web GIS projects are scoped and quoted after review.
 
 </details>
 
 <details>
 <summary>Do you charge by the hour?</summary>
 
-No. ZQM Computing does not publish an hourly rate and does not sell hours. Every engagement is priced
-after review as a fixed fee for a defined deliverable, so the price is agreed before work begins.
+No standard hourly rate or retainer is published. Other work is scoped and quoted against the task, inputs, deliverables and acceptance requirements.
 
 </details>
 
 <details>
-<summary>What does a typical engagement cost?</summary>
+<summary>What is included in the $500 starting offer?</summary>
 
-A typical engagement costs $1,000–$1,500. That is the published range for a defined scope of GIS
-production work, priced as a fixed fee after review. Small scoped tasks start from $250, and larger
-programs start at $25,000+.
+One defined study area and one screening question, using agreed permitted source data. The written scope defines the output, source register, limitations, QA, revision allowance and target delivery window.
 
 </details>
 
 <details>
-<summary>How fast will I hear back?</summary>
+<summary>How quickly will you respond?</summary>
 
-You will hear back within one business day. Send a brief through the [inquiry page](/computing/inquiry/)
-with the task, the inputs you have, and the deliverable you need, and the first reply comes within one
-business day.
+No fixed first-response time is promised. The target delivery window is agreed after the inquiry and available inputs are reviewed.
 
 </details>
+<!-- markdownlint-enable MD033 -->

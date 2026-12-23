@@ -1,6 +1,6 @@
 ---
 title: "GIS Workflow Automation and Spatial ETL"
-seo_title: "GIS Workflow Automation & Spatial ETL Services | ZQM Computing"
+seo_title: "GIS Workflow Automation & Spatial ETL | ZQM Computing"
 description: "Scope a GIS workflow audit or spatial ETL pilot for recurring cleanup, format conversion and PostGIS imports. Get QA evidence, code and an operator handoff."
 service_type: "GIS workflow automation and spatial ETL"
 breadcrumb_title: "GIS workflow automation"
@@ -13,9 +13,7 @@ faq:
       is repetition: repeat frequency, file count, and project count.
   - q: "How much does a GIS automation pilot cost?"
     a: >-
-      Automation pilots start from $3,000. The pilot proves the workflow on
-      a small slice before a larger program of $25,000+. Every engagement is
-      priced after review.
+      Each automation project is scoped and quoted after review. The pilot boundary, inputs, outputs, QA rules, review allowance and target dates are agreed in writing; no standard pilot price or program rate is published.
   - q: "What tools do you use to automate GIS work?"
     a: >-
       Python + GeoPandas/QGIS/ArcGIS Pro, chosen around the agreed inputs
@@ -117,8 +115,7 @@ do not.
 <details>
 <summary>How much does a GIS automation pilot cost?</summary>
 
-Automation pilots start from $3,000. The pilot proves the workflow on a small slice before a larger program of $25,000+.
-Every engagement is priced after review.
+Each automation project is scoped and quoted after review. A pilot is bounded by the process, inputs, outputs, QA rules and acceptance criteria agreed in writing; no standard pilot price or program rate is published.
 
 </details>
 
@@ -137,17 +134,9 @@ Agree a baseline before implementation: current effort, error/rework counts, fre
 
 One defined task at a time: scope, start date and availability are agreed in writing before work begins.
 
-## Typical pricing
+## Scope and pricing
 
-Typical engagements, scoped and priced after review:
-
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours are billed at the full project rate, including other project expenses; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
-
-Every engagement is scoped and priced after review. Response timing is confirmed after reviewing the inquiry. New engagements are being accepted; start dates are agreed in writing when the scope is set. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a workflow audit brief](/computing/inquiry/#workflow-automation)
+Automation work is scoped around one repeatable process, representative inputs, the required output, QA and reject rules, review needs and operator responsibilities. Each project is quoted after review; no standard hourly rate, pilot price, program price or retainer is published. The scope, fee and target dates are agreed in writing before work begins.
 
 ## Choose tools around the target
 

@@ -15,7 +15,7 @@ Start with the user task: finding a location, exploring an approved dataset, que
 
 See the work before you brief it: [an accessible map of 45 real public parks in New Smyrna Beach](#see-an-accessible-project-map) — keyboard-navigable, WCAG 2.1 AA.
 
-Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
+Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current through January 25, 2027.
 
 ## Define one useful interface
 
@@ -42,17 +42,9 @@ The handoff can include source code, environment instructions, interface documen
 
 The estimate separates the prototype or implementation from data preparation, hosting and maintenance. Required data rights, access, expected usage and review needs determine the fee and target dates. Changes to those assumptions are reviewed before extending the work.
 
-## Typical pricing
+## Scope and pricing
 
-Typical engagements, scoped and priced after review:
-
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours are billed at the full project rate, including other project expenses; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
-
-Every engagement is scoped and priced after review. Response timing is confirmed after reviewing the inquiry. New engagements are being accepted; start dates are agreed in writing when the scope is set. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a Web GIS brief](/computing/inquiry/#web-gis)
+Each Web GIS project is scoped around named users, permitted data, interface behavior, deployment target, expected usage, security and operating responsibilities. The fee and target dates are quoted after review and agreed in writing. No standard hourly rate, retainer or generic project price menu is published; hosting and ongoing maintenance are separately scoped.
 
 ## Plan the operating responsibilities
 

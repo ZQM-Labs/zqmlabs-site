@@ -29,6 +29,10 @@ test("brand ordering guard rejects missing and reversed headings", () => {
 });
 
 test("preview homepage gives each brand a route and keeps the direct Wisp demo", () => {
+  const homeSource = fs.readFileSync(path.join(root, "content/_index.md"), "utf8");
+  assert.match(homeSource, /A bounded GIS starting offer — \$500/);
+  assert.doesNotMatch(homeSource, /\$125\/hr|\$1,000\/month|from \$250|from \$3,000|First Figure Set|First reply within one business day/i);
+
   for (const route of ["/computing/", "/labs/", "/games/hunt-for-wisps/play/?demo=1", "/games/", "/halloween/", "/tiers/"]) {
     assert.ok(hasLink(html, route), "Missing homepage link: " + route);
   }
@@ -99,7 +103,7 @@ test("Computing inquiries remain brand-specific and noncommittal, with the brief
   assert.match(page, /inquiry-form-status/);
   assert.match(page, /id="?inquiry-website"?/);
   assert.doesNotMatch(page, /checkout\.stripe\.com|buy\.stripe\.com/i);
-  assert.match(page, /First reply within one business day/i);
+  assert.doesNotMatch(page, /First reply within one business day/i);
   assert.ok(hasLink(page, "/labs/"));
 });
 

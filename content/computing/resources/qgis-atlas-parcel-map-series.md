@@ -1,6 +1,6 @@
 ---
 title: "QGIS Atlas for Parcel Map Series"
-seo_title: "QGIS Atlas Parcel Maps: Workflow & QA Checklist | ZQM Computing"
+seo_title: "QGIS Atlas Parcel Maps: Workflow & QA | ZQM Computing"
 description: "Plan a repeatable QGIS Atlas parcel map series using unique parcel IDs, coverage features, page naming, PDF export and a QA delivery manifest."
 breadcrumb_title: "QGIS parcel Atlas"
 ---

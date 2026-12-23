@@ -1,6 +1,6 @@
 ---
 title: "Environmental Permit Map Checklist"
-seo_title: "Environmental Permit Map Checklist & GIS Exhibits | ZQM Computing"
+seo_title: "Environmental Permit Map Checklist | ZQM Computing"
 description: "A consultant-facing checklist for environmental permit map exhibits: figure index, source dates, parcel boundaries, symbology, QA and GIS handoff."
 breadcrumb_title: "Permit map checklist"
 ---
