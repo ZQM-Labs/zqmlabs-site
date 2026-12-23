@@ -64,6 +64,8 @@ For an example of the production approach, see [environmental GIS production and
 
 ## Questions about GIS consultant cost
 
+
+<!-- markdownlint-disable MD033 -->
 <details>
 <summary>How much does a GIS consultant cost?</summary>
 
@@ -91,3 +93,4 @@ One defined study area and one screening question, using agreed permitted source
 No fixed first-response time is promised. The target delivery window is agreed after the inquiry and available inputs are reviewed.
 
 </details>
+<!-- markdownlint-enable MD033 -->
