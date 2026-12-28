@@ -41,6 +41,8 @@ A demo does not establish that a local route is ready. A historical price or pay
 ## What to include in a future event inquiry
 
 If you want the Lab to consider a future location or event, have one organizer prepare:
+
+
 - The city and proposed venue or public-space area.
 - A proposed date and time, including time zone.
 - Approximate participant and team counts, plus age range.
