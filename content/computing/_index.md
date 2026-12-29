@@ -40,7 +40,7 @@ Based in New Smyrna Beach, Florida. Project geography, remote delivery and clien
 
 [See example deliverables](#work-examples) · [What to include in your brief](/computing/inquiry/).
 
-See the evidence first: [six-parcel screening table and downloadable fixture](/computing/services/environmental-screening/#see-the-exhibit-structure) · [computed QA report — 12/12 overlap checks PASS](/computing/services/gis-automation/#inspect-the-qa-evidence) · [accessible project map](/computing/services/web-gis/#see-an-accessible-project-map).
+See the evidence first: [preliminary screening workflow and publication safeguards](/computing/services/environmental-screening/#public-demonstration-status) · [computed QA report — 12/12 overlap checks PASS](/computing/services/gis-automation/#inspect-the-qa-evidence) · [accessible project map](/computing/services/web-gis/#see-an-accessible-project-map).
 
 ## Choose the work you need
 
