@@ -14,7 +14,7 @@ owner: shared stewardship; repository remains ZQM-Labs/zqmlabs-site
 **Target repository:** `ZQM-Labs/zqmlabs-site`  
 **Target surface:** `https://zqmlabs.com/`  
 **Delivery direction:** Hybrid — static public shell and content, edge delivery, isolated APIs where justified, and private local infrastructure for internal engineering only.  
-**Specification baseline:** `ZQM-Labs/zqmlabs-site` main at `af5e7243bf67d632ec960aaee5a2c9429abf3019` (tree `af5e7243bf67d632ec960aaee5a2c9429abf3019`); Wiki baseline `ZQM-Computing/zqm-wiki` main at `b16824e15d740582c9d2671ef207f50267b30779`.
+**Specification baseline:** `ZQM-Labs/zqmlabs-site` main at `af5e7243bf67d632ec960aaee5a2c9429abf3019` (commit inspected directly from GitHub); Wiki baseline `ZQM-Computing/zqm-wiki` main at `b16824e15d740582c9d2671ef207f50267b30779`.
 
 ## 1. Executive decision
 
