@@ -22,6 +22,13 @@ const forbidden = [
   "3701 S Atlantic Av", "29.0089", "45 real public parks",
   "45 park and beach-access points", "var PARCELS", "embedded-csv"
 ];
+const qaReportForbiddenPatterns = [
+  /\\b\\d[\\d,]*(?:\\.\\d+)?\\s*m(?:2|²)\\b/i,
+  /\\b\\d+(?:\\.\\d+)?\\s*%/,
+  /\\bEPSG\\s*:\\s*\\d+/i,
+  /\\b(?:geometry validity|overlap accounting|source freshness)\\b/i,
+  /\\b(?:PASS|FLAG)\\b/
+];
 
 function read(file, failures) {
   try { return fs.readFileSync(file, "utf8"); }
@@ -76,6 +83,10 @@ export function checkPublication(root) {
         (!qaReportHtml.includes('data-publication-status="withheld_pending_review"') ||
          !qaReportHtml.includes('data-publication-authorized="false"'))) {
       failures.push(qaReport + ": explicit withheld publication status and authorization=false are required");
+    }
+    if (qaReportHtml !== null &&
+        qaReportForbiddenPatterns.some(pattern => pattern.test(qaReportHtml))) {
+      failures.push(qaReport + ": parcel-level QA metrics, CRS assertions, or result verdicts must not be published");
     }
     const qaReportScript = path.join(base, "computing/demonstrators/qa-report/qa_report.py");
     if (fs.existsSync(qaReportScript)) failures.push(qaReportScript + ": real-data QA script must not be published");
@@ -174,6 +185,8 @@ function selfTest() {
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
     fs.writeFileSync(qaReport, '<main>Report withheld.</main>');
     assert(checkPublication(root).some(x => x.includes("explicit withheld publication status")));
+    fs.writeFileSync(qaReport, '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">23,633 m2; 81.84%; EPSG:32617; PASS</main>');
+    assert(checkPublication(root).some(x => x.includes("parcel-level QA metrics")));
     fs.writeFileSync(qaReport, '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">Report withheld.</main>');
     fs.writeFileSync(path.join(root, "public/computing/demonstrators/qa-report/qa_report.py"), "sensitive sample script");
     assert(checkPublication(root).some(x => x.includes("real-data QA script must not be published")));
