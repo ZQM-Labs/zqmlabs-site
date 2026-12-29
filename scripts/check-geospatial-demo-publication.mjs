@@ -1,0 +1,156 @@
+#!/usr/bin/env node
+// Fail closed while real parcel/park demonstration data lacks operation-specific publication clearance.
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+const geoJsonFiles = [
+  "computing/demonstrators/parcel-screening/parcel_screening.geojson",
+  "computing/demonstrators/parcel-screening/parcel_screening_wgs84.geojson",
+  "computing/demonstrators/parcel-web-map/parcels.geojson"
+];
+const withheld = {
+  publication_status: "withheld_pending_review",
+  publication_authorized: false
+};
+const csvHeader = "id,name,category,status,lat,lon,description,source";
+const forbidden = [
+  "730901000W14", "731500000044", "731503000001",
+  "731510000006", "732101000080", "732200000042",
+  "27th Avenue Park", "Turnbull Street Park", "VC28",
+  "3701 S Atlantic Av", "29.0089"
+];
+
+function read(file, failures) {
+  try { return fs.readFileSync(file, "utf8"); }
+  catch (error) { failures.push(file + ": missing or unreadable (" + error.message + ")"); return null; }
+}
+
+function checkGeoJson(file, failures) {
+  const raw = read(file, failures);
+  if (raw === null) return;
+  let value;
+  try { value = JSON.parse(raw); }
+  catch (error) { failures.push(file + ": invalid JSON (" + error.message + ")"); return; }
+  if (value.type !== "FeatureCollection" || !Array.isArray(value.features) || value.features.length !== 0) {
+    failures.push(file + ": public GeoJSON must be an empty FeatureCollection while publication is withheld");
+  }
+  if (value.metadata?.publication_status !== withheld.publication_status ||
+      value.metadata?.publication_authorized !== withheld.publication_authorized) {
+    failures.push(file + ": explicit withheld publication metadata is required");
+  }
+}
+
+function checkCsv(file, failures) {
+  const raw = read(file, failures);
+  if (raw === null) return;
+  const rows = raw.trim().split(/\r?\n/).filter(Boolean);
+  if (rows.length !== 1 || rows[0] !== csvHeader) {
+    failures.push(file + ": park dataset must remain header-only pending source-rights review");
+  }
+}
+
+function checkText(file, failures) {
+  const raw = read(file, failures);
+  if (raw === null) return;
+  const lower = raw.toLowerCase();
+  for (const token of forbidden) {
+    if (lower.includes(token.toLowerCase())) failures.push(file + ": contains withheld real-world feature reference");
+  }
+}
+
+export function checkPublication(root) {
+  const failures = [];
+  const staticRoot = path.join(root, "static");
+  const publicRoot = path.join(root, "public");
+  for (const base of [staticRoot, publicRoot]) {
+    if (!fs.existsSync(base)) continue;
+    for (const relative of geoJsonFiles) checkGeoJson(path.join(base, relative), failures);
+    checkCsv(path.join(base, "computing/demonstrators/project-map/projects.csv"), failures);
+    for (const relative of [
+      "computing/demonstrators/parcel-web-map/app.js",
+      "computing/demonstrators/parcel-web-map/index.html",
+      "computing/demonstrators/project-map/app.js",
+      "computing/demonstrators/project-map/index.html"
+    ]) checkText(path.join(base, relative), failures);
+    const gpkg = path.join(base, "computing/demonstrators/parcel-screening/parcel_screening.gpkg");
+    if (fs.existsSync(gpkg)) failures.push(gpkg + ": real parcel GeoPackage must not be published pending rights review");
+  }
+  for (const relative of [
+    "content/computing/_index.md",
+    "content/computing/services/environmental-screening.md",
+    "content/computing/services/web-gis.md"
+  ]) checkText(path.join(root, relative), failures);
+  return failures;
+}
+
+function writeFixture(root) {
+  const dirs = [
+    "static/computing/demonstrators/parcel-screening",
+    "static/computing/demonstrators/parcel-web-map",
+    "static/computing/demonstrators/project-map",
+    "public/computing/demonstrators/parcel-screening",
+    "public/computing/demonstrators/parcel-web-map",
+    "public/computing/demonstrators/project-map",
+    "content/computing/services"
+  ];
+  for (const dir of dirs) fs.mkdirSync(path.join(root, dir), { recursive: true });
+  const collection = { type: "FeatureCollection", features: [], metadata: withheld };
+  for (const base of ["static", "public"]) {
+    for (const relative of geoJsonFiles) {
+      const file = path.join(root, base, relative);
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, JSON.stringify(collection));
+    }
+    fs.writeFileSync(path.join(root, base, "computing/demonstrators/project-map/projects.csv"), csvHeader + "\n");
+    for (const relative of [
+      "computing/demonstrators/parcel-web-map/app.js",
+      "computing/demonstrators/parcel-web-map/index.html",
+      "computing/demonstrators/project-map/app.js",
+      "computing/demonstrators/project-map/index.html"
+    ]) fs.writeFileSync(path.join(root, base, relative), "Source-derived features are withheld pending review.");
+  }
+  for (const relative of [
+    "content/computing/_index.md",
+    "content/computing/services/environmental-screening.md",
+    "content/computing/services/web-gis.md"
+  ]) fs.writeFileSync(path.join(root, relative), "Public geospatial demonstration data is withheld pending review.");
+}
+
+function selfTest() {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "zqm-geospatial-publication-"));
+  try {
+    writeFixture(root);
+    assert.deepEqual(checkPublication(root), []);
+    const geo = path.join(root, "public", geoJsonFiles[0]);
+    fs.writeFileSync(geo, JSON.stringify({ type: "FeatureCollection", features: [{ type: "Feature" }], metadata: withheld }));
+    assert(checkPublication(root).some(x => x.includes("empty FeatureCollection")));
+    const empty = { type: "FeatureCollection", features: [], metadata: withheld };
+    fs.writeFileSync(geo, JSON.stringify(empty));
+    const csv = path.join(root, "public/computing/demonstrators/project-map/projects.csv");
+    fs.writeFileSync(csv, csvHeader + "\nVC28,Example Park,Park,Active,29.0,-80.9,Example,source\n");
+    assert(checkPublication(root).some(x => x.includes("header-only")));
+    fs.writeFileSync(csv, csvHeader + "\n");
+    fs.writeFileSync(path.join(root, "static/computing/demonstrators/parcel-screening/parcel_screening.gpkg"), "binary");
+    assert(checkPublication(root).some(x => x.includes("GeoPackage must not be published")));
+    fs.rmSync(path.join(root, "static/computing/demonstrators/parcel-screening/parcel_screening.gpkg"));
+    fs.writeFileSync(path.join(root, "content/computing/services/web-gis.md"), "45 real public parks");
+    assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    console.log("Geospatial public-publication gate negative tests passed.");
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
+  if (process.argv.includes("--self-test")) selfTest();
+  else {
+    const root = path.resolve(process.argv[2] || ".");
+    const failures = checkPublication(root);
+    if (failures.length) {
+      for (const failure of failures) console.error("::error::" + failure);
+      process.exitCode = 1;
+    } else console.log("Geospatial public-publication gate passed.");
+  }
+}
