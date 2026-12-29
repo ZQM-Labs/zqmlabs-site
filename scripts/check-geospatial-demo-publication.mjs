@@ -69,6 +69,16 @@ export function checkPublication(root) {
     if (!fs.existsSync(base)) continue;
     for (const relative of geoJsonFiles) checkGeoJson(path.join(base, relative), failures);
     checkCsv(path.join(base, "computing/demonstrators/project-map/projects.csv"), failures);
+    const qaReport = path.join(base, "computing/demonstrators/qa-report/qa_report.html");
+    checkText(qaReport, failures);
+    const qaReportHtml = read(qaReport, failures);
+    if (qaReportHtml !== null &&
+        (!qaReportHtml.includes('data-publication-status="withheld_pending_review"') ||
+         !qaReportHtml.includes('data-publication-authorized="false"'))) {
+      failures.push(qaReport + ": explicit withheld publication status and authorization=false are required");
+    }
+    const qaReportScript = path.join(base, "computing/demonstrators/qa-report/qa_report.py");
+    if (fs.existsSync(qaReportScript)) failures.push(qaReportScript + ": real-data QA script must not be published");
     for (const relative of [
       "computing/demonstrators/parcel-web-map/app.js",
       "computing/demonstrators/parcel-web-map/index.html",
@@ -96,9 +106,11 @@ function writeFixture(root) {
     "static/computing/demonstrators/parcel-screening",
     "static/computing/demonstrators/parcel-web-map",
     "static/computing/demonstrators/project-map",
+    "static/computing/demonstrators/qa-report",
     "public/computing/demonstrators/parcel-screening",
     "public/computing/demonstrators/parcel-web-map",
     "public/computing/demonstrators/project-map",
+    "public/computing/demonstrators/qa-report",
     "content/computing/services"
   ];
   for (const dir of dirs) fs.mkdirSync(path.join(root, dir), { recursive: true });
@@ -116,6 +128,10 @@ function writeFixture(root) {
       "computing/demonstrators/project-map/app.js",
       "computing/demonstrators/project-map/index.html"
     ]) fs.writeFileSync(path.join(root, base, relative), "Source-derived features are withheld pending review.");
+    fs.writeFileSync(
+      path.join(root, base, "computing/demonstrators/qa-report/qa_report.html"),
+      '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">Report withheld.</main>'
+    );
   }
   for (const relative of [
     "content/computing/_index.md",
@@ -152,6 +168,15 @@ function selfTest() {
     fs.rmSync(path.join(root, "static/computing/demonstrators/parcel-screening/parcel_screening.gpkg"));
     fs.writeFileSync(path.join(root, "content/computing/services/web-gis.md"), "45 real public parks");
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    fs.writeFileSync(path.join(root, "content/computing/services/web-gis.md"), "Public geospatial demonstration data is withheld pending review.");
+    const qaReport = path.join(root, "static/computing/demonstrators/qa-report/qa_report.html");
+    fs.writeFileSync(qaReport, '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">730901000W14</main>');
+    assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    fs.writeFileSync(qaReport, '<main>Report withheld.</main>');
+    assert(checkPublication(root).some(x => x.includes("explicit withheld publication status")));
+    fs.writeFileSync(qaReport, '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">Report withheld.</main>');
+    fs.writeFileSync(path.join(root, "public/computing/demonstrators/qa-report/qa_report.py"), "sensitive sample script");
+    assert(checkPublication(root).some(x => x.includes("real-data QA script must not be published")));
     console.log("Geospatial public-publication gate negative tests passed.");
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
