@@ -20,7 +20,11 @@ const forbidden = [
   "731510000006", "732101000080", "732200000042",
   "27th Avenue Park", "Turnbull Street Park", "VC28",
   "3701 S Atlantic Av", "29.0089", "45 real public parks",
-  "45 park and beach-access points", "var PARCELS", "embedded-csv"
+  "45 park and beach-access points", "var PARCELS", "embedded-csv",
+  "12/12 overlap checks", "6 = 6 + 0", "8 = 2 accepted + 6 rejected",
+  "83.83%", "99.17%", "93.14%", "46.45%",
+  "six real Volusia County parcels", "six-parcel Turnbull Bay sample",
+  "Turnbull Bay sample", "computed QA report", "Real-parcel figure preview"
 ];
 const qaReportForbiddenPatterns = [
   /\b\d[\d,]*(?:\.\d+)?\s*m(?:2|²)\b/i,
@@ -102,7 +106,10 @@ export function checkPublication(root) {
   for (const relative of [
     "content/computing/_index.md",
     "content/computing/services/environmental-screening.md",
-    "content/computing/services/web-gis.md"
+    "content/computing/services/web-gis.md",
+    "content/computing/services/gis-automation.md",
+    "content/computing/gis-consulting-new-smyrna-beach.md",
+    "content/computing/alex-zelenski.md"
   ]) checkText(path.join(root, relative), failures);
   for (const relative of [
     "computing/index.html",
@@ -122,7 +129,8 @@ function writeFixture(root) {
     "public/computing/demonstrators/parcel-web-map",
     "public/computing/demonstrators/project-map",
     "public/computing/demonstrators/qa-report",
-    "content/computing/services"
+    "content/computing/services",
+    "content/computing"
   ];
   for (const dir of dirs) fs.mkdirSync(path.join(root, dir), { recursive: true });
   const collection = { type: "FeatureCollection", features: [], metadata: withheld };
@@ -147,7 +155,10 @@ function writeFixture(root) {
   for (const relative of [
     "content/computing/_index.md",
     "content/computing/services/environmental-screening.md",
-    "content/computing/services/web-gis.md"
+    "content/computing/services/web-gis.md",
+    "content/computing/services/gis-automation.md",
+    "content/computing/gis-consulting-new-smyrna-beach.md",
+    "content/computing/alex-zelenski.md"
   ]) fs.writeFileSync(path.join(root, relative), "Public geospatial demonstration data is withheld pending review.");
   for (const relative of [
     "computing/index.html",
@@ -180,6 +191,18 @@ function selfTest() {
     fs.writeFileSync(path.join(root, "content/computing/services/web-gis.md"), "45 real public parks");
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
     fs.writeFileSync(path.join(root, "content/computing/services/web-gis.md"), "Public geospatial demonstration data is withheld pending review.");
+    const automationPage = path.join(root, "content/computing/services/gis-automation.md");
+    fs.writeFileSync(automationPage, "12/12 overlap checks PASS");
+    assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    fs.writeFileSync(automationPage, "Synthetic workflow QA example.");
+    const consultingPage = path.join(root, "content/computing/gis-consulting-new-smyrna-beach.md");
+    fs.writeFileSync(consultingPage, "83.83% mapped wetland overlap");
+    assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    fs.writeFileSync(consultingPage, "Screenings use approved source data.");
+    const profilePage = path.join(root, "content/computing/alex-zelenski.md");
+    fs.writeFileSync(profilePage, "workflow QA sample computed on six real Volusia County parcels");
+    assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    fs.writeFileSync(profilePage, "Synthetic examples only.");
     const qaReport = path.join(root, "static/computing/demonstrators/qa-report/qa_report.html");
     fs.writeFileSync(qaReport, '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">730901000W14</main>');
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
