@@ -13,7 +13,7 @@ Start with the user task: finding a location, exploring an approved dataset, que
 
 {{< btn href="/computing/inquiry/#web-gis" text="Scope a Web GIS project" >}}
 
-See the work before you brief it: [an accessible map of 45 real public parks in New Smyrna Beach](#see-an-accessible-project-map) — keyboard-navigable, WCAG 2.1 AA.
+See the map interface example: [a basemap-only demonstration](#map-interface-demonstration). Real park and beach-access records are withheld pending source review.
 
 Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
 
