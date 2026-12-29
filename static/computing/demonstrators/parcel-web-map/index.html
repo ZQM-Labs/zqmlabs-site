@@ -1,127 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Land-Parcel Web Map — Public-Data Sample</title>
-<meta name="description" content="Interactive MapLibre map of six real Volusia County screening parcels near Turnbull Bay, New Smyrna Beach, FL, with wetland and flood overlap popups. Real public data (Volusia County parcels, USFWS NWI, FEMA NFHL), accessed 2026-11-16; a static front-end demonstration, not a live PostGIS application.">
-<meta property="og:title" content="Land-Parcel Web Map — Public-Data Sample">
-<meta property="og:description" content="Interactive MapLibre map of six real Volusia County screening parcels near Turnbull Bay, New Smyrna Beach, FL, with wetland and flood overlap popups. Real public data (Volusia County parcels, USFWS NWI, FEMA NFHL), accessed 2026-11-16; a static front-end demonstration, not a live PostGIS application.">
-<meta property="og:url" content="https://zqmlabs.com/computing/demonstrators/parcel-web-map/index.html">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Land-Parcel Web Map — Public-Data Sample">
-<meta name="twitter:description" content="Interactive MapLibre map of six real Volusia County screening parcels near Turnbull Bay, New Smyrna Beach, FL, with wetland and flood overlap popups. Real public data (Volusia County parcels, USFWS NWI, FEMA NFHL), accessed 2026-11-16; a static front-end demonstration, not a live PostGIS application.">
-<link rel="canonical" href="https://zqmlabs.com/computing/demonstrators/parcel-web-map/index.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Land-Parcel Web Map — Public-Data Sample","description":"Interactive MapLibre map of six real Volusia County screening parcels near Turnbull Bay, New Smyrna Beach, FL, with wetland and flood overlap popups. Real public data (Volusia County parcels, USFWS NWI, FEMA NFHL), accessed 2026-11-16; a static front-end demonstration, not a live PostGIS application.","url":"https://zqmlabs.com/computing/demonstrators/parcel-web-map/index.html"}</script>
-<link rel="stylesheet" href="vendor/maplibre-gl.css">
-<script src="vendor/maplibre-gl.js"></script>
-<script src="vendor/togeojson.js"></script>
-<script src="vendor/jszip.min.js"></script>
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a1a; }
-  .banner {
-    background: #b45309; color: #fff; text-align: center;
-    font-weight: 700; padding: 10px 12px; font-size: 15px;
-  }
-  .banner small { display: block; font-weight: 400; font-size: 13px; margin-top: 2px; }
-  header { padding: 12px 16px 4px; }
-  header h1 { font-size: 20px; margin: 0 0 4px; }
-  header p { margin: 0 0 8px; font-size: 14px; color: #444; }
-  .controls {
-    display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
-    padding: 8px 16px 12px; font-size: 14px;
-  }
-  .controls fieldset { border: 1px solid #bbb; border-radius: 6px; padding: 6px 10px; margin: 0; }
-  .controls legend { font-weight: 600; font-size: 13px; }
-  .controls label { margin-right: 12px; cursor: pointer; }
-  button {
-    font: inherit; padding: 6px 12px; border-radius: 6px;
-    border: 1px solid #555; background: #f4f4f4; cursor: pointer;
-  }
-  button:hover { background: #e4e4e4; }
-  :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
-  #map { width: 100%; height: 62vh; min-height: 380px; border-top: 1px solid #ccc; }
-  #import-status { font-size: 14px; }
-  footer { padding: 10px 16px 16px; font-size: 13px; color: #444; }
-  footer p { margin: 4px 0; }
-  .legend-dot { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px; margin-right: 4px; }
-  .maplibregl-popup-content { font-size: 14px; line-height: 1.5; }
-  .map-legend { padding: 0 16px; font-size: 13px; color: #444; margin: 8px 0; }
-  /* Basemap switcher (Streets | Aerial). app.js moves this into the map's
-     top-right corner, directly beneath the zoom control. */
-  .basemap-switcher fieldset { background: #fff; border: 1px solid #bbb; border-radius: 6px; padding: 6px 10px; font-size: 14px; margin: 0; }
-  .basemap-switcher legend { font-weight: 600; font-size: 13px; padding: 0 4px; }
-  .basemap-switcher label { margin-right: 10px; cursor: pointer; }
-  .basemap-switcher label:last-child { margin-right: 0; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcel Screening Map Interface Demonstration | ZQM Computing</title>
+  <meta name="description" content="A basemap-only interface demonstration. Real parcel, wetland, and flood screening layers are withheld pending source-specific rights and provenance review.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <style>
+    body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#172b3a;background:#fff}
+    main{max-width:1100px;margin:auto;padding:1.25rem}
+    h1{font-size:1.5rem}
+    .notice{padding:1rem;border:1px solid #9a6b20;background:#fff8e8;border-radius:.5rem}
+    #map{height:60vh;min-height:340px;border:1px solid #8996a0;border-radius:.4rem}
+    button{font:inherit;padding:.55rem .8rem;margin:.8rem 0}
+    #map-status{min-height:3em}
+    :focus-visible{outline:3px solid #175cd3;outline-offset:3px}
+  </style>
+  <script src="vendor/maplibre-gl.js"></script>
 </head>
 <body>
-<div class="banner" role="note">
-  REAL PUBLIC DATA — VOLUSIA COUNTY PARCELS, USFWS NWI, FEMA NFHL
-  <small>Six real parcels near Turnbull Bay, New Smyrna Beach, FL, screened against the USFWS National Wetlands Inventory and the FEMA National Flood Hazard Layer (accessed 2026-11-16). Geometry + parcel ID only — no owner names, addresses, or client work. Not a surveyed boundary, a wetland delineation, or a flood determination.</small>
-</div>
-
-<header>
-  <h1>Land-Parcel Web Map — Public-Data Sample</h1>
-  <p>Click a parcel for its screening summary. Toggle the overlay layers, or import your own KML/KMZ to see it drawn on the same map. The parcels are real public-record parcels near Turnbull Bay, New Smyrna Beach, FL — see Sources below.</p>
-</header>
-
-<div class="controls">
-  <fieldset>
-    <legend>Layers</legend>
-    <label><input type="checkbox" id="toggle-parcels" checked> Parcels</label>
-    <label><input type="checkbox" id="toggle-wetland" checked> Wetland indicator</label>
-    <label><input type="checkbox" id="toggle-flood" checked> Flood hazard</label>
-    <label><input type="checkbox" id="toggle-imported" checked> Imported KML/KMZ</label>
-  </fieldset>
-  <span>
-    <label for="parcel-jump">Go to parcel:</label>
-    <select id="parcel-jump">
-      <option value="">Choose a parcel…</option>
-      <option value="730901000W14">730901000W14</option>
-      <option value="731500000044">731500000044</option>
-      <option value="731503000001">731503000001</option>
-      <option value="731510000006">731510000006</option>
-      <option value="732101000080">732101000080</option>
-      <option value="732200000042">732200000042</option>
-    </select>
-  </span>
-  <button type="button" id="fit-btn">Fit map to parcels</button>
-  <button type="button" id="clear-import-btn">Clear imported features</button>
-  <span>
-    <label for="kml-file"><strong>Import KML / KMZ:</strong></label>
-    <input type="file" id="kml-file" accept=".kml,.kmz">
-  </span>
-  <span id="import-status" role="status" aria-live="polite"></span>
-</div>
-
-  <p class="map-legend"><span class="legend-dot" style="background:#3b82f6"></span>Parcel
-     <span class="legend-dot" style="background:#22c55e"></span>Wetland indicator
-     <span class="legend-dot" style="background:#f97316"></span>Flood hazard
-     <span class="legend-dot" style="background:#d946ef"></span>Imported KML/KMZ features</p>
-
-<div id="map" role="region" aria-label="Interactive map of six real Volusia County land parcels with wetland and flood overlays"></div>
-
-  <div id="basemap-switcher" class="basemap-switcher">
-    <fieldset>
-      <legend>Basemap</legend>
-      <label><input type="radio" name="basemap" value="streets" checked> Streets</label>
-      <label><input type="radio" name="basemap" value="aerial"> Aerial</label>
-    </fieldset>
-  </div>
-
-<footer>
-
-  <p><strong>What this page is:</strong> a static front-end demonstration of the parcel-screening workflow — parcels, overlays, popups, and client-side KML import. There is no server and no database behind it. <strong>The production version of this workflow would be backed by PostGIS</strong> (spatial queries, screening, and reporting in the database); this page is not a live PostGIS application.</p>
-  <p><strong>Sources (accessed 2026-11-16):</strong> parcel boundaries — Volusia County GIS Open Data parcel layer (Florida public record, Fla. Stat. ch. 119); wetland indicator — USFWS National Wetlands Inventory, Oct 2026 release (doi:10.7944/usfws.nwi.202610); flood hazard — FEMA National Flood Hazard Layer, DFIRM 12127C, VERSION_ID 2.3.3.2. NWI and NFHL are mapped indicators, not a regulatory wetland delineation, jurisdictional determination, or flood determination; parcel boundaries are county polygons, not a surveyed boundary. This is a public-data method sample, not a client case study and not a client project.</p>
-  <p><strong>Coverage note:</strong> wetland (NWI) coverage is 100% on all six parcels, so a 0% wetland overlap is a mapped result. Flood (NFHL) coverage is 100% on five parcels; on parcel 731503000001 it is 81.84% — 9,948.5 m² (18.16%) of that parcel lies outside the NFHL extract used here, so flood status there is unknown, not clear. Zone X is mapped flood-zone coverage, not flood hazard: only Zone A is Special Flood Hazard Area.</p>
-  <p><strong>KML/KMZ privacy:</strong> imported files are parsed entirely in your browser (KML with toGeoJSON, KMZ unzipped with JSZip). Nothing is uploaded to any server.</p>
-  <p><strong>Basemap:</strong> OpenStreetMap standard raster tiles (free, no API key). Aerial option: USGS The National Map orthoimagery (NAIP, U.S. public domain) — see Sources on the service page. Map library: MapLibre GL JS 4.7.1, vendored locally with toGeoJSON 5.8.1 and JSZip 3.10.1; no external scripts. An internet connection is needed for the tiles; the parcel data itself is embedded in this file.</p>
-  <p>Prepared by Alex Zelenski, individual GISP, New Smyrna Beach, FL. No survey or engineering licensure is claimed, and no ArcGIS Enterprise experience is claimed.</p>
-</footer>
-
+<main>
+  <h1>Parcel Screening — Map Interface Demonstration</h1>
+  <p class="notice"><strong>Publication status: withheld pending review.</strong> The former real-parcel sample and its derived wetland/flood overlays have been removed from the current public source while exact source endpoints, effective dates, operation-specific redistribution permissions, and privacy review are reconciled. This empty map is not evidence of zero parcels, zero constraints, or complete coverage.</p>
+  <p>This page demonstrates only the basemap interface. It is not a parcel viewer, environmental assessment, survey, wetland delineation, flood determination, or regulatory finding.</p>
+  <button id="fit-florida" type="button">Fit map to Florida</button>
+  <div id="map" role="region" aria-label="Basemap-only demonstration; no parcel or environmental screening layers are published"></div>
+  <p id="map-status" role="status" aria-live="polite">Loading basemap-only demonstration. Source-derived features are withheld.</p>
+  <p><a href="/computing/services/environmental-screening/">Environmental GIS screening service information</a></p>
+</main>
 <script src="app.js"></script>
-
+</body>
 </html>
