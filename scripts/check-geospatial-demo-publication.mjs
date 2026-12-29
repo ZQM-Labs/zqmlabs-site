@@ -19,7 +19,8 @@ const forbidden = [
   "730901000W14", "731500000044", "731503000001",
   "731510000006", "732101000080", "732200000042",
   "27th Avenue Park", "Turnbull Street Park", "VC28",
-  "3701 S Atlantic Av", "29.0089"
+  "3701 S Atlantic Av", "29.0089", "45 real public parks",
+  "45 park and beach-access points", "var PARCELS", "embedded-csv"
 ];
 
 function read(file, failures) {
