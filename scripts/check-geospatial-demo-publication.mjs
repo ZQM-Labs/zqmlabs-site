@@ -76,12 +76,12 @@ function checkNoFeaturePayload(file, failures) {
   const raw = read(file, failures);
   if (raw === null) return;
   const patterns = [
-    /\\bL\\.(?:marker|circle|circleMarker|geoJSON|polyline|polygon)\\s*\\(/i,
-    /\\b(?:maplibregl|mapboxgl)\\.GeoJSONSource\\b/i,
-    /\\btype\\s*:\\s*["']FeatureCollection["']/i,
-    /\\b(?:features|coordinates)\\s*:\\s*\\[/i,
-    /data:text\\/csv/i,
-    /\\b(?:Papa\\.parse|CSV_DATA|PROJECTS_DATA)\\b/i
+    /\bL\.(?:marker|circle|circleMarker|geoJSON|polyline|polygon)\s*\(/i,
+    /\b(?:maplibregl|mapboxgl)\.GeoJSONSource\b/i,
+    /\btype\s*:\s*["']FeatureCollection["']/i,
+    /\b(?:features|coordinates)\s*:\s*\[/i,
+    /data:text\/csv/i,
+    /\b(?:Papa\.parse|CSV_DATA|PROJECTS_DATA)\b/i
   ];
   if (patterns.some(pattern => pattern.test(raw))) {
     failures.push(file + ": embedded geospatial feature or CSV payload is prohibited while publication is withheld");
