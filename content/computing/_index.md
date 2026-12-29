@@ -40,7 +40,7 @@ Based in New Smyrna Beach, Florida. Project geography, remote delivery and clien
 
 [See example deliverables](#work-examples) · [What to include in your brief](/computing/inquiry/).
 
-See the evidence first: [preliminary screening workflow and publication safeguards](/computing/services/environmental-screening/#public-demonstration-status) · [computed QA report — 12/12 overlap checks PASS](/computing/services/gis-automation/#inspect-the-qa-evidence) · [accessible project map](/computing/services/web-gis/#see-an-accessible-project-map).
+See the safeguards and method: [preliminary screening publication status](/computing/services/environmental-screening/#public-demonstration-status) · [synthetic workflow QA example](/computing/services/gis-automation/#inspect-the-qa-evidence) · [accessible basemap demonstration](/computing/services/web-gis/#see-an-accessible-project-map).
 
 ## Choose the work you need
 
@@ -156,11 +156,11 @@ For a project manager preparing a figure list or parcel screening request, start
 
 Inspect the structure and checks behind the proposed work:
 
-- **[Real-parcel figure preview](/computing/services/environmental-screening/#see-the-exhibit-structure):** inspect mapped indicators and explicit coverage gaps for six real Volusia County parcels, then follow the pinned source fixture and reproducible QGIS Atlas workflow.
-- **[Workflow QA sample](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/examples/gis-workflow-qa-synthetic-sample.md):** traceable accepted/rejected records and reconciled counts; the computed QA report on the [automation page](/computing/services/gis-automation/#inspect-the-qa-evidence) runs the same checks on six real parcels.
+- **[Parcel figure workflow](/computing/resources/qgis-atlas-parcel-map-series/):** review the synthetic two-parcel Atlas fixture and the checks required before a real project figure is produced.
+- **[Workflow QA sample](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/examples/gis-workflow-qa-synthetic-sample.md):** synthetic accepted/rejected records and reconciled counts; it demonstrates workflow mechanics, not real-world observations.
 - **[Open-source GIS resources](https://github.com/ZQM-Computing):** reusable examples for GeoPandas, GDAL, DuckDB Spatial, PostGIS and QGIS.
 
-These examples demonstrate configured checks — the figure preview on six real parcels, and the QA sample showing the same checks on a worked example. They are not completed client projects, a production integration or evidence of customer savings.
+These examples demonstrate configured checks using synthetic fixtures and documented methods. They are not completed client projects, a production integration or evidence of customer savings. The former Volusia parcel sample and its computed metrics are withheld pending source-rights and privacy review.
 
 ZQM Computing is a new independent practice (October 2026). The examples above are capability demonstrations on public data and a two-parcel Atlas fixture, not client work. Early engagements are scoped the same way as the examples: a defined task, a written scope, and acceptance criteria agreed before work begins.
 
