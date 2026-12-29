@@ -1,46 +1,24 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>QA Report — Real Public-Data Parcel Screening Sample</title>
-<meta name="description" content="Computed QA report for the real six-parcel Volusia County screening sample: 12/12 overlap checks PASS, reconciliation 6 = 6 + 0 and 8 = 2 + 6, two source-freshness PASSes and three FLAGs. Real public data, accessed 2026-11-16.">
-<meta property="og:title" content="QA Report — Real Public-Data Parcel Screening Sample">
-<meta property="og:description" content="Computed QA report for the real six-parcel Volusia County screening sample: 12/12 overlap checks PASS, reconciliation 6 = 6 + 0 and 8 = 2 + 6, two source-freshness PASSes and three FLAGs. Real public data, accessed 2026-11-16.">
-<meta property="og:url" content="https://zqmlabs.com/computing/demonstrators/qa-report/qa_report.html">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="QA Report — Real Public-Data Parcel Screening Sample">
-<meta name="twitter:description" content="Computed QA report for the real six-parcel Volusia County screening sample: 12/12 overlap checks PASS, reconciliation 6 = 6 + 0 and 8 = 2 + 6, two source-freshness PASSes and three FLAGs. Real public data, accessed 2026-11-16.">
-<link rel="canonical" href="https://zqmlabs.com/computing/demonstrators/qa-report/qa_report.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "QA Report — Real Public-Data Parcel Screening Sample", "description": "Computed QA report for the real six-parcel Volusia County screening sample: 12/12 overlap checks PASS, reconciliation 6 = 6 + 0 and 8 = 2 + 6, two source-freshness PASSes and three FLAGs. Real public data, accessed 2026-11-16.", "url": "https://zqmlabs.com/computing/demonstrators/qa-report/qa_report.html"}</script>
-<style>
-body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;
-padding:0 1rem;color:#1a1a1a}table{border-collapse:collapse;width:100%;
-margin:1rem 0}th,td{border:1px solid #ccc;padding:.4rem .6rem;
-text-align:left;vertical-align:top}th{background:#f0f0f0}
-.pass{color:#0a6b1a;font-weight:700}.flag{color:#8a5a00;font-weight:700}
-.fail{color:#a00;font-weight:700}
-.banner{background:#fff3cd;border:1px solid #e6c200;padding:.8rem 1rem}
-</style></head><body>
-<h1>QA Report — Real Public-Data Parcel Screening Sample</h1>
-<p class="banner"><strong>REAL PUBLIC DATA — Volusia County parcels,
-USFWS National Wetlands Inventory, FEMA National Flood Hazard Layer;
-accessed 2026-11-16.</strong> No client records were used. These are
-computed results for a public-data sample, not customer results and
-not proof of a complete production integration. No survey/engineering
-licensure or ArcGIS Enterprise experience is claimed.</p>
-<h2>Per-check results</h2>
-<table><tr><th>Check</th><th>Result</th><th>Detail</th></tr>
-<tr><td>CRS consistency — all layers EPSG:32617</td><td class='pass'>PASS</td><td>layers report EPSG [32617]; expected [32617]. layers read: flood_coverage, flood_hazard, parcels, wetland_coverage, wetland_indicator; source register read from the GeoPackage source_register table</td></tr><tr><td>Geometry validity — ring closure, non-zero area, self-intersection spot-check</td><td class='pass'>PASS</td><td>730901000W14: closed=True, area=41,747 m2, self-intersects=False; 731500000044: closed=True, area=24,078 m2, self-intersects=False; 731503000001: closed=True, area=54,785 m2, self-intersects=False; 731510000006: closed=True, area=34,783 m2, self-intersects=False; 732101000080: closed=True, area=58,556 m2, self-intersects=False; 732200000042: closed=True, area=14,336 m2, self-intersects=False</td></tr><tr><td>Attribute checks — parcel_id null / duplicate</td><td class='pass'>PASS</td><td>parcels=6, duplicate parcel_id=none, null parcel_id=none</td></tr><tr><td>Overlap accounting — recomputed vs stored (±1 m2)</td><td class='pass'>PASS</td><td>730901000W14 wetland: 23,633 m2 recomputed vs 23,633 m2 stored [PASS]; 730901000W14 flood: 0 m2 recomputed vs 0 m2 stored [PASS]; 731500000044 wetland: 0 m2 recomputed vs 0 m2 stored [PASS]; 731500000044 flood: 12,356 m2 recomputed vs 12,356 m2 stored [PASS]; 731503000001 wetland: 24,227 m2 recomputed vs 24,227 m2 stored [PASS]; 731503000001 flood: 0 m2 recomputed vs 0 m2 stored [PASS]; 731510000006 wetland: 29,157 m2 recomputed vs 29,157 m2 stored [PASS]; 731510000006 flood: 34,493 m2 recomputed vs 34,493 m2 stored [PASS]; 732101000080 wetland: 0 m2 recomputed vs 0 m2 stored [PASS]; 732101000080 flood: 0 m2 recomputed vs 0 m2 stored [PASS]; 732200000042 wetland: 13,352 m2 recomputed vs 13,352 m2 stored [PASS]; 732200000042 flood: 6,659 m2 recomputed vs 6,659 m2 stored [PASS]</td></tr><tr><td>Source freshness — volusia-parcels (parcels)</td><td class='flag'>FLAG</td><td>accessed 2026-11-16; effective_date is null — unknown — freshness cannot be verified; accuracy/resolution also null (unknown)</td></tr><tr><td>Source freshness — nwi-wetlands (wetland_indicator)</td><td class='pass'>PASS</td><td>accessed 2026-11-16; effective 2026-10</td></tr><tr><td>Source freshness — nwi-wetlands (wetland_coverage)</td><td class='pass'>PASS</td><td>accessed 2026-11-16; effective 2026-10</td></tr><tr><td>Source freshness — nfhl-flood (flood_hazard)</td><td class='flag'>FLAG</td><td>accessed 2026-11-16; effective_date is null — unknown — freshness cannot be verified; accuracy/resolution also null (unknown)</td></tr><tr><td>Source freshness — nfhl-flood (flood_coverage)</td><td class='flag'>FLAG</td><td>accessed 2026-11-16; effective_date is null — unknown — freshness cannot be verified; accuracy/resolution also null (unknown)</td></tr><tr><td>Incoming batch — accept/reject computed from the checks</td><td class='pass'>PASS</td><td>inputs 8, accepted 2, rejected 6; reason instances 7 across 6 rejected rows (a row can carry more than one reason)</td></tr></table>
-<h2>Overlap accounting (recomputed from the geometries)</h2>
-<table><tr><th>Parcel</th><th>Hazard</th><th>Recomputed (m2)</th>
-<th>% of parcel</th><th>Stored (m2)</th><th>Coverage</th><th>Result</th>
-<th>Verdict</th></tr><tr><td>730901000W14</td><td>wetland</td><td>23,633</td><td>57%</td><td>23,633</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 23,633 m2 matches stored 23,633 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the wetland_coverage layer — matches stored</td></tr><tr><td>730901000W14</td><td>flood</td><td>0</td><td>0%</td><td>0</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 0 m2 matches stored 0 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the flood_coverage layer — matches stored</td></tr><tr><td>731500000044</td><td>wetland</td><td>0</td><td>0%</td><td>0</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 0 m2 matches stored 0 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the wetland_coverage layer — matches stored</td></tr><tr><td>731500000044</td><td>flood</td><td>12,356</td><td>51%</td><td>12,356</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 12,356 m2 matches stored 12,356 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the flood_coverage layer — matches stored</td></tr><tr><td>731503000001</td><td>wetland</td><td>24,227</td><td>44%</td><td>24,227</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 24,227 m2 matches stored 24,227 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the wetland_coverage layer — matches stored</td></tr><tr><td>731503000001</td><td>flood</td><td>0</td><td>0%</td><td>0</td><td>81.84%</td><td class='pass'>PASS</td><td>recomputed 0 m2 matches stored 0 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 82% from the flood_coverage layer — matches stored; note: flood coverage is only 81.84% of this parcel — the verified overlap covers the known area only</td></tr><tr><td>731510000006</td><td>wetland</td><td>29,157</td><td>84%</td><td>29,157</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 29,157 m2 matches stored 29,157 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the wetland_coverage layer — matches stored</td></tr><tr><td>731510000006</td><td>flood</td><td>34,493</td><td>99%</td><td>34,493</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 34,493 m2 matches stored 34,493 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the flood_coverage layer — matches stored</td></tr><tr><td>732101000080</td><td>wetland</td><td>0</td><td>0%</td><td>0</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 0 m2 matches stored 0 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the wetland_coverage layer — matches stored</td></tr><tr><td>732101000080</td><td>flood</td><td>0</td><td>0%</td><td>0</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 0 m2 matches stored 0 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the flood_coverage layer — matches stored</td></tr><tr><td>732200000042</td><td>wetland</td><td>13,352</td><td>93%</td><td>13,352</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 13,352 m2 matches stored 13,352 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the wetland_coverage layer — matches stored</td></tr><tr><td>732200000042</td><td>flood</td><td>6,659</td><td>46%</td><td>6,659</td><td>100.0%</td><td class='pass'>PASS</td><td>recomputed 6,659 m2 matches stored 6,659 m2 (diff 0.00 m2, tolerance 1 m2); coverage recomputed 100% from the flood_coverage layer — matches stored</td></tr></table>
-<h2>Incoming test batch — reason-coded reject list</h2>
-<table><tr><th>Parcel ID</th><th>Name</th><th>Type</th><th>Reasons</th>
-<th>Disposition</th></tr><tr><td>B-001</td><td>Batch Parcel 1</td><td>Polygon</td><td>—</td><td>ACCEPT</td></tr><tr><td>B-002</td><td>Batch Parcel 2</td><td>Polygon</td><td>—</td><td>ACCEPT</td></tr><tr><td>B-001</td><td>Batch Parcel 1 duplicate</td><td>Polygon</td><td>DUPLICATE_IDENTIFIER</td><td>REJECT</td></tr><tr><td>B-004</td><td>(missing)</td><td>Polygon</td><td>MISSING_NAME</td><td>REJECT</td></tr><tr><td>B-005</td><td>Batch Parcel 5</td><td>Polygon</td><td>UNUSABLE_GEOMETRY</td><td>REJECT</td></tr><tr><td>B-006</td><td>Batch Parcel 6</td><td>Point</td><td>WRONG_GEOMETRY_TYPE</td><td>REJECT</td></tr><tr><td>B-007</td><td>Batch Parcel 7</td><td>Polygon</td><td>OUTSIDE_BOUNDARY</td><td>REJECT</td></tr><tr><td>B-008</td><td>(missing)</td><td>Polygon</td><td>MISSING_NAME, OUTSIDE_BOUNDARY</td><td>REJECT</td></tr></table>
-<p>Reject reason instances: 7 across
-6 rejected rows —
-a row can carry more than one reason, so reason totals are not a second
-row count.</p>
-<p>Full detail, reconciliation table, source register and input hash are
-in <code>qa_report.md</code> (same report, same computed results).</p>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Geospatial QA report — withheld pending review</title>
+  <meta name="description" content="This demonstration report is withheld pending source provenance, data-rights, privacy, and publication review.">
+  <link rel="canonical" href="https://zqmlabs.com/computing/demonstrators/qa-report/qa_report.html">
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; max-width: 52rem; margin: 3rem auto; padding: 0 1.25rem; color: #202124; }
+    main { border: 1px solid #b7b7b7; border-radius: .5rem; padding: 1.5rem; }
+  </style>
+</head>
+<body>
+  <main data-publication-status="withheld_pending_review" data-publication-authorized="false">
+    <h1>Geospatial QA report temporarily unavailable</h1>
+    <p><strong>Publication status: withheld pending review.</strong></p>
+    <p>The former parcel-screening report contained source-derived parcel identifiers, geometry-quality findings, and wetland/flood overlap measurements. Those records and computed results are not being republished while exact source endpoints, data vintages, operation-specific redistribution permissions, and privacy review remain unresolved.</p>
+    <p>This withheld state is not a finding of zero parcels, zero mapped constraints, complete source coverage, or a failed QA result. No current parcel-level result is asserted.</p>
+    <p>General methodology remains available in the <a href="/computing/resources/environmental-permit-map-checklist/">environmental permit map checklist</a> and <a href="/computing/resources/qgis-atlas-parcel-map-series/">QGIS Atlas workflow</a>.</p>
+  </main>
+</body>
+</html>
