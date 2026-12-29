@@ -114,7 +114,10 @@ export function checkPublication(root) {
   for (const relative of [
     "computing/index.html",
     "computing/services/environmental-screening/index.html",
-    "computing/services/web-gis/index.html"
+    "computing/services/web-gis/index.html",
+    "computing/services/gis-automation/index.html",
+    "computing/gis-consulting-new-smyrna-beach/index.html",
+    "computing/alex-zelenski/index.html"
   ]) checkText(path.join(publicRoot, relative), failures);
   return failures;
 }
@@ -163,7 +166,10 @@ function writeFixture(root) {
   for (const relative of [
     "computing/index.html",
     "computing/services/environmental-screening/index.html",
-    "computing/services/web-gis/index.html"
+    "computing/services/web-gis/index.html",
+    "computing/services/gis-automation/index.html",
+    "computing/gis-consulting-new-smyrna-beach/index.html",
+    "computing/alex-zelenski/index.html"
   ]) {
     const file = path.join(root, "public", relative);
     fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -203,6 +209,10 @@ function selfTest() {
     fs.writeFileSync(profilePage, "workflow QA sample computed on six real Volusia County parcels");
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
     fs.writeFileSync(profilePage, "Synthetic examples only.");
+    const generatedAutomation = path.join(root, "public/computing/services/gis-automation/index.html");
+    fs.writeFileSync(generatedAutomation, "12/12 overlap checks PASS");
+    assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
+    fs.writeFileSync(generatedAutomation, "Synthetic workflow QA example.");
     const qaReport = path.join(root, "static/computing/demonstrators/qa-report/qa_report.html");
     fs.writeFileSync(qaReport, '<main data-publication-status="withheld_pending_review" data-publication-authorized="false">730901000W14</main>');
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
