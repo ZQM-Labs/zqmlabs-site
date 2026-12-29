@@ -13,11 +13,11 @@ Need report figures while your GIS team is at capacity? Start with your figure l
 
 {{< btn href="/computing/inquiry/#map-production" text="Send a figure-set brief" >}}
 
-Before you scroll: the [six-parcel screening table, source register and downloadable sample](#see-the-exhibit-structure) show the exhibit structure on six real Volusia County parcels, with coverage gaps recorded as unknown — not as clear.
+The public demonstration status and publication safeguards are documented below; no real parcel sample is currently published.
 
 Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
 
-[Inspect the public-data sample](#see-the-exhibit-structure) · [Review the input checklist](#what-to-send-for-an-estimate).
+[Review the public demonstration status](#public-demonstration-status) · [Review the input checklist](#what-to-send-for-an-estimate).
 
 ## Your figure-set handoff
 
