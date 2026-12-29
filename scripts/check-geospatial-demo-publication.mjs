@@ -23,11 +23,11 @@ const forbidden = [
   "45 park and beach-access points", "var PARCELS", "embedded-csv"
 ];
 const qaReportForbiddenPatterns = [
-  /\\b\\d[\\d,]*(?:\\.\\d+)?\\s*m(?:2|²)\\b/i,
-  /\\b\\d+(?:\\.\\d+)?\\s*%/,
-  /\\bEPSG\\s*:\\s*\\d+/i,
-  /\\b(?:geometry validity|overlap accounting|source freshness)\\b/i,
-  /\\b(?:PASS|FLAG)\\b/
+  /\b\d[\d,]*(?:\.\d+)?\s*m(?:2|²)\b/i,
+  /\b\d+(?:\.\d+)?\s*%/,
+  /\bEPSG\s*:\s*\d+/i,
+  /\b(?:geometry validity|overlap accounting|source freshness)\b/i,
+  /\b(?:PASS|FLAG)\b/
 ];
 
 function read(file, failures) {
