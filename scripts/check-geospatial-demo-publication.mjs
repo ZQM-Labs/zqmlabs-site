@@ -72,10 +72,7 @@ export function checkPublication(root) {
       "computing/demonstrators/parcel-web-map/app.js",
       "computing/demonstrators/parcel-web-map/index.html",
       "computing/demonstrators/project-map/app.js",
-      "computing/demonstrators/project-map/index.html",
-      "computing/index.html",
-      "computing/services/environmental-screening/index.html",
-      "computing/services/web-gis/index.html"
+      "computing/demonstrators/project-map/index.html"
     ]) checkText(path.join(base, relative), failures);
     const gpkg = path.join(base, "computing/demonstrators/parcel-screening/parcel_screening.gpkg");
     if (fs.existsSync(gpkg)) failures.push(gpkg + ": real parcel GeoPackage must not be published pending rights review");
@@ -85,6 +82,11 @@ export function checkPublication(root) {
     "content/computing/services/environmental-screening.md",
     "content/computing/services/web-gis.md"
   ]) checkText(path.join(root, relative), failures);
+  for (const relative of [
+    "computing/index.html",
+    "computing/services/environmental-screening/index.html",
+    "computing/services/web-gis/index.html"
+  ]) checkText(path.join(publicRoot, relative), failures);
   return failures;
 }
 
