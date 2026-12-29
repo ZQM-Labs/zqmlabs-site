@@ -1,293 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Public Parks Map — New Smyrna Beach | Real Public Data</title>
-<meta name="description" content="Accessible Leaflet map of 45 real public parks and beach-access points in New Smyrna Beach, Florida, from Volusia County GIS Open Data — keyboard-navigable, with a text-list alternative. Computed against a public-data sample, not a client project.">
-<meta property="og:title" content="Public Parks Map — New Smyrna Beach | Real Public Data">
-<meta property="og:description" content="Accessible Leaflet map of 45 real public parks and beach-access points in New Smyrna Beach, Florida, from Volusia County GIS Open Data — keyboard-navigable, with a text-list alternative. Computed against a public-data sample, not a client project.">
-<meta property="og:url" content="https://zqmlabs.com/computing/demonstrators/project-map/index.html">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Public Parks Map — New Smyrna Beach | Real Public Data">
-<meta name="twitter:description" content="Accessible Leaflet map of 45 real public parks and beach-access points in New Smyrna Beach, Florida, from Volusia County GIS Open Data — keyboard-navigable, with a text-list alternative. Computed against a public-data sample, not a client project.">
-<link rel="canonical" href="https://zqmlabs.com/computing/demonstrators/project-map/index.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Public Parks Map — New Smyrna Beach","description":"Accessible Leaflet map of 45 real public parks and beach-access points in New Smyrna Beach, Florida, from Volusia County GIS Open Data — keyboard-navigable, with a text-list alternative. Computed against a public-data sample, not a client project.","url":"https://zqmlabs.com/computing/demonstrators/project-map/index.html"}</script>
-<!--
-  Accessible interactive map of public parks (CSV-managed) — REAL PUBLIC DATA.
-  Data source: projects.csv in this same folder, loaded with Papa Parse.
-  45 park and beach-access points with a New Smyrna Beach mailing address
-  (ZIP 32168), from the Volusia
-  County GIS Open Data "Park Locations" layer (maps5.vcgov.org, Open_Data_4
-  FeatureServer/4). County Hub item a54ea51538044f33a6e8811602613464.
-  License basis: Florida public record (Fla. Stat. ch. 119); the county's
-  Hub license text is a no-warranty disclaimer ("these data ... are not
-  legal documents and are not intended to be used as such"). No warranty is
-  claimed here either. One of 46 city records is excluded (OBJECTID 2371,
-  a private facility whose county Status code 'C' has no published
-  definition) — see build_note.json.
-  Works by opening this file directly: if the browser blocks fetch() from
-  file://, the page falls back to the embedded copy of the CSV below
-  (identical content, id="embedded-csv"). When served over HTTP the
-  live projects.csv is always used.
-  No backend, no keys, no tracking. Basemap: OpenStreetMap standard tiles (no key). Libraries vendored locally; no external scripts.
--->
-<link rel="stylesheet" href="vendor/leaflet.css">
-<link rel="stylesheet" href="vendor/MarkerCluster.css">
-<link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-<style>
-  :root {
-    --ink: #1a1a1a;          /* body text on white */
-    --header-bg: #0b3d5c;    /* dark navy-teal header */
-    --header-text: #ffffff;
-    --accent: #0b4f6c;       /* buttons / links on white */
-    --accent-text: #ffffff;
-    --banner-bg: #fff3cd;
-    --banner-text: #4a3200;
-    --focus: #005fcc;        /* visible focus outline */
-    --panel-bg: #ffffff;
-    --muted-bg: #f2f5f7;
-    --border: #5a6b76;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    color: var(--ink); background: #ffffff; line-height: 1.5; font-size: 16px;
-  }
-  /* Visible focus everywhere: 3px solid outline, never colour alone. */
-  :focus { outline: 3px solid var(--focus); outline-offset: 2px; }
-  :focus:not(:focus-visible) { outline: none; }
-  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-  .skip-link {
-    position: absolute; left: 0.5rem; top: -4rem; z-index: 2000;
-    background: var(--header-bg); color: var(--header-text);
-    padding: 0.6rem 1rem; border-radius: 0 0 4px 4px;
-  }
-  .visually-hidden {
-    position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
-    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
-  }
-  .skip-link:focus { top: 0; }
-  .banner {
-    background: var(--banner-bg); color: var(--banner-text);
-    text-align: center; font-weight: 700; padding: 0.6rem 1rem; font-size: 1rem;
-    border-bottom: 2px solid #b89000;
-  }
-  header.site-header {
-    background: var(--header-bg); color: var(--header-text);
-    padding: 1rem 1.25rem;
-  }
-  header.site-header h1 { margin: 0 0 0.25rem; font-size: 1.6rem; line-height: 1.25; }
-  header.site-header p { margin: 0; font-size: 1rem; }
-  main { max-width: 1100px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
-  .controls {
-    display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: end;
-    background: var(--muted-bg); border: 1px solid var(--border);
-    padding: 0.9rem 1rem; border-radius: 6px; margin: 1rem 0;
-  }
-  .controls label { font-weight: 700; display: block; margin-bottom: 0.25rem; }
-  .controls select, .controls button {
-    font: inherit; color: var(--ink); background: #fff;
-    border: 2px solid var(--accent); border-radius: 4px; padding: 0.45rem 0.6rem;
-  }
-  .controls button { background: var(--accent); color: var(--accent-text); cursor: pointer; font-weight: 700; }
-  #map {
-    height: 420px; width: 100%; border: 2px solid var(--border); border-radius: 6px;
-    background: #e8eef1;
-  }
-  .map-hint { font-size: 0.95rem; margin: 0.5rem 0 1rem; }
-  /* Map markers are real <button> elements (see JS: divIcon html). */
-  .marker-btn {
-    width: 32px; height: 32px; border-radius: 50%;
-    background: var(--accent); color: var(--accent-text);
-    border: 2px solid #ffffff; box-shadow: 0 0 0 2px var(--accent);
-    font: 700 14px/1 system-ui, sans-serif; cursor: pointer;
-    display: flex; align-items: center; justify-content: center; padding: 0;
-  }
-  .marker-btn:hover { background: #083a50; }
-  .marker-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-  .marker-btn[aria-pressed="true"] { background: #7a3b00; box-shadow: 0 0 0 2px #7a3b00; }
-  .layout { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
-  @media (min-width: 760px) { .layout { grid-template-columns: 1.2fr 1fr; } }
-  .panel {
-    border: 2px solid var(--border); border-radius: 6px; padding: 1rem 1.1rem;
-    background: var(--panel-bg);
-  }
-  .panel h2 { margin-top: 0; font-size: 1.25rem; }
-  .panel h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
-  .badge {
-    display: inline-block; font-weight: 700; font-size: 0.9rem;
-    padding: 0.15rem 0.55rem; border-radius: 999px; margin-right: 0.4rem;
-  }
-  .badge-active { background: #e3f2e6; color: #1b4d2a; }
-  .badge-other { background: #e8eef1; color: #1a1a1a; }
-  .project-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
-  .project-list li {
-    border: 1px solid var(--border); border-radius: 6px; padding: 0.75rem 0.9rem;
-    background: #fff;
-  }
-  .project-list button.project-open {
-    font: inherit; font-weight: 700; text-align: left; width: 100%;
-    background: none; border: none; padding: 0; cursor: pointer;
-    color: var(--accent); text-decoration: underline;
-  }
-  .project-list .meta { font-size: 0.95rem; margin: 0.3rem 0; }
-  .legend { font-size: 0.95rem; }
-  .legend ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
-  .status-line { font-weight: 700; }
-  /* Basemap switcher (Streets | Aerial). app.js moves this into the map's
-     top-right corner, directly beneath the zoom control. */
-  .basemap-switcher fieldset { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; font-size: 14px; margin: 0; }
-  .basemap-switcher legend { font-weight: 700; font-size: 13px; padding: 0 4px; }
-  .basemap-switcher label { font-weight: 400; display: inline; margin-right: 10px; cursor: pointer; }
-  .basemap-switcher label:last-child { margin-right: 0; }
-  footer { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem 2rem; font-size: 0.95rem; }
-  footer a { color: var(--accent); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public Places Map Interface Demonstration | ZQM Computing</title>
+  <meta name="description" content="A basemap-only interface demonstration. Park and beach-access records are withheld pending source-specific rights and provenance review.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <style>
+    body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#172b3a;background:#fff}
+    main{max-width:1100px;margin:auto;padding:1.25rem}
+    h1{font-size:1.5rem}
+    .notice{padding:1rem;border:1px solid #9a6b20;background:#fff8e8;border-radius:.5rem}
+    #map{height:60vh;min-height:340px;border:1px solid #8996a0;border-radius:.4rem}
+    #map-status{min-height:3em}
+    :focus-visible{outline:3px solid #175cd3;outline-offset:3px}
+  </style>
+  <script src="vendor/leaflet.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#project-list-heading">Skip to place list</a>
-
-<div class="banner" role="note">
-  Real public data &mdash; Volusia County park locations in the New Smyrna Beach area (ZIP 32168). Computed against a public-data sample, not a client project.
-</div>
-
-<header class="site-header">
-  <h1>Public Parks Map &mdash; New Smyrna Beach</h1>
-  <p>Real public places by Alex Zelenski, individual GISP &mdash; New Smyrna Beach, FL.
-     45 park and beach-access points from Volusia County GIS Open Data.
-     Nothing on this map is a client project.</p>
-</header>
-
 <main>
-  <div class="controls" role="group" aria-label="Map controls">
-    <div>
-      <label for="category-filter">Filter by category</label>
-      <select id="category-filter" aria-describedby="filter-help">
-        <option value="">All categories</option>
-      </select>
-      <span id="filter-help" class="visually-hidden">Filtering updates both the map markers and the project list below.</span>
-    </div>
-    <button type="button" id="reset-view">Reset map view</button>
-    <p id="result-count" class="status-line" aria-live="polite"></p>
-  </div>
-
-  <p class="map-hint"><strong>How the 45 were chosen:</strong> these are the records in the county&rsquo;s Park Locations layer with a New Smyrna Beach mailing address (ZIP 32168). That filter follows the mailing address, not the city boundary, so the map reaches beyond the city limits &mdash; Lake Ashby Park and its boat ramp, about 12 miles west as the crow flies in Samsula, are the farthest. One further county record (a private facility) is excluded. Two beach-access points, 405 and 410 Beachway Ave (records VC333 and VC334), stand about 60 m apart; they are two separate county records, not a duplicated point. The county record spells one playground &ldquo;Manatee All Childern&rsquo;s [sic] Playground&rdquo;; it is shown here with the City&rsquo;s spelling, &ldquo;Manatee All Children&rsquo;s Playground&rdquo;.</p>
-  <h2 id="map-heading">Map</h2>
-  <p class="map-hint" id="map-hint">
-    Places close together are grouped into numbered clusters; select a
-    cluster to zoom in and separate them, or zoom in until the markers stand
-    alone. Tab to reach each numbered marker button, then use Left / Right (or Up / Down)
-    arrow keys to move between places in list order. Enter or Space opens the
-    place detail. The full place list below the map contains the same
-    information &mdash; the map is never the only way to get it.
-  </p>
-  <div id="map" role="region" aria-label="Interactive map of public parks in New Smyrna Beach" aria-describedby="map-hint"></div>
-
-  <div id="basemap-switcher" class="basemap-switcher">
-    <fieldset>
-      <legend>Basemap</legend>
-      <label><input type="radio" name="basemap" value="streets" checked> Streets</label>
-      <label><input type="radio" name="basemap" value="aerial"> Aerial</label>
-    </fieldset>
-  </div>
-
-  <div class="layout">
-    <section class="panel" aria-labelledby="detail-heading">
-      <h2 id="detail-heading" tabindex="-1">Place detail</h2>
-      <div id="detail-body">
-        <p>Select a marker on the map or a place in the list to see its details here.</p>
-      </div>
-      <button type="button" id="detail-close" hidden>Close detail and return to the place</button>
-    </section>
-
-    <section class="panel legend" aria-labelledby="legend-heading">
-      <h2 id="legend-heading">Legend</h2>
-      <ul>
-        <li><strong>Numbered marker</strong> &mdash; one per public park or beach-access point; the number matches its position in the place list.</li>
-        <li><strong>Numbered cluster</strong> &mdash; several places close together at this zoom; select it to zoom in and separate them.</li>
-        <li><span class="badge badge-active">Active</span> listed as Active in the county record.</li>
-        <li><span class="badge badge-other">Not listed</span> means the county record leaves the status blank.</li>
-        <li>Coordinates are the county record points for each place (Volusia County GIS Open Data). They locate the facility, not a surveyed boundary.</li>
-        <li>Categories are the county record's park types; &ldquo;Not listed in county record&rdquo; means the county record leaves the type blank.</li>
-      </ul>
-    </section>
-  </div>
-
-  <h2 id="project-list-heading" tabindex="-1">All places (list alternative to the map)</h2>
-  <p>Every place on the map is listed here with the same details. Use Tab to reach
-     each place, arrow keys to move between them, and Enter or Space to open it.</p>
-  <ul class="project-list" id="project-list"></ul>
-  <p id="empty-state" hidden>No places match the selected category. Choose another category.</p>
+  <h1>Public Places — Map Interface Demonstration</h1>
+  <p class="notice"><strong>Publication status: withheld pending review.</strong> The previous park and beach-access inventory has been removed from the current public source while the exact source endpoint, data vintage, terms, redistribution permissions, and privacy implications are reviewed. This empty map does not imply that no public places exist or that the inventory is complete.</p>
+  <p>This page demonstrates only a basemap interface. It is not a current park inventory or a source of venue, access, amenity, or operating-status information.</p>
+  <div id="map" role="region" aria-label="Basemap-only demonstration; no park or beach-access records are published"></div>
+  <p id="map-status" role="status" aria-live="polite">Loading basemap-only demonstration. Source-derived features are withheld.</p>
+  <p><a href="/computing/services/web-gis/">Web GIS service information</a></p>
 </main>
-
-<footer>
-  <p>Source: <a href="https://www.arcgis.com/home/item.html?id=a54ea51538044f33a6e8811602613464">Volusia County GIS Open Data &mdash; Park Locations</a>
-     (Volusia County, FL; Florida public record). County disclaimer: these data are not legal
-     documents and are not intended to be used as such; Volusia County gives no warranty, expressed
-     or implied, as to the accuracy, reliability, or completeness of these data.
-     Computed against a public-data sample, not a client project.
-     This demonstrator makes no claim of survey or engineering licensure and no claim
-     of ArcGIS Enterprise experience. Basemap &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
-     contributors. Aerial option: USGS The National Map orthoimagery (NAIP, U.S. public domain) — see Sources on the service page.
-     Map library: Leaflet 1.9.4 with Leaflet.markercluster 1.5.3 (both vendored locally); CSV parsing: Papa Parse 5.4.1 (vendored locally).</p>
-</footer>
-
-<!-- Embedded fallback copy of projects.csv (identical content).
-     Used ONLY if fetch('projects.csv') is blocked, e.g. opening this file
-     directly via file:// in a browser that forbids local fetch. -->
-<script type="text/csv" id="embedded-csv">id,name,category,status,lat,lon,description,source
-VC28,27th Avenue Park,Beachfront Park,Active,29.0089,-80.8783,"3701 S Atlantic Av, New Smyrna Beach, FL. 3 acres. Listed amenities: restrooms, playground, courts, sidewalk, picnic facilities, pier.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 28."
-VC332,3rd Ave E beach access (1111),Not listed in county record,Not listed,29.0298,-80.8906,"1111 E 3rd Ave, New Smyrna Beach, FL. Listed amenities: restrooms.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 332."
-VC66,Alonzo Babe James Community Center,Community Center,Active,29.0237,-80.9306,"201 N Myrtle Av, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms, playground, courts.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 66."
-VC333,Beachway Ave beach access (405),Not listed in county record,Not listed,29.0516,-80.9032,"405 Beachway Ave, New Smyrna Beach, FL. Listed amenities: restrooms.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 333."
-VC334,Beachway Ave beach access (410),Not listed in county record,Not listed,29.0519,-80.9027,"410 Beachway Ave, New Smyrna Beach, FL. Listed amenities: restrooms.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 334."
-VC272,Brannon Community Center,Community Center,Active,29.0254,-80.9201,"105 S Riverside Dr, New Smyrna Beach, FL. 3 acres.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 272."
-VC259,Buena Vista Park,Local Park,Active,29.0373,-80.9086,"500 N Causeway, New Smyrna Beach, FL. 2 acres. Listed amenities: restrooms, playground, sidewalk, picnic facilities, pier.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 259."
-VC276,Callalisa Park,Local Park,Active,29.0297,-80.9033,"S Causeway & S Peninsula Av, New Smyrna Beach, FL. 1 acre. Listed amenities: sidewalk, picnic facilities, pier, canoe launch.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 276."
-VC279,Christmas Park,Local Park,Active,29.0246,-80.9230,"101 Live Oak St, New Smyrna Beach, FL. Listed amenities: sidewalk.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 279."
-VC82,City Gym,Sports Park,Active,29.0154,-80.9199,"1000 Live Oak St, New Smyrna Beach, FL. Listed amenities: restrooms, courts.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 82."
-VC59,Coronado Civic Center,Community Center,Active,29.0382,-80.9015,"223 Flagler Av, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 59."
-VC87,Coronado Mainland Shuffleboard,Sports Park,Active,29.0383,-80.9011,"150 S Pine St, New Smyrna Beach, FL. 1 acre.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 87."
-VC96,Detwiler Park,Beachfront Park,Active,29.0357,-80.8975,"701 Oakwood Av, New Smyrna Beach, FL. 2 acres. Listed amenities: restrooms, playground, courts, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 96."
-VC763,Divito Property,Local Park,Active,29.0815,-80.9677,"100 Divito Dr, New Smyrna Beach, FL. Listed amenities: canoe launch.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 763."
-VC99,Emory L Bennett Park,Local Park,Active,29.0259,-80.9221,"121 Sams Av, New Smyrna Beach, FL.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 99."
-VC52,Esther Street Beachfront Park,Beachfront Park,Active,29.0400,-80.8964,"551 Esther St, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms, playground, courts, sidewalk, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 52."
-VC17,Flagler Avenue Park,Beachfront Park,Active,29.0380,-80.8954,"101 Buenos Aires St, New Smyrna Beach, FL. 2 acres. Listed amenities: restrooms, playground, picnic facilities, concession.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 17."
-VC218,Grayce K Barck North Beach Park,Beachfront Park,Active,29.0468,-80.9007,"1100 N Atlantic Av, New Smyrna Beach, FL. 12 acres. Listed amenities: restrooms, sidewalk, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 218."
-VC338,Hiles Blvd Beach Park,Coastal Park,Active,28.9906,-80.8684,"4516 S. Atlantic Ave, New Smyrna Beach, FL. Listed amenities: restrooms.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 338."
-VC23,Hiles Boat Ramp,Boat Ramp,Active,28.9886,-80.8705,"156 Hiles Blvd, New Smyrna Beach, FL. Listed amenities: sidewalk, boat ramp, canoe launch.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 23."
-VC348,Hiles East Side Parking,Off Beach Parking,Not listed,28.9906,-80.8663,"650 Hiles Blvd, New Smyrna Beach, FL. Listed amenities: restrooms.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 348."
-VC760,Holland Lake Park,Eco/Nature Park,Active,29.0225,-80.9584,"355 Otter Blvd, New Smyrna Beach, FL.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 760."
-VC89,Indian River Lagoon Park,Beachfront Park,Active,29.0036,-80.8841,"700 Sandpiper Av, New Smyrna Beach, FL. 115 acres. Listed amenities: restrooms, trails, sidewalk, picnic facilities, pier, canoe launch.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 89."
-VC113,Inlet Shores Park,Local Park,Active,29.0568,-80.9289,"53 Cunningham Dr, New Smyrna Beach, FL. 1 acre. Listed amenities: playground, courts, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 113."
-VC24,Lake Ashby Boat Ramp,Boat Ramp,Active,28.9389,-81.0941,"1151 Commercial Av, New Smyrna Beach, FL. Listed amenities: boat ramp.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 24."
-VC33,Lake Ashby Park,Eco/Nature Park,Active,28.9361,-81.0826,"4150 Boy Scout Camp Rd, New Smyrna Beach, FL. 72 acres. Listed amenities: restrooms, playground, courts, trails, sidewalk, picnic facilities, pier, boat ramp.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 33."
-VC98,Manatee All Children's Playground,Local Park,Active,29.0238,-80.9194,"299 S Riverside Dr, New Smyrna Beach, FL. Listed amenities: restrooms, playground, sidewalk, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 98."
-VC322,Marianne Clancy Park,Beachfront Park,Not listed,29.0328,-80.8926,"895 S Atlantic Ave, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 322."
-VC38,Mary McLeod Bethune Beach Park,Beachfront Park,Active,28.9505,-80.8393,"6656 S Atlantic Av, New Smyrna Beach, FL. 4 acres. Listed amenities: restrooms, playground, courts, sidewalk, picnic facilities, pier, boat ramp, canoe launch, concession.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 38."
-VC207,Mary Street Park,Local Park,Active,29.0277,-80.9298,"511 Mary Av, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms, playground, sidewalk.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 207."
-VC128,Myrtle Avenue Park,Local Park,Active,29.0217,-80.9306,"810 Canal St, New Smyrna Beach, FL. 1 acre. Listed amenities: playground.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 128."
-VC287,New Smyrna Beach Skate Park,Skate Park,Active,29.0469,-80.9395,"245 Industrial Park Av, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms, skate park.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 287."
-VC121,New Smyrna Dog Park,Dog Park,Active,28.9982,-80.9645,"2641 Paige Ave, New Smyrna Beach, FL. 1 acre. Listed amenities: dog park.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 121."
-VC274,North Causeway Boat Ramp,Boat Ramp,Active,29.0318,-80.9163,"North Causeway, New Smyrna Beach, FL. 1 acre. Listed amenities: restrooms, sidewalk, pier, boat ramp.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 274."
-VC135,Old Fort Park,Local Park,Active,29.0272,-80.9223,"115 Julia St, New Smyrna Beach, FL. 3 acres. Listed amenities: sidewalk.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 135."
-VC132,Pettis Park,Local Park,Active,29.0252,-80.9337,"800 Mary Av, New Smyrna Beach, FL. 2 acres. Listed amenities: restrooms, playground, sports fields, courts, trails, sidewalk, picnic facilities, skate park.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 132."
-VC273,Riverside Park,Local Park,Active,29.0243,-80.9196,"299 S Riverside Dr, New Smyrna Beach, FL. 6 acres. Listed amenities: restrooms, playground, trails, sidewalk, picnic facilities, pier.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 273."
-VC174,Rocco Park,Local Park,Active,29.0555,-80.9598,"2490 Sunset Dr, New Smyrna Beach, FL. 3 acres. Listed amenities: restrooms, playground, courts, sidewalk, pier.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 174."
-VC146,Scout Hut,Community Center,Active,29.0537,-80.9584,"2400 Sunset Drive, New Smyrna Beach, FL. 3 acres.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 146."
-VC245,Smyrna Dunes Park,Beachfront Park,Active,29.0688,-80.9140,"2995 N Peninsula Dr, New Smyrna Beach, FL. 208 acres. Listed amenities: restrooms, trails, picnic facilities, pier.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 245."
-VC216,Sports Complex,Sports Complex,Active,29.0523,-80.9526,"2335 Sunset Dr, New Smyrna Beach, FL. 73 acres. Listed amenities: restrooms, sports fields, sidewalk, concession.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 216."
-VC5,Sugar Mill Ruins,Heritage/Historical Park,Active,29.0090,-80.9412,"600 Mission Dr, New Smyrna Beach, FL. 15 acres. Listed amenities: restrooms, trails, sidewalk, picnic facilities.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 5."
-VC315,Swoope Boat Ramps,Boat Ramp,Active,29.0654,-80.9388,"2495 Boat Ramp Dr, New Smyrna Beach, FL.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 315."
-VC178,Turnbull Street Park,Local Park,Active,29.0442,-80.9384,"1220 Turnbull St, New Smyrna Beach, FL. 1 acre. Listed amenities: playground, courts, sidewalk.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 178."
-VC232,Women's Club of New Smyrna Beach,Community Center,Active,29.0224,-80.9206,"403 Magnolia St, New Smyrna Beach, FL.","Volusia County GIS Open Data — Park Locations layer, record OBJECTID 232."</script>
-
-<script src="vendor/leaflet.js"></script>
-<script src="vendor/leaflet.markercluster.js"></script>
-<script src="vendor/papaparse.min.js"></script>
 <script src="app.js"></script>
-
+</body>
 </html>
-
