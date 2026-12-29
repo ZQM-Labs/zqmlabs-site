@@ -60,21 +60,13 @@ Establish authentication and authorization, data rights, geographic coverage, ac
 
 One defined task at a time: scope, start date and availability are agreed in writing before work begins.
 
-[Cookbook examples](#see-an-accessible-project-map) demonstrate individual patterns. They do not establish production availability, security certification, continuous hosting or suitability for regulated use. Third-party maps and data may impose licensing and usage limits.
+[Map interface demonstration](#map-interface-demonstration) demonstrate individual patterns. They do not establish production availability, security certification, continuous hosting or suitability for regulated use. Third-party maps and data may impose licensing and usage limits.
 
-## See an accessible project map
+## Map interface demonstration
 
-<!-- markdownlint-disable MD033 -->
-<iframe src="/computing/demonstrators/project-map/" width="100%" height="900" title="Accessible map of 45 real public parks in New Smyrna Beach" loading="lazy"></iframe>
-<!-- markdownlint-enable MD033 -->
+The map interface is retained as a basemap-only demonstration. The previous Volusia County park and beach-access inventory, including its names, coordinates, address descriptions, and embedded CSV fallback, has been removed from the current public source pending source-specific rights, vintage, and privacy review.
 
-[Open the accessible project map](/computing/demonstrators/project-map/) (full size) if the embedded map does not load.
-
-The map shows 45 real public parks and beach-access points in New Smyrna Beach, from Volusia County GIS Open Data — [projects.csv](/computing/demonstrators/project-map/projects.csv): edit it and reload to update the markers, the place list and the filter. Markers are keyboard-navigable buttons with arrow-key movement between places, and the full place list below the map carries the same information as a text alternative. Contrast is WCAG 2.1 AA (body text 17.40:1; worst passing pair 5.98:1 focus outline).
-
-Source: Volusia County GIS Open Data — Park Locations. Computed against a public-data sample, not a client project.
-
-Aerial imagery (optional basemap): USDA National Agriculture Imagery Program (NAIP) orthoimagery served by the U.S. Geological Survey's The National Map (USGSImageryOnly). Data available from U.S. Geological Survey, National Geospatial Program. Imagery is shown for orientation only; it does not change the screening/project data.
+No park or beach-access records are currently published by this demonstration. The empty map is not a current venue inventory and does not establish access, amenities, operating status, or completeness. The source endpoint, terms, effective date, field permissions, and intended redistribution operations must be documented before a real inventory is republished.
 
 ## Questions before a Web GIS project
 
