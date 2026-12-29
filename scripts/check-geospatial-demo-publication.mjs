@@ -72,6 +72,22 @@ function checkText(file, failures) {
   }
 }
 
+function checkNoFeaturePayload(file, failures) {
+  const raw = read(file, failures);
+  if (raw === null) return;
+  const patterns = [
+    /\\bL\\.(?:marker|circle|circleMarker|geoJSON|polyline|polygon)\\s*\\(/i,
+    /\\b(?:maplibregl|mapboxgl)\\.GeoJSONSource\\b/i,
+    /\\btype\\s*:\\s*["']FeatureCollection["']/i,
+    /\\b(?:features|coordinates)\\s*:\\s*\\[/i,
+    /data:text\\/csv/i,
+    /\\b(?:Papa\\.parse|CSV_DATA|PROJECTS_DATA)\\b/i
+  ];
+  if (patterns.some(pattern => pattern.test(raw))) {
+    failures.push(file + ": embedded geospatial feature or CSV payload is prohibited while publication is withheld");
+  }
+}
+
 export function checkPublication(root) {
   const failures = [];
   const staticRoot = path.join(root, "static");
@@ -100,6 +116,12 @@ export function checkPublication(root) {
       "computing/demonstrators/project-map/app.js",
       "computing/demonstrators/project-map/index.html"
     ]) checkText(path.join(base, relative), failures);
+    for (const relative of [
+      "computing/demonstrators/parcel-web-map/app.js",
+      "computing/demonstrators/parcel-web-map/index.html",
+      "computing/demonstrators/project-map/app.js",
+      "computing/demonstrators/project-map/index.html"
+    ]) checkNoFeaturePayload(path.join(base, relative), failures);
     const gpkg = path.join(base, "computing/demonstrators/parcel-screening/parcel_screening.gpkg");
     if (fs.existsSync(gpkg)) failures.push(gpkg + ": real parcel GeoPackage must not be published pending rights review");
   }
@@ -209,6 +231,14 @@ function selfTest() {
     fs.writeFileSync(profilePage, "workflow QA sample computed on six real Volusia County parcels");
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
     fs.writeFileSync(profilePage, "Synthetic examples only.");
+    const projectMapScript = path.join(root, "static/computing/demonstrators/project-map/app.js");
+    fs.writeFileSync(projectMapScript, "L.marker([29.0, -81.0]).addTo(map);");
+    assert(checkPublication(root).some(x => x.includes("embedded geospatial feature or CSV payload")));
+    fs.writeFileSync(projectMapScript, "Basemap only; source-derived features are withheld.");
+    const projectMapHtml = path.join(root, "static/computing/demonstrators/project-map/index.html");
+    fs.writeFileSync(projectMapHtml, '<script>const rows = "data:text/csv,id,name";</script>');
+    assert(checkPublication(root).some(x => x.includes("embedded geospatial feature or CSV payload")));
+    fs.writeFileSync(projectMapHtml, "Basemap only; no feature payload.");
     const generatedAutomation = path.join(root, "public/computing/services/gis-automation/index.html");
     fs.writeFileSync(generatedAutomation, "12/12 overlap checks PASS");
     assert(checkPublication(root).some(x => x.includes("withheld real-world feature reference")));
