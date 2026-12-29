@@ -72,7 +72,10 @@ export function checkPublication(root) {
       "computing/demonstrators/parcel-web-map/app.js",
       "computing/demonstrators/parcel-web-map/index.html",
       "computing/demonstrators/project-map/app.js",
-      "computing/demonstrators/project-map/index.html"
+      "computing/demonstrators/project-map/index.html",
+      "computing/index.html",
+      "computing/services/environmental-screening/index.html",
+      "computing/services/web-gis/index.html"
     ]) checkText(path.join(base, relative), failures);
     const gpkg = path.join(base, "computing/demonstrators/parcel-screening/parcel_screening.gpkg");
     if (fs.existsSync(gpkg)) failures.push(gpkg + ": real parcel GeoPackage must not be published pending rights review");
@@ -116,6 +119,15 @@ function writeFixture(root) {
     "content/computing/services/environmental-screening.md",
     "content/computing/services/web-gis.md"
   ]) fs.writeFileSync(path.join(root, relative), "Public geospatial demonstration data is withheld pending review.");
+  for (const relative of [
+    "computing/index.html",
+    "computing/services/environmental-screening/index.html",
+    "computing/services/web-gis/index.html"
+  ]) {
+    const file = path.join(root, "public", relative);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, "Public geospatial demonstration data is withheld pending review.");
+  }
 }
 
 function selfTest() {
