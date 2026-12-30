@@ -16,10 +16,12 @@ any practitioner can read, and we structure it so its provenance,
 gaps, and changes can be checked. Nothing here is collected from
 private, credentialed, or paywalled sources.
 
-**Status, honestly dated:** the Observatory's first data product is
-in development. This page is a summary of what is built and verified
-as of December 14, 2026 — it is not a released dataset, and no bulk
-data is published here.
+**Status, honestly dated:** this page describes the Observatory as of
+December 14, 2026. The dated map snapshot and its supporting summary
+and GeoJSON files are publicly accessible for information and map
+viewing. This limited public access is not an open-data release and
+does not grant redistribution or commercial-use rights in the
+publisher-created derived product.
 
 ## First data product: permit & RAI intelligence
 
@@ -87,12 +89,14 @@ happened."
 The map below renders the current snapshot: the five water
 management district boundaries colored by integration status, and
 the monitored permits with verified coordinates. It is a dated
-snapshot (December 14, 2026), not a live feed and not a released
-dataset. **RAI figures shown with the map are demo data** and are
-labeled demo wherever they appear. Licensing for this derived
-snapshot is **undecided — no license has been granted**, and no
-bulk download is offered; nothing here should be reused as if a
-license had been granted.
+snapshot (December 14, 2026), not a live feed. **RAI figures shown
+with the map are demo data** and are labeled demo wherever they
+appear. The map and its supporting snapshot files are publicly
+accessible for viewing. That access is not an open-data license:
+redistribution or commercial use of the publisher-created derived
+product requires an individual license from the publisher; a fee
+may apply. Upstream district geometry remains public-record source
+material, with attribution and quality notices.
 
 <ul>
 <li>Districts integrated: <span id="obs-stat-districts">3 verified + 1 partial + 1 pending of 5</span></li>
@@ -100,6 +104,16 @@ license had been granted.
 <li>RAI items: <span id="obs-stat-rai">20 open (demo), median age 453 days (demo)</span></li>
 <li>Snapshot date: <span id="obs-stat-snapshot">2026-12-14</span></li>
 </ul>
+
+**Supporting snapshot files (publicly accessible for viewing):**
+[Summary JSON](/observatory/data/summary.json) ·
+[Permit boundaries GeoJSON](/observatory/data/permits.geojson) ·
+[Derived permit points GeoJSON](/observatory/data/permit-points.geojson) ·
+[District boundaries GeoJSON](/observatory/data/districts.geojson).
+
+Their availability supports public inspection of the map snapshot;
+it does not grant open redistribution or commercial-use rights in
+the publisher-created derived product.
 
 <fieldset>
 <legend>Map layers</legend>
@@ -204,9 +218,10 @@ records must not be cited as live monitoring.
 ## Feature inventory — what is built, and its honest status
 
 Everything below is stated as of December 14, 2026. "Built" means
-the code exists and runs against the records described; it does not
-mean a released dataset. Demo, partial, login-walled, and
-pending-verification labels are part of the claim, not footnotes.
+the code exists and runs against the records described. The dated
+map snapshot and supporting files are available for public viewing,
+but this is not an open-data release. Demo, partial, login-walled,
+and pending-verification labels are part of the claim, not footnotes.
 
 | Feature | Status | What is public here |
 | --- | --- | --- |
@@ -215,16 +230,16 @@ pending-verification labels are part of the claim, not footnotes.
 | RAI reconciliation | Built: responses matched as `addresses`, `partially_addresses`, `does_not_address`, or `fee_only`; a fee receipt can never close an item. | Method summary; demo worked example above |
 | RAI aging and deadlines | Built: age computed from source-document date; deadline tracked per item. In this snapshot, 20 open items (demo), median age 453 days (demo), and no deadlines recorded. | Aging figures on the map panel, labeled demo |
 | Document change detection | Built: every document or index row SHA-256 fingerprinted with source and retrieval date; new and revised documents produce change events, never silent overwrites (210 change events recorded in this snapshot). Document classification is heuristic with a fee gate; title-only live rows that cannot be classified honestly stay unclassified. | Method summary; classification counts in the digest below |
-| Change feed | Built: each snapshot diffs document fingerprints and RAI-item status against the previous snapshot (new / revised / removed documents, RAI status changes). The full feed is not published while licensing is undecided. | Summary-level statement here |
+| Change feed | Built: each snapshot diffs document fingerprints and RAI-item status against the previous snapshot (new / revised / removed documents, RAI status changes). The full change feed is not part of this public-view snapshot and remains unpublished. | Summary-level statement here |
 | Consultant graph | Built as structured records: applicants, engineers, environmental consultants, and agents extracted with confidence (8 entities and 13 relationships in this snapshot, 7 flagged uncertain). Anything below threshold is flagged uncertain, never asserted. Person-level detail is not an Observatory output. | Aggregate-only description; no person-level data |
 | Evidence and provenance trail | Built: source, retrieval date, and method travel with every record and output; corrections annotate and retired claims stay visible as retired. The 10 evidence claims in this snapshot are all at "extracted" status — none human-verified yet, and they are labeled that way. | Provenance notes adjacent to the map and tables |
 | GeoJSON living layers | Permit boundaries, derived permit points, and district boundaries are live on the map above, from verified public GIS sources. Parcel, wetland, flood-zone, watershed, and land-use overlay layers exist only as demo placeholders and are excluded from the map until real layers replace them. | Map layers above; demo overlays withheld |
-| STAC catalog | Built internally: a spatiotemporal asset catalog is generated per snapshot, with no published assets to link yet. Not published while licensing is undecided. | Existence and status stated here |
+| STAC catalog | Built internally: a spatiotemporal asset catalog is generated per snapshot, with no published assets to link yet. Not included in this public-view snapshot; catalog assets remain unpublished. | Existence and status stated here |
 | Intel digest | Built: a dated digest summarizes coverage, open RAI load by discipline, recent record changes, and collection health. | Summary-level figures below |
 | Snapshots and publishing pipeline | Built: versioned, dated snapshots that are never overwritten (latest: December 14, 2026), with a publish step that regenerates layers, catalog, digest, and change feed, and a site-map export that produces the map data files above with demo polygons excluded. A watchlist names the tracked permits per district (the SWFWMD entry is disabled pending verification), and a scheduled daily monitor re-checks the SJRWMD watchlist. A private operations dashboard with per-permit timelines and report export exists for internal monitoring; it is not public and is not linked here. | Dated snapshot status on this page |
 | Methods | Public sources only, robots.txt checked before every fetch, blocked surfaces documented and never circumvented. | Methods section above |
 | Opportunity radar | Built, demo only: candidate opportunities are demo records with no live source wired; nothing is offered or sent from it. | Demo status stated here |
-| Dataset status | In development, pre-release. Not a released dataset; licensing undecided, no license granted, no bulk data download. | This page |
+| Snapshot publication | The December 14, 2026 map and its supporting summary/GeoJSON files are publicly accessible for information and viewing. This is not an open-data release; redistribution or commercial use of the publisher-created derived product requires an individual license. | Map and supporting files above |
 
 ### Intel digest (summary level, snapshot of December 14, 2026)
 
@@ -250,23 +265,40 @@ pending-verification labels are part of the claim, not footnotes.
   snapshot recorded no new, revised, or removed documents and no
   RAI status changes.
 
-## Licensing: not yet decided
+## Data use and licensing
 
-The data product is in development and **no data license has been
-granted yet**. Where an open dataset would end and any commercial
-layer (dashboard, monitoring workflow, support) would begin is an
-explicit decision still to be made. Until then, nothing on this
-page should be reused as if a license had been granted, and no bulk
-dataset or full snapshot is published here.
+Public information access is granted to view the December 14, 2026
+snapshot through this map and its supporting files. This is not an
+open-data release.
+
+Redistribution, rehosting, or commercial use of the publisher-created
+derived product is not granted by default. Anyone seeking those uses
+must contact the publisher for an individual, specific license. A
+fee may apply; the decision and any fee are handled case by case.
+Public availability of the files is not permission to redistribute
+or commercially reuse the derived product.
+
+This publisher licensing position applies to the publisher-created
+selection, compilation, organization, annotations, and derived
+fields. It does not claim ownership of or restrict upstream
+SJRWMD/SWFWMD public-record geometry. Preserve the originating
+agency attribution and quality notices when viewing or referencing
+that source material.
+
+All map geometry remains screening-grade. It is not a survey, legal
+boundary, or boundary determination. The professional-practice
+limitations and source-specific quality notices elsewhere on this
+page continue to apply.
 
 ## Roadmap
 
 - **Now:** five-district integration with honestly dated status,
   methods and data-sources documentation, demo seed labeled demo.
-- **Before any data release:** a permitted full-text source for
-  document bodies, the licensing decision above, and real
+- **Before any broader dataset or expanded product release:** a
+  permitted full-text source for document bodies and real
   parcel/wetland/watershed overlay layers in place of demo
-  placeholders.
+  placeholders. Any expanded release must preserve the data-use
+  boundary stated above.
 - **Then:** scheduled collection with visible health reporting
   (including failures), and Volusia County coverage as the proving
   ground.
