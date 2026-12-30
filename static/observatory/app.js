@@ -71,6 +71,26 @@
     if (summary.snapshot_date) {
       setText('obs-stat-snapshot', summary.snapshot_date);
     }
+    /* Freshness, computed live in the browser from the already-public
+       summary.json (same-origin; no new data is published). This makes
+       staleness impossible to miss: the snapshot is dated, not a live
+       feed, and its age grows until a new snapshot is published. */
+    var generated = summary.generated_at ? Date.parse(summary.generated_at) : NaN;
+    var runs = summary.monitor_runs_recent || [];
+    var lastRun = runs.length ? runs[0].finished_at : null;
+    function renderFreshness() {
+      var el = document.getElementById('obs-stat-freshness');
+      if (!el || isNaN(generated)) return;
+      var ageDays = Math.max(0, Math.floor((Date.now() - generated) / 86400000));
+      el.textContent = 'Snapshot generated ' +
+        String(summary.generated_at).slice(0, 10) + ' — ' + ageDays +
+        (ageDays === 1 ? ' day' : ' days') +
+        ' old as of your visit just now' +
+        (lastRun ? '; last recorded monitor run ' + String(lastRun).slice(0, 10) : '') +
+        '. Dated snapshot, not a live feed.';
+    }
+    renderFreshness();
+    setInterval(renderFreshness, 60000);
   }).catch(function () {
     /* Static fallback figures in the HTML remain; do not blank them. */
   });

@@ -103,6 +103,7 @@ not a boundary determination.
 <li>Permits monitored: <span id="obs-stat-permits">3</span> (all SJRWMD, all with verified coordinates)</li>
 <li>RAI items: <span id="obs-stat-rai">20 open (demo), median age 453 days (demo)</span></li>
 <li>Snapshot date: <span id="obs-stat-snapshot">2026-12-14</span></li>
+<li>Freshness: <span id="obs-stat-freshness">dated snapshot of December 14, 2026, not a live feed (age is computed in your browser when the snapshot summary loads)</span></li>
 </ul>
 
 <fieldset>
@@ -160,7 +161,7 @@ dataset are excluded from these map layers.</p>
      changes (it is the first 12 hex of the file's sha256), or
      returning browsers will keep executing the previous version
      against fresh HTML. -->
-<script src="/observatory/app.js?v=5e9ba5d63ab8"></script>
+<script src="/observatory/app.js?v=d0326de8fd67"></script>
 <!-- markdownlint-enable MD033 -->
 
 ## Worked example (demo, labeled demo)
