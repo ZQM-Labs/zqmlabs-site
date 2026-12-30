@@ -4,10 +4,12 @@
    (/computing/demonstrators/parcel-web-map/vendor/). If that demonstrator
    is moved or renamed, this page's map breaks until the paths in
    content/observatory.md are updated.
-   Data: same-origin static snapshot files under /observatory/data/.
-   Licensing for the derived snapshot is undecided; no bulk download is
-   offered. RAI figures in this snapshot are demo data and are labeled
-   demo wherever they appear. */
+   Data: same-origin public-view snapshot files under /observatory/data/.
+   File availability supports map viewing; it is not an open-data grant.
+   Redistribution or commercial use of the publisher-created derived
+   product requires an individual license. Upstream public-record geometry
+   remains subject to source attribution and quality notices. RAI figures
+   in this snapshot are demo data and are labeled demo wherever they appear. */
 (function () {
   'use strict';
 
