@@ -161,6 +161,16 @@ dataset are excluded from these map layers.</p>
      returning browsers will keep executing the previous version
      against fresh HTML. -->
 <script src="/observatory/app.js?v=5e9ba5d63ab8"></script>
+
+**Supporting snapshot files (publicly accessible for viewing):**
+[Summary JSON](/observatory/data/summary.json) ·
+[Permit boundaries GeoJSON](/observatory/data/permits.geojson) ·
+[Derived permit points GeoJSON](/observatory/data/permit-points.geojson) ·
+[District boundaries GeoJSON](/observatory/data/districts.geojson).
+
+These resources support inspection of the same dated information shown
+on the map. Their public availability is not permission to redistribute,
+rehost, or commercially use the publisher-created derived product.
 <!-- markdownlint-enable MD033 -->
 
 ## Worked example (demo, labeled demo)
