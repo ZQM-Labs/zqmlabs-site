@@ -90,13 +90,16 @@ test("production player and origin security contract stay byte-identical in prev
     // img-src nationalmap + frame-ancestors mischief unchanged.
     // Re-pinned 2026-11-27 (analytics beacon: script-src
     // static.cloudflareinsights.com + connect-src cloudflareinsights.com).
+    // Re-pinned 2026-12-31 (drift-fix 4b, Alex approved): player sync pin
+    // 739a8490 -> edfb7764; PLAYER_SOURCE_SHA/app.js/sw.js hashes refreshed
+    // to the synced canonical player at that revision.
     // Re-pinned 2026-11-22 (PR #165 GeoPackage MIME + PR #167 caching headers
     // and sample-data cache): the merged _headers carries both changes.
     ["_headers", "0befd0340483f0da63141f6071b947c2a90691949e080deb32f612bac50d0ffb"],
     ["_redirects", "a86219edab4a9afd594efa36ea59a06dc15a51ab9f19db10ec3178fa05695dd2"],
-    ["games/hunt-for-wisps/play/PLAYER_SOURCE_SHA", "25d80eb3e9d75e832564ca75d13343d7e8a6ff6dac6cc22cedc9107343649fec"],
-    ["games/hunt-for-wisps/play/app.js", "c90925ae9c43da99a2445ef0b45513c1970641d65843c24a5f7e1c1d3d68df45"],
-    ["games/hunt-for-wisps/play/sw.js", "8acc600009cfc4e7bdc0b3c7765efb1a0497aedaa93f21561f1bee37481f54b9"]
+    ["games/hunt-for-wisps/play/PLAYER_SOURCE_SHA", "9e36aff6db0b128314264b80c1f4037d00d584e1706317fb2bf2a991edd5767b"],
+    ["games/hunt-for-wisps/play/app.js", "c6741a45701084288b246c719dc8b7ccd79f470f9b3c6729efd0d61302bd68a8"],
+    ["games/hunt-for-wisps/play/sw.js", "0a41cb645e9bb4978af63d3bc7e247de4a44a2d5927a92b3e48162b2421f94fe"]
   ]);
   for (const [file, expected] of hashes) {
     const artifact = path.join(root, file);
