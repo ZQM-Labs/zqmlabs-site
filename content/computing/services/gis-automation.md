@@ -30,7 +30,7 @@ Recurring location files, supplier deliveries, database imports and reporting cy
 
 {{< btn href="/computing/inquiry/#workflow-automation" text="Scope a GIS workflow audit" >}}
 
-The evidence is computed, not hand-typed: [12/12 overlap checks PASS, reconciliation 6 = 6 + 0](#inspect-the-qa-evidence) — see the full QA report below.
+Inspect the [synthetic workflow QA example](#inspect-the-qa-evidence) and delivery checklist for the validation approach. The former real-parcel QA report is withheld pending source-rights and privacy review; it is not current public evidence.
 
 Delivered by [Alex Zelenski, GISP](/computing/alex-zelenski/) — Certified GIS Professional, GIS Certification Institute, current until January 2027.
 
@@ -75,34 +75,11 @@ The audit produces a workflow outline, data-quality rules, a proposed pilot boun
 
 ## Inspect the QA evidence
 
-The [workflow QA sample](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/examples/gis-workflow-qa-synthetic-sample.md) shows accepted records, reason-coded rejects, input identity and reconciled counts. The [delivery checklist](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/planning/pipeline-source-qa-checklist.md) explains the source, quality and review evidence expected in a handoff. The full report below was computed by a standard-library-only Python script against a six-parcel GeoPackage built from Volusia County parcels, USFWS NWI wetlands, and FEMA NFHL flood zones (Turnbull Bay sample, accessed 2026-11-16); nothing in it is hand-typed.
+The [workflow QA sample](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/examples/gis-workflow-qa-synthetic-sample.md) is a synthetic example showing accepted records, reason-coded rejects, input identity and reconciled counts. It is not an observation of real parcels, agency records, or customer work. The [delivery checklist](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/planning/pipeline-source-qa-checklist.md) explains the source, quality and review evidence expected in a handoff.
 
-### QA report — computed checks
+The former Volusia parcel QA report and its real-data Python script have been withdrawn while exact source endpoints, data vintages, operation-specific redistribution permissions and privacy implications are reviewed. The [withheld report notice](/computing/demonstrators/qa-report/qa_report.html) records that status. No parcel-level QA verdict, overlap measurement, CRS result, coverage percentage, or source-freshness finding is currently asserted.
 
-**Overlap accounting — 12/12 PASS.** All 12 recomputed overlaps match the stored attributes within ±1 m²:
-
-| Parcel | Wetland overlap | Flood overlap |
-| --- | --- | --- |
-| 730901000W14 | 23,633 m² | 0 m² |
-| 731500000044 | 0 m² | 12,356 m² |
-| 731503000001 | 24,227 m² | 0 m² |
-| 731510000006 | 29,157 m² | 34,493 m² |
-| 732101000080 | 0 m² | 0 m² |
-| 732200000042 | 13,352 m² | 6,659 m² |
-
-CRS PASS (all layers EPSG:32617); geometry PASS (6 parcels, closed rings, non-zero area, no self-intersection, all parts); attributes PASS (no duplicate/null parcel_id).
-
-**Reconciliation — 6 = 6 + 0.** Main parcel set: 6 inputs = 6 accepted + 0 rejected. Incoming batch: 8 = 2 accepted + 6 rejected, with 7 reason instances across the 6 rejected rows (record B-008 carries two reasons).
-
-Reject reasons include duplicate identifiers, missing names, unusable geometry, the wrong geometry type and records outside the boundary. A row can have more than one reason, so reason totals must not be used as a second row count.
-
-**Source freshness — 2 PASS + 3 FLAG, explained.** PASS: NWI wetland inventory and NWI mapped extent (effective 2026-10). FLAG: Volusia parcels, NFHL flood hazard, NFHL flood coverage — effective dates not published, so freshness **cannot be verified**. A FLAG means "cannot be verified", not "wrong".
-
-Input identity: SHA-256 `c6ec806a…1a2a4`. Tooling: Python 3.12 standard library only (`sqlite3` + WKB parsing plus the documented ear-clipping triangulation for real-geometry clipping); no geopandas/shapely needed to run it.
-
-Read the full rendered report: [qa_report.html](/computing/demonstrators/qa-report/qa_report) — a complete standalone document, inline styles, no external dependencies. Run it yourself: [qa_report.py](/computing/demonstrators/qa-report/qa_report.py) (download; it reads the GeoPackage above).
-
-These are computed checks against a public-data sample, not customer results or proof of a complete production integration. They demonstrate traceable checks, not a measured percentage improvement or labor saving.
+For a production handoff, the QA report must be generated from the approved input set for that engagement, with source identity, rights, CRS/datum, coverage and limitations recorded. A synthetic fixture can test the workflow mechanics but cannot establish real-world data quality.
 
 ## Is your GIS work worth automating?
 

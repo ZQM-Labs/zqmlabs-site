@@ -31,7 +31,7 @@ ZQM Computing is the portfolio name under which I, Alex Zelenski, offer independ
 
 ### ZQM Computing — independent geospatial developer, October 2026–present
 
-I build and document reusable GIS tools and spatial-data workflows using Python, QGIS/PyQGIS, GDAL, GeoPandas and PostgreSQL/PostGIS. Current public examples include a parcel Atlas built on a synthetic two-parcel fixture (DEMO-P1/DEMO-P2) and a workflow QA report computed on six real Volusia County parcels (Turnbull Bay sample). These let a prospective client inspect the deliverable format and validation approach before scoping related work.
+I build and document reusable GIS tools and spatial-data workflows using Python, QGIS/PyQGIS, GDAL, GeoPandas and PostgreSQL/PostGIS. Current public examples include a parcel Atlas built on a synthetic two-parcel fixture (DEMO-P1/DEMO-P2) and a synthetic workflow QA example. The former Volusia parcel QA sample is withheld pending source-rights, provenance and privacy review; no parcel-level results are currently published. These examples let a prospective client inspect deliverable formats and validation methods before scoping related work.
 
 [Browse the GIS services](/computing/) and [open-source repositories](https://github.com/ZQM-Computing). ZQM Labs is my separate [game studio](/labs/); its browser-game work is presented under that brand.
 
