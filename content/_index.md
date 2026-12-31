@@ -2,7 +2,7 @@
 title: "ZQM Computing and ZQM Labs"
 seo_title: "GIS Services & Location Games | ZQM Computing + ZQM Labs"
 h1: "GIS work you can inspect. Games you can play."
-description: "Independent GIS services from ZQM Computing — map production, spatial data QA, workflow automation and Web GIS. Story-led browser quests from ZQM Labs. Explore the work or play the free Wisp demo."
+description: "Environmental GIS production and workflow automation from ZQM Computing; story-led browser quests from ZQM Labs. Inspect GIS samples or try the free Wisp demo."
 ---
 
 ## GIS work you can inspect
@@ -15,18 +15,23 @@ See how a deliverable is put together before discussing your project:
 
 These are public capability demonstrations — the Atlas example uses a synthetic two-parcel fixture; the workflow QA report and the Turnbull Bay screening sample below use six real parcels — not client case studies or measured customer savings. [Explore the services and approach](/computing/).
 
-## GIS services and typical pricing
+## A bounded GIS starting offer — $500
 
-Typical engagements, scoped and priced after review:
+Start with one defined study area and one screening question. The $500 fixed-fee starting offer is a preliminary, desktop-only GIS screening using agreed, permitted source data.
 
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours are billed at the full project rate, including other project expenses; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
-- **First Figure Set — from $500.** Three report-ready figures for one site, source register included, delivered in three days. The $500 is credited toward a Production package on the same project within 30 days. Scope confirmed after review; 50% deposit ($250) to book, balance on delivery.
+Before work begins, a written scope confirms:
 
-Every engagement is scoped and priced after review. First reply within one business day. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Discuss a GIS project](/computing/inquiry/) or [explore the services](/computing/).
+- The study-area boundary and single screening question.
+- Permitted inputs and source availability.
+- The agreed output, such as a context map, source-by-source screening matrix and concise findings summary.
+- Source dates, coverage gaps, uncertainty and QA checks to be recorded.
+- Revision allowance, fee and target delivery window.
+
+This is not fieldwork, wetland delineation, a jurisdictional determination, survey or boundary certification, Phase I Environmental Site Assessment, engineering opinion, legal advice or regulatory approval. Missing source coverage remains unknown, not clear.
+
+Other GIS production, workflow automation and Web GIS projects are separately scoped and quoted after review. No hourly rate, retainer, rush fee or standard turnaround is represented here.
+
+[Discuss the $500 starting offer](/computing/inquiry/) · [Explore GIS services](/computing/).
 
 ## A story you walk through
 

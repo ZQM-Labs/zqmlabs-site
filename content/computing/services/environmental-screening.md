@@ -1,6 +1,6 @@
 ---
 title: "Environmental GIS Maps and Preliminary Parcel Screening"
-seo_title: "Environmental GIS Subcontracting & Parcel Maps | ZQM Computing"
+seo_title: "Environmental GIS Subcontract Maps | ZQM Computing"
 description: "Environmental GIS mapping services for permit exhibits, QGIS parcel map series, data QA and preliminary desktop screening, scoped for consultant review."
 service_type: "Environmental GIS map production and preliminary parcel screening"
 breadcrumb_title: "Environmental GIS production"
@@ -155,21 +155,17 @@ For a consultant-facing review, see the [Atlas figure-set handoff example](https
 
 Send the non-sensitive outline first. File transfer and permitted handling are agreed before confidential inputs are shared. Fee, start date, delivery window and revision allowance are confirmed after the inputs and scope are reviewed.
 
-## Start with one figure set — from $250
+## A bounded GIS starting offer — $500
 
-A first figure set is a fixed-scope entry offer: one defined deliverable — for example, a site-location figure set or a geolocated parcel PDF — scoped and priced after review, from $250. It is modelled on a $250 geolocated tree PDF delivered in November 2026. [Send a figure-set brief](/computing/inquiry/#map-production) — response timing is confirmed after review; work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash.
+For an early site question, start with one defined study area and one screening question. The $500 fixed-fee offer is a preliminary, desktop-only review using agreed, permitted source data.
 
-## Typical pricing
+The written scope confirms the boundary, question, source inputs, agreed output, source dates, coverage gaps, QA checks, revision allowance and target delivery window before work begins. Depending on the question and available sources, the handoff may include a context map, source-by-source screening matrix and concise summary of mapped indicators and follow-up questions.
 
-Typical engagements, scoped and priced after review:
+This is not fieldwork, a wetland delineation, jurisdictional determination, survey, boundary certification, Phase I Environmental Site Assessment, engineering opinion, legal determination or regulatory approval. Missing or unverified coverage remains unknown, not clear.
 
-- **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
-- **Automation pilot — from $3,000.** A working workflow, delivered and documented.
-- **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours are billed at the full project rate, including other project expenses; unused hours expire monthly.
-- **Focused task — from $250.** A single defined deliverable.
+Other figure production, parcel map series and GIS services are separately scoped and quoted after review. No fixed turnaround, rush fee, hourly rate or retainer is represented here.
 
-Every engagement is scoped and priced after review. Response timing is confirmed after reviewing the inquiry. New engagements are being accepted; start dates are agreed in writing when the scope is set. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a figure-set brief](/computing/inquiry/#map-production)
+[Send a screening brief](/computing/inquiry/) · [Inspect the six-parcel public-data sample](#see-the-exhibit-structure).
 
 ## Define acceptance before production
 

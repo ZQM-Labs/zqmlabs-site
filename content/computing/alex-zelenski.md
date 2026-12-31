@@ -1,6 +1,6 @@
 ---
 title: "Alex Zelenski, GISP"
-seo_title: "Alex Zelenski, GISP | Environmental Planning & GIS | ZQM Computing"
+seo_title: "Alex Zelenski, GISP | ZQM Computing"
 description: "Meet Alex Zelenski, GISP: environmental planning, permitting support, conservation research, GIS automation and geospatial development in Florida."
 breadcrumb_title: "Alex Zelenski"
 professional_profile: true
@@ -76,7 +76,7 @@ Early university work and my Environmental Science & Geography degree establishe
 
 **B.S., Environmental Science & Geography — Stetson University, 2016.**
 
-**Certified GIS Professional (GISP) — GIS Certification Institute.** Current, valid until January 2027. Verify in the [GISCI GISP Registry](https://www.gisci.org/Already-a-GISP/GISP-Registry) (search by name; the registry lists active and inactive GISPs).
+**Certified GIS Professional (GISP) — GIS Certification Institute.** Current through January 25, 2027. Verify in the [GISCI GISP Registry](https://www.gisci.org/Already-a-GISP/GISP-Registry/pagesize/50/Country/us/GISP/Active/Region/Florida?page=11) (search for Alex Zelenski, GISP #160896; the linked view filters active Florida GISPs).
 
 **FAA Part 107 Remote Pilot certificate — current.** Licensed to operate small unmanned aircraft systems for commercial work.
 

@@ -1,6 +1,6 @@
 ---
 title: "Environmental & Geospatial Project Portfolio"
-seo_title: "Alex Zelenski GIS & Environmental Planning Portfolio | ZQM Computing"
+seo_title: "GIS & Environmental Planning Portfolio | ZQM Computing"
 description: "Source-linked project credits for Alex Zelenski, GISP: watershed GIS, conservation planning, asset inventories, environmental policy and geospatial development."
 breadcrumb_title: "Project portfolio"
 lastmod: 2026-11-15
@@ -24,7 +24,7 @@ The university describes the plan as a contribution to the county's Community Ra
 
 **Personal metadata credit.** The village vulnerability-assessment reporting identifies Alex Zelenski of Clearview Geographic as originator and contact for the critical-asset inventory. This is a documented spatial-data contribution within a larger assessment.
 
-[Source: village resilience program](https://islamorada.fl.us/478/Sustainability-and-Resiliency) · [Assessment and metadata (PDF)](https://www.islamorada.fl.us/DocumentCenter/View/3549).
+[Source: village resilience program](https://islamorada.fl.us/478/Sustainability-and-Resiliency) · [Assessment and metadata (PDF)](https://www.islamorada.fl.us/DocumentCenter/View/3549/Final-VA-Report-06252024-w-Appendices-A-C-F?bidId=).
 
 ### Fort Lauderdale — vulnerability-assessment communication, 2024
 
@@ -113,7 +113,7 @@ Earlier Clearview-era sources include the following studies. Their printed autho
 - [Rockledge stormwater sea-level-rise inundation assessment, June 2019 (PDF)](https://www.stetson.edu/other/iwer/media/Sea-Level%20Rise%20Inundation%20Assessment.pdf) — Stetson-hosted report names Jason M. Evans and Alex Clark as developers.
 - [Islamorada HAZUS coastal flooding assessment, September 2019 (PDF)](https://www.stetson.edu/other/iwer/media/HAZUS%20Coastal%20Flooding%20Assessment.pdf) — Stetson-hosted report names Jason M. Evans and Alex Clark.
 - [New Smyrna Beach coastal flood vulnerability assessment, 2019](https://www.researchgate.net/publication/333474436_Coastal_Flood_Vulnerability_Assessment_for_the_City_of_New_Smyrna_Beach_under_Current_and_Future_Conditions) — historical report author list includes Alex Clark.
-- [AAG annual meeting program, 2019](https://www.aag.org/aag-2019-dc-annual-meeting-pdf-program/) — Monroe County parcel-level Hazus-MH poster lists Alex Clark as a coauthor; Charles Abbatantuono is the designated presenter.
+- [AAG annual meeting program, 2019](https://www.aag.org/wp-content/uploads/2022/01/AAG_2019_DC_print_program.pdf) — Monroe County parcel-level Hazus-MH poster lists Alex Clark as a coauthor; Charles Abbatantuono is the designated presenter.
 
 ## Current open-source work
 
