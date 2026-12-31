@@ -1,6 +1,6 @@
 ---
 title: "Location-Based Games Explained: Quests, City Games & GPS Hunts — ZQM Labs"
-seo_title: "Location-Based Games Explained: Quests, City Games & GPS Hunts — ZQM Labs"
+seo_title: "Location-Based Games: Quests & City Hunts | ZQM Labs"
 h1: "Location-based games, explained"
 description: "What location quests, city games, outdoor escape games, and GPS treasure hunts actually are — how they differ, and which fits your group and occasion."
 breadcrumb: true

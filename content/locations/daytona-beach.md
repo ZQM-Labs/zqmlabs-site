@@ -2,7 +2,7 @@
 title: "Scavenger Hunt in Daytona Beach — ZQM Labs"
 seo_title: "Scavenger Hunt in Daytona Beach — ZQM Labs"
 h1: "Scavenger hunts in Daytona Beach, Florida"
-description: "Play a story-driven location quest in Daytona Beach, Florida — City Island, Beach Street, and the Riverfront Esplanade as settings to coordinate with the Lab. Free browser demo, current kit pricing; confirm venue and event arrangements."
+description: "Play a story-driven location quest in Daytona Beach, Florida — City Island, Beach Street, and the Riverfront Esplanade as settings to coordinate with the Lab. Free browser demo; paid kit checkout is currently unavailable. Confirm venue and event arrangements before planning."
 breadcrumb: true
 local_business:
   name: "ZQM Labs"
@@ -14,10 +14,10 @@ faq:
   - q: "Is there a fixed route in Daytona Beach?"
     a: "No. City Island, Beach Street, and the Riverfront Esplanade are settings the Lab can coordinate a quest around; the route, stops, and permissions are agreed for each event, not promised in advance."
   - q: "How much does a local quest cost?"
-    a: "Current published tier prices are Family Night $49, Community $199, Office Team $349 and Office Event $499. The former FAMILY25 discount has expired; see the tiers page for current purchase and event terms."
+    a: "Paid kit checkout is currently unavailable. Previous published reference amounts were Family Night $49, Community $199, Office Team $349 and Office Event $499; these are not active offers. The free browser demo remains available."
 ---
 
-> **Current Wisp kit availability:** The free demo remains playable, and paid kit options are listed on the [tiers page](/tiers/). The Halloween 2026 event window has ended; the FAMILY25 discount and historical fundraiser splits are not current offers. Confirm venue, event window and organizer responsibilities before announcing an event.
+> **Current Wisp kit availability:** The free demo remains playable; paid kit checkout is currently unavailable. The Halloween 2026 event window has ended. Prior published kit amounts are historical references, not active offers. Confirm any future event arrangements in writing before announcing an event.
 
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
 
@@ -35,16 +35,16 @@ Daytona suits group play well — visiting teams, company offsites, and family r
 
 Flat-fee Wisp kits use the same finished story for every buyer. Coordinating the setting, stop placement and permissions does not mean the story is customized. Review current kit contents and confirm the event arrangements with the Lab.
 
-## Current kit pricing and historical promotions
+## Paid kit availability and previous price references
 
-The prices below are the current published Wisp kit tiers. Venue suitability, event window and support arrangements still need confirmation; a purchase is not a hosted-event booking.
+Paid kit checkout is currently unavailable. The amounts below are previous published reference prices only; they are not active offers, and no purchase or event booking is available.
 
 ## Which tier fits which group
 
-- **Family Night — $49.** One household, one quest. The former FAMILY25 discount has expired; see the tiers page for current purchase and event terms.
-- **Community — $199.** Neighborhoods, HOAs, PTAs, churches, and community groups — unlimited families.
-- **Office Team — $349.** A team-building format for coworkers.
-- **Office Event — $499.** A larger company or organization-wide event.
+- **Family Night — previous reference: $49.** Historical format: one household.
+- **Community — previous reference: $199.** Historical format: neighborhoods, HOAs, PTAs, churches and community groups.
+- **Office Team — previous reference: $349.** Historical format: coworker teams and departments.
+- **Office Event — previous reference: $499.** Historical format: larger company or organization-wide groups.
 - **Youth Groups and Form-Your-Own.** Ask about current availability and pricing.
 
 See [scavenger hunt hosting tiers and pricing](/tiers/) for the full list, or [flat-fee pricing](/pricing/) for what each tier includes.
@@ -56,7 +56,7 @@ The free demo is playable now. A hosted local quest is by coordination — it is
 1. **Try the demo.** Play the [free browser demo](/games/hunt-for-wisps/play/?demo=1) so you know how a quest feels.
 2. **Contact the Lab.** Email [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com) with your group, your dates, the tier you are eyeing, and the area you have in mind.
 3. **Agree the details.** Route and stops, venue permissions, accessibility, the event window, and support are confirmed with the Lab before you announce anything.
-4. **Choose the appropriate kit.** Review the [current tiers](/tiers/) and purchase terms after confirming the event arrangements. Keep payment, delivered access and a hosted booking distinct.
+4. **Choose the appropriate kit.** Review the [hosting options and current status](/tiers/); paid kit checkout is currently unavailable. Keep payment, delivered access and a hosted booking distinct.
 
 ## Quick questions
 
@@ -64,7 +64,7 @@ The free demo is playable now. A hosted local quest is by coordination — it is
 
 **Is there a fixed route in Daytona Beach?** No. City Island, Beach Street, and the Riverfront Esplanade are settings the Lab can coordinate a quest around; the route, stops, and permissions are agreed for each event, not promised in advance.
 
-**How much does a local quest cost?** Current published tier prices are Family Night $49, Community $199, Office Team $349 and Office Event $499. The former FAMILY25 discount has expired; see the tiers page for current purchase and event terms.
+**How much does a local quest cost?** Paid kit checkout is currently unavailable. Previous published reference amounts were Family Night $49, Community $199, Office Team $349 and Office Event $499; these are not active offers. The free browser demo remains available.
 
 ## Check availability
 

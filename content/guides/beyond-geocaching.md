@@ -1,8 +1,8 @@
 ---
 title: "Beyond Geocaching: Group Treasure Hunts With a Story — ZQM Labs"
-seo_title: "Beyond Geocaching: Group Treasure Hunts With a Story — ZQM Labs"
+seo_title: "Beyond Geocaching: Group Quests | ZQM Labs"
 h1: "Beyond geocaching: group treasure hunts with a story"
-description: "Geocaching owns solo GPS treasure hunting. For a group that wants a story, a shared route, and one phone per team — a browser-based location quest, no app install."
+description: "Explore group treasure hunts with story, shared routes and teamwork beyond solo geocaching."
 breadcrumb: true
 faq:
   - q: "Is a location quest a replacement for geocaching?"

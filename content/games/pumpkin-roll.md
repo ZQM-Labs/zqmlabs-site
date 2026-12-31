@@ -1,6 +1,6 @@
 ---
 title: "The Great Pumpkin Roll"
-description: "The Great Pumpkin Roll is a family-friendly six-pumpkin scavenger hunt in development from ZQM Labs. Find the escaped pumpkins and return them before the festival."
+description: "The Great Pumpkin Roll is a family-friendly six-pumpkin scavenger hunt in development from ZQM Labs. Explore the concept and follow its status."
 url: /games/pumpkin-roll/
 status: "in-development"
 weight: 2

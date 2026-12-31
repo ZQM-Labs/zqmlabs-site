@@ -2,7 +2,7 @@
 title: "Birthday Scavenger Hunt Planning Guide — ZQM Labs"
 seo_title: "Birthday Scavenger Hunt Planning Guide — ZQM Labs"
 h1: "Plan a birthday scavenger hunt"
-description: "A complete guide to planning a birthday scavenger hunt: choosing the quest, group size and ages, timing, setup in about an hour, and weather and accessibility plans."
+description: "Plan a birthday scavenger hunt with age-appropriate clues, manageable group sizes, safe routes and a simple finish."
 breadcrumb: true
 faq:
   - q: "How much does a birthday scavenger hunt cost?"
