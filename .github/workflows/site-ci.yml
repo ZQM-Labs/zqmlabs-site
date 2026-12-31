@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22"
+      - name: Validate GIS inquiry contract (email-only until verified)
+        run: node --test tests/gis-inquiry-contract.test.cjs
       - name: Validate isolated Daily Geo Mystery prototype
         run: node --test tests/daily-geo-mystery.test.mjs
       - name: Install Hugo
