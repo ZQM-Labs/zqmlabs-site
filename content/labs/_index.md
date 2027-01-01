@@ -6,7 +6,7 @@ description: "ZQM Labs makes story-led location quests for any season. Play the 
 
 ## Six stops. One team. A story to finish
 
-ZQM Labs makes story-led location quests for families, teams and communities in any season — not just on a holiday. Follow Wisp through a scavenger hunt in your phone browser: Wisp's Lost Lanterns was the Halloween 2026 edition and now runs year-round, with the free demo playable any time and paid kits live for your own event window. Play with one phone per team, without installing an app. Four comfort levels run from Cozy Glow through Spooky and After Dark to Overdrive.
+ZQM Labs makes story-led location quests for families, teams and communities in any season — not just on a holiday. Follow Wisp through a scavenger hunt in your phone browser: Wisp's Lost Lanterns was the Halloween 2026 edition — that access window has ended and the quest now runs year-round — with the free demo playable any time and paid kits live for your own event window. Play with one phone per team, without installing an app. Four comfort levels run from Cozy Glow through Spooky and After Dark to Overdrive.
 
 {{< btn href="/games/hunt-for-wisps/play/?demo=1" text="Play the free Wisp demo" >}}
 
