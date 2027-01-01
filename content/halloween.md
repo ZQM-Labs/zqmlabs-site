@@ -9,7 +9,7 @@ description: "Explore the Halloween side of ZQM Labs, currently led by Wisp's Lo
 
 Halloween is an important creative world for ZQM Labs: a place for mysteries, lanterns, playful scares, puzzles, and shared adventures. This page collects Halloween experiences. It is one part of the Lab’s wider collection of community-centered games.
 
-**Past edition — Halloween 2026.** Wisp’s Lost Lanterns was ZQM Labs’ Halloween 2026 edition. The in-person activation has ended; the free browser demo stays live.
+**Past edition — Halloween 2026.** Wisp’s Lost Lanterns was ZQM Labs’ Halloween 2026 edition. The in-person activation has ended; the quest itself is evergreen — the free browser demo stays live year-round, and paid kits are live on the [hosting tiers page](/tiers/) for your own event window in any season.
 
 ![Archive shelf with rolled quest maps, a brass compass, and keepsakes from past editions](/img/past-editions-evergreen.webp)
 

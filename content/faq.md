@@ -24,9 +24,9 @@ faq:
       before announcing an event.
   - q: "Are global community features live?"
     a: >-
-      Do not assume features such as global leaderboards, player discovery,
-      multilingual support, or a centralized community platform are live
-      unless the relevant feature is explicitly announced and verified.
+      Leaderboards are live: each paid kit has its own live leaderboard, and
+      a global leaderboard is live as well. Do not assume player discovery or
+      a centralized community platform are live unless explicitly announced.
       Community participation currently includes published resources and
       opportunities to provide feedback or participate in playtesting where
       offered.
@@ -125,7 +125,7 @@ faq:
 <details>
 <summary>Is ZQM Labs only a Halloween game?</summary>
 
-No. ZQM Labs is the studio and home for a growing collection of community-centered games. **Wisp’s Lost Lanterns** was the Halloween 2026 edition. Other titles may use different themes, mechanics, audiences, and ways to play.
+No. ZQM Labs makes location quests for any season. **Wisp’s Lost Lanterns** was the Halloween 2026 edition, and the same quest is playable year-round — free demo any time, paid kits live for your own event window. Other titles may use different themes, mechanics, audiences, and ways to play.
 
 </details>
 
@@ -146,7 +146,7 @@ The studio's creative direction is global, and the current browser demo can be e
 <details>
 <summary>Are global community features live?</summary>
 
-Do not assume features such as global leaderboards, player discovery, multilingual support, or a centralized community platform are live unless the relevant feature is explicitly announced and verified. Community participation currently includes published resources and opportunities to provide feedback or participate in playtesting where offered.
+Leaderboards are live: each paid kit has its own live leaderboard, and a global leaderboard is live as well. Do not assume player discovery or a centralized community platform are live unless explicitly announced. Community participation currently includes published resources and opportunities to provide feedback or participate in playtesting where offered.
 
 </details>
 

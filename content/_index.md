@@ -2,7 +2,7 @@
 title: "ZQM Computing and ZQM Labs"
 seo_title: "GIS Services & Location Games | ZQM Computing + ZQM Labs"
 h1: "GIS work you can inspect. Games you can play."
-description: "Independent GIS services from ZQM Computing — map production, spatial data QA, workflow automation and Web GIS. Story-led browser quests from ZQM Labs. Explore the work or play the free Wisp demo."
+description: "Independent GIS services from ZQM Computing — map production, spatial data QA, workflow automation and Web GIS. Story-led location quests from ZQM Labs, playable year-round. Explore the work or play the free Wisp demo."
 ---
 
 ## GIS work you can inspect
@@ -30,14 +30,14 @@ Every engagement is scoped and priced after review. First reply within one busin
 
 ## A story you walk through
 
-ZQM Labs makes six-stop location quests for families, teams and communities. Play Wisp's Lost Lanterns in a phone browser: one phone per team, no app to install. Choose from four comfort levels, from Cozy Glow to Overdrive.
+ZQM Labs makes six-stop location quests for families, teams and communities — story-led scavenger hunts you host in any season, not just on a holiday. Play Wisp's Lost Lanterns, the Halloween 2026 edition that now runs year-round, in a phone browser: one phone per team, no app to install. Choose from four comfort levels, from Cozy Glow to Overdrive.
 
-Start with the [free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1), then explore [ZQM Labs](/labs/). For paid kits, review the existing [hosting tiers and current terms](/tiers/). The [games directory](/games/) distinguishes the playable demo from information pages and [past editions](/halloween/).
+Start with the [free Wisp browser demo](/games/hunt-for-wisps/play/?demo=1) — playable year-round — then explore [ZQM Labs](/labs/). Paid kit checkout is live: review the [hosting tiers](/tiers/) and buy a kit for your own event window. The [games directory](/games/) distinguishes the playable demo from information pages and [past editions](/halloween/).
 
 ## Start with the right conversation
 
 **GIS project:** describe the map, dataset or recurring workflow you need, your deadline and the intended reviewer. [Discuss a Computing project](/computing/inquiry/).
 
-**Game or event:** try the demo and review the [organizer information](/organizers/). A playable demo does not establish event availability.
+**Game or event:** try the demo, review the [organizer information](/organizers/), and buy a kit on the [hosting tiers page](/tiers/) when you are ready to host.
 
 Both brands are based in New Smyrna Beach, Florida. GIS engagements and Labs hosting have separate scopes and terms.
