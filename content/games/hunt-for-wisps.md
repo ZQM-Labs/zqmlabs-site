@@ -41,7 +41,7 @@ The demo shows the quest format; a paid kit adds printable signs, team access co
 
 ## What the paid kit adds
 
-The paid kit includes printable QR signs for six stops, team access codes, a one-page organizer guide, printable finisher badges, a live per-kit leaderboard, and remote support through your agreed event window. One-time prices: Family Night $49, Community $199, Office Team $349, and Office Event $499. The Halloween 2026 access window has ended and **paid-kit checkout is live** — buy your kit on the [hosting tiers page](/tiers/) for your own event window, any time of year; kit access details are emailed to you after checkout. Coordinate your date, route, venue and support arrangements with the Lab before announcing an event.
+The paid kit includes printable QR signs for six stops, team access codes, a one-page organizer guide, printable finisher badges, a live per-kit leaderboard, and remote support through your agreed event window. One-time prices: Family Night $49, Community $199, Office Team $349, and Office Event $499. The Halloween 2026 access window has ended and **paid-kit checkout is live** — buy your kit on the [hosting tiers page](/tiers/) for your own event window, any time of year; kit access details are emailed to you after checkout. Confirm your date, route, venue and support arrangements with the Lab before announcing an event; reply times are not guaranteed.
 
 Planning a dated event? [Contact the Lab](/contact/) with your group, your date, and the area you have in mind, and the Lab will tell you what is possible before you announce anything.
 
