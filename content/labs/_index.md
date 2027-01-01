@@ -18,7 +18,7 @@ ZQM Labs makes story-led location quests for families, teams and communities in 
 2. Choose a comfort level and work through the six stops.
 3. Review the [hosting tiers and current terms](/tiers/) if you want a kit for your group.
 
-Paid kit checkout is live on the [hosting tiers page](/tiers/); coordinate your event window and venue with the Lab before announcing your event. The [games directory](/games/) identifies the playable demo, information pages and past editions.
+Paid kit checkout is live on the [hosting tiers page](/tiers/). The demo does not confirm host availability for a specific date or venue; coordinate your event window and venue with the Lab before announcing your event. The [games directory](/games/) identifies the playable demo, information pages and past editions.
 
 ## Planning for a family, team or community?
 
