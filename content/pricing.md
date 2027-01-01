@@ -80,7 +80,7 @@ These are current Wisp's Lost Lanterns offers, not universal prices for every fu
 
 <!-- coderabbit-ai-generated-section:v1:fae7767cc7669cb85e71c7bf733292db6ffa34ca7bb1717cf7fe0dad698a92d2 -->
 
-The published kit does not include custom story writing or onsite facilitation. Leaderboard availability was not verified; confirm any scoring needs with the Lab. Language options depend on the current published player, and some translations may be incomplete. Test the needed format before planning the event.
+The published kit does not include custom story writing or onsite facilitation. A live per-kit leaderboard is included: teams appear on your kit's board as they play, and a global leaderboard is live as well. Language options depend on the current published player, and some translations may be incomplete. Test the needed format before planning the event.
 
 <!-- /coderabbit-ai-generated:v1 -->
 
@@ -111,7 +111,7 @@ Use the [scavenger hunt apps and kits comparison](/compare/scavenger-hunt-apps/)
 
 ## Seasonal editions and availability
 
-The Halloween 2026 activation is a past edition. Its October 30–November 1, 2026 event window has ended. Current kits use the Wisp's Lost Lanterns story with an agreed event window. The Great Pumpkin Roll and The Snowflake Secret are **in development**, not separately playable releases or included alternative editions. Confirm current arrangements before making plans.
+ZQM Labs sells location quests you can host in any season. Wisp's Lost Lanterns was the Halloween 2026 edition — that October 30–November 1, 2026 activation is a past edition — and the same six-stop quest is available year-round: play the free demo any time, and buy a kit for your own event window whenever your group is ready. The Great Pumpkin Roll and The Snowflake Secret are **in development**, not separately playable releases or included alternative editions.
 
 ## Historical fundraiser example
 

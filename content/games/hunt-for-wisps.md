@@ -2,13 +2,15 @@
 title: "Play the Free Scavenger Hunt Demo — Hunt for Wisps · ZQM Labs"
 seo_title: "Play the Free Scavenger Hunt Demo — Hunt for Wisps · ZQM Labs"
 h1: "Play the free scavenger hunt demo"
-description: "Play the free Wisp's Lost Lanterns browser demo — the full six-stop scavenger hunt with four scare levels. No app, no kit, no code needed."
+description: "Play the free Wisp's Lost Lanterns browser demo year-round — the full six-stop location quest with four scare levels. No app, no kit, no code needed. Paid kits are live for your own event."
 layout: "game"
 status: "playable-demo"
 weight: 1
 ---
 
 ## The story
+
+Wisp's Lost Lanterns was ZQM Labs' **Halloween 2026 edition**. The Halloween access window has ended, and the quest itself is evergreen: the free demo is playable year-round, and paid kits are live for your own event window in any season.
 
 Wisp — a small, wandering will-o'-the-wisp, and Dr. Z's escaped first creation — has lost her six glow lanterns, the lights that show her the way home. Without them she flickers like a dying candle. Teams become Lantern Keepers: follow the trail across six stops, solve the puzzle at each, and relight one lantern at a time. Every lantern relit makes Wisp brighter and braver — and when all six burn, the quest ends in the Lantern Parade, where Wisp lights your way home too.
 
@@ -26,7 +28,7 @@ Meet the creatures first in [Z's Zoo](https://zoo.zqmlabs.com), the official bes
 
 The demo runs in your browser and does not require a paid kit or access code. Choose a team name, start the hunt, and select a scare level. Progress is stored on the current device.
 
-This is a software demo, not proof that a paid kit is orderable or that a physical route has been approved for an event. The published demo content and available features may differ from a field-tested, organizer-configured kit.
+The demo shows the quest format; a paid kit adds printable signs, team access codes and organizer materials for your own route and event window. Demo content may differ from an organizer-configured kit.
 
 ## What to expect
 
@@ -35,11 +37,11 @@ This is a software demo, not proof that a paid kit is orderable or that a physic
 - Six lantern stops and four selectable scare levels.
 - A built-in demo mode that does not require the production game backend.
 
-**Planning an event?** Review the [hosting options](/tiers/) and coordinate with ZQM Labs on current availability, kit contents, venue requirements, pricing, and fulfillment before announcing your event.
+**Planning an event?** Paid kit checkout is live — review the [hosting options](/tiers/), buy the kit that fits your group, and coordinate your event window, venue and support arrangements with ZQM Labs before announcing your event.
 
 ## What the paid kit adds
 
-The published paid-kit offer describes printable QR signs for six stops, team access codes, a one-page organizer guide, printable finisher badges, and remote support through an agreed event window. The listed one-time prices remain Family Night $49, Community $199, Office Team $349, and Office Event $499. The Halloween 2026 access window has ended and paid-kit checkout is paused. No new event entitlement, delivery, or support is currently available for purchase. Confirm future kit, date, route, venue, and fulfillment arrangements with the Lab before announcing an event.
+The paid kit includes printable QR signs for six stops, team access codes, a one-page organizer guide, printable finisher badges, a live per-kit leaderboard, and remote support through your agreed event window. One-time prices: Family Night $49, Community $199, Office Team $349, and Office Event $499. The Halloween 2026 access window has ended and **paid-kit checkout is live** — buy your kit on the [hosting tiers page](/tiers/) for your own event window, any time of year; kit access details are emailed to you after checkout. Confirm your date, route, venue and support arrangements with the Lab before announcing an event; reply times are not guaranteed.
 
 Planning a dated event? [Contact the Lab](/contact/) with your group, your date, and the area you have in mind, and the Lab will tell you what is possible before you announce anything.
 

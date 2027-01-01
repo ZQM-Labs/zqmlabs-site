@@ -1,12 +1,12 @@
 ---
 title: "ZQM Labs — Story-Driven Location Games"
 seo_title: "ZQM Labs | Story-Led Scavenger Hunts & Browser Games"
-description: "Play the free Wisp's Lost Lanterns browser demo: six stops, one phone per team, no app to install. Explore hosting information and current game status."
+description: "ZQM Labs makes story-led location quests for any season. Play the free Wisp's Lost Lanterns demo year-round, or buy a kit for your own event — checkout is live."
 ---
 
 ## Six stops. One team. A story to finish
 
-Follow Wisp through a story-led scavenger hunt in your phone browser. Play with one phone per team, without installing an app. Four comfort levels run from Cozy Glow through Spooky and After Dark to Overdrive.
+ZQM Labs makes story-led location quests for families, teams and communities in any season — not just on a holiday. Follow Wisp through a scavenger hunt in your phone browser: Wisp's Lost Lanterns was the Halloween 2026 edition and now runs year-round, with the free demo playable any time and paid kits live for your own event window. Play with one phone per team, without installing an app. Four comfort levels run from Cozy Glow through Spooky and After Dark to Overdrive.
 
 {{< btn href="/games/hunt-for-wisps/play/?demo=1" text="Play the free Wisp demo" >}}
 
@@ -18,7 +18,7 @@ Follow Wisp through a story-led scavenger hunt in your phone browser. Play with 
 2. Choose a comfort level and work through the six stops.
 3. Review the [hosting tiers and current terms](/tiers/) if you want a kit for your group.
 
-The demo does not confirm host availability, event dates or a future in-person edition. The [games directory](/games/) identifies the playable demo, information pages and past editions.
+Paid kit checkout is live on the [hosting tiers page](/tiers/). The demo does not confirm host availability for a specific date or venue; coordinate your event window and venue with the Lab before announcing your event. The [games directory](/games/) identifies the playable demo, information pages and past editions.
 
 ## Planning for a family, team or community?
 

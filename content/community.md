@@ -48,7 +48,7 @@ Before contributing, follow the instructions in the relevant repository. Contrib
 
 - **Accessible participation:** explain device and participation requirements, and consider different abilities and environments.
 - **Local context:** make clear what organizers can adapt and what requires permission, support, or a change to the game.
-- **Privacy and safety:** do not assume that public leaderboards, accounts, location tracking, or social features are available or appropriate.
+- **Privacy and safety:** a live per-kit leaderboard and a global leaderboard are included for paid kits; do not assume that accounts, location tracking, or social features beyond the leaderboard are available or appropriate, and agree any score-sharing beyond the board with your group first.
 - **Honest status:** distinguish released games from demos, playtests, and work in progress.
 - **Feedback that matters:** document issues clearly and communicate what has or has not been incorporated.
 

@@ -1,8 +1,8 @@
 ---
 title: "Scavenger Hunt Kits for Families, Communities & Teams — ZQM Labs"
 seo_title: "Scavenger Hunt Kits for Families, Communities & Teams — ZQM Labs"
-h1: "Wisp hosting tiers — buy your kit"
-description: "Ready-made Wisp scavenger hunt kits for families, communities and office teams: browser-based play, no app installation, and published one-time hosting tiers."
+h1: "Location quest hosting tiers — buy your kit"
+description: "Ready-made location quest kits for families, communities and office teams, any time of year: browser-based play, no app installation, and published one-time hosting tiers. Checkout is live."
 products:
   - name: "Family Night"
     price: 49
@@ -28,13 +28,13 @@ Looking for a **ready-made scavenger hunt kit** rather than a scavenger hunt app
 
 [Try the free browser demo](/games/hunt-for-wisps/play/?demo=1) · [Compare scavenger hunt apps and kits](/compare/scavenger-hunt-apps/) · [Read the no-app hosting guide](/guides/host-your-first-scavenger-hunt/).
 
-These packages describe **Wisp’s Lost Lanterns**, the Halloween 2026 experience. They are not universal pricing for every ZQM Labs game; future titles may have different formats, access models, and prices.
+These packages host **Wisp’s Lost Lanterns** — ZQM Labs’ Halloween 2026 edition, now an evergreen location quest you can run in any season for your own event window. They are not universal pricing for every ZQM Labs game; future titles may have different formats, access models, and prices.
 
 **Paid kit checkout is live.** Buy your kit below — a one-time flat fee for your event window. After checkout, your kit access details are emailed to you. The Halloween 2026 window ran October 30–November 1, 2026 and has ended; kits are now available for your own event window.
 
-## Waitlist for the next edition
+## Waitlist for The Snowflake Secret
 
-Kits for the next edition aren't on sale yet — the games stay live, and the free demo remains playable. Join the waitlist and we'll email you when the next edition launches.
+The Snowflake Secret, a winter edition in development, is not on sale yet. Wisp's Lost Lanterns kits above are live now, and the free demo remains playable year-round. Join the Snowflake waitlist and we'll email you when that edition launches.
 
 {{< waitlist game="snowflake-secret" source="tiers" >}}
 

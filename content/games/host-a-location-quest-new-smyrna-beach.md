@@ -63,7 +63,7 @@ A scavenger hunt works wherever you have permission to set six stops — a beach
 
 1. **Play the demo.** Try the [free browser demo](/games/hunt-for-wisps/play/?demo=1) with your group in mind.
 2. **Email the Lab.** Write to [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com) with your group, your date, and the area you have in mind.
-3. **Confirm before you announce.** The Lab will tell you what is possible — kit, date, route, venue and fulfillment — before you announce anything. Future event dates, paid fulfillment and organizer support require separate confirmation; reply times are not guaranteed.
+3. **Confirm before you announce.** Paid kit checkout is live on the [hosting tiers page](/tiers/) for your own event window, any time of year. Coordinate your date, route, venue and support arrangements with the Lab before you announce anything; reply times are not guaranteed.
 
 ## Contact
 
