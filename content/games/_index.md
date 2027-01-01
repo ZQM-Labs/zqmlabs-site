@@ -15,7 +15,7 @@ ZQM Labs is the portfolio name under which Alex Zelenski offers games and intera
 
 [Play the free browser demo](/games/hunt-for-wisps/play/?demo=1) · [Game details and availability](/games/hunt-for-wisps/)
 
-**Playable browser demo, year-round** · Evergreen location quest (Halloween 2026 edition) · Paid kits live
+**Playable browser demo, year-round** · Evergreen location quest (Halloween 2026 past edition) · Paid kits live
 Wisp — a small, wandering will-o'-the-wisp, and Dr. Z's escaped first creation — has lost her six glow lanterns, the lights that show her the way home. Without them she flickers like a dying candle. Teams become Lantern Keepers: follow the trail across six stops, solve the puzzle at each, and relight one lantern at a time. Every lantern relit makes Wisp brighter and braver — and when all six burn, the quest ends in the Lantern Parade, where Wisp lights your way home too.
 
 Meet the creatures first in [Z's Zoo](https://zoo.zqmlabs.com), the official bestiary of Wisp's Lost Lanterns.
