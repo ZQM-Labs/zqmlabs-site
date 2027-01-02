@@ -6,19 +6,19 @@ description: "Ready-made location quest kits for families, communities and offic
 products:
   - name: "Family Night"
     price: 49
-    url: "https://buy.stripe.com/28E14p9hV23bgNA5Fv9bO03"
+    url: "https://buy.stripe.com/5kQ28talZ8rz2WKgk99bO05"
     description: "One household; six-stop quest with printable signs, puzzles and hints."
   - name: "Community"
     price: 199
-    url: "https://buy.stripe.com/28E6oJeCf0Z740Od7X9bO00"
+    url: "https://buy.stripe.com/4gM6oJ51F37feFsgk99bO06"
     description: "Neighborhoods, HOAs, PTAs and community groups; unlimited families."
   - name: "Office Team"
     price: 349
-    url: "https://buy.stripe.com/14AcN78dR7nvbtg5Fv9bO01"
+    url: "https://buy.stripe.com/8x2fZj51FcHP0OCgk99bO07"
     description: "Coworker team-building package for company teams and departments."
   - name: "Office Event"
     price: 499
-    url: "https://buy.stripe.com/fZu14p8dR7nveFs0lb9bO02"
+    url: "https://buy.stripe.com/bJe8wR2Tx5fn2WK0lb9bO08"
     description: "Larger company or organization-wide event package."
 ---
 
@@ -50,23 +50,23 @@ The Great Pumpkin Roll and The Snowflake Secret remain **in development**. They 
 
 ## 🏠 Family Night — $49 flat
 
-A six-stop quest for one household, including printable signs, puzzles and hints. [Buy Family Night](https://buy.stripe.com/28E14p9hV23bgNA5Fv9bO03). Your kit is usable as soon as checkout delivers it.
+A six-stop quest for one household, including printable signs, puzzles and hints. [Buy Family Night](https://buy.stripe.com/5kQ28talZ8rz2WKgk99bO05). Your kit is usable as soon as checkout delivers it.
 
 The earlier code **FAMILY25** was a Halloween 2026 promotion and is no longer valid. Family Night is $49 at checkout.
 
 ## 🏘️ Community — $199 flat
 
-A neighborhood, HOA, PTA, church or community-group format for unlimited families during your event window. [Buy Community](https://buy.stripe.com/28E6oJeCf0Z740Od7X9bO00). Your kit is usable as soon as checkout delivers it.
+A neighborhood, HOA, PTA, church or community-group format for unlimited families during your event window. [Buy Community](https://buy.stripe.com/4gM6oJ51F37feFsgk99bO06). Your kit is usable as soon as checkout delivers it.
 
 The prior fundraiser split was an illustration, not a current offer or payout commitment. Any fundraiser arrangement needs written scope and terms before promotion.
 
 ## 🏢 Office Team — $349 flat
 
-**Office scavenger hunt kit for team building.** A team-building format for coworkers. [Buy Office Team](https://buy.stripe.com/14AcN78dR7nvbtg5Fv9bO01). Confirm group size, mechanics, and availability with the Lab before announcing an event.
+**Office scavenger hunt kit for team building.** A team-building format for coworkers. [Buy Office Team](https://buy.stripe.com/8x2fZj51FcHP0OCgk99bO07). Confirm group size, mechanics, and availability with the Lab before announcing an event.
 
 ## 🎪 Office Event — $499 flat
 
-**Team-building scavenger hunt for a larger workplace group.** A package for a larger company or organization-wide event. [Buy Office Event](https://buy.stripe.com/fZu14p8dR7nveFs0lb9bO02). Confirm group size, mechanics, and availability with the Lab before announcing an event.
+**Team-building scavenger hunt for a larger workplace group.** A package for a larger company or organization-wide event. [Buy Office Event](https://buy.stripe.com/bJe8wR2Tx5fn2WK0lb9bO08). Confirm group size, mechanics, and availability with the Lab before announcing an event.
 
 ## 🧭 Youth Groups and 🎉 Form-Your-Own
 

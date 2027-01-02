@@ -15,10 +15,10 @@ const pricingSource = file("content/pricing.md");
 const tierOutput = file("public/tiers/index.html");
 const pricingOutput = file("public/pricing/index.html");
 const VERIFIED = [
-  { name: "Family Night", price: 49, url: "https://buy.stripe.com/28E14p9hV23bgNA5Fv9bO03" },
-  { name: "Community", price: 199, url: "https://buy.stripe.com/28E6oJeCf0Z740Od7X9bO00" },
-  { name: "Office Team", price: 349, url: "https://buy.stripe.com/14AcN78dR7nvbtg5Fv9bO01" },
-  { name: "Office Event", price: 499, url: "https://buy.stripe.com/fZu14p8dR7nveFs0lb9bO02" }
+  { name: "Family Night", price: 49, url: "https://buy.stripe.com/5kQ28talZ8rz2WKgk99bO05" },
+  { name: "Community", price: 199, url: "https://buy.stripe.com/4gM6oJ51F37feFsgk99bO06" },
+  { name: "Office Team", price: 349, url: "https://buy.stripe.com/8x2fZj51FcHP0OCgk99bO07" },
+  { name: "Office Event", price: 499, url: "https://buy.stripe.com/bJe8wR2Tx5fn2WK0lb9bO08" }
 ];
 
 test("live offer identities and prices match the verified Stripe links", () => {
