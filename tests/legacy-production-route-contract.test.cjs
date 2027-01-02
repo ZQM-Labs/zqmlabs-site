@@ -149,10 +149,10 @@ test("pricing retains inquiry route, historical prices, and planned-season label
     "An unverified leaderboard must not be listed as an included feature");
   assert.match(pricing, /href=(?:"|)\/tiers\//i);
   const tiers = fs.readFileSync(artifact("/tiers/"), "utf8");
-  assert.match(tiers, /https:\/\/buy\.stripe\.com\/28E14p9hV23bgNA5Fv9bO03/i, "Family Night must link to its verified Stripe payment link");
-  assert.match(tiers, /https:\/\/buy\.stripe\.com\/28E6oJeCf0Z740Od7X9bO00/i, "Community must link to its verified Stripe payment link");
-  assert.match(tiers, /https:\/\/buy\.stripe\.com\/14AcN78dR7nvbtg5Fv9bO01/i, "Office Team must link to its verified Stripe payment link");
-  assert.match(tiers, /https:\/\/buy\.stripe\.com\/fZu14p8dR7nveFs0lb9bO02/i, "Office Event must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/5kQ28talZ8rz2WKgk99bO05/i, "Family Night must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/4gM6oJ51F37feFsgk99bO06/i, "Community must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/8x2fZj51FcHP0OCgk99bO07/i, "Office Team must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/bJe8wR2Tx5fn2WK0lb9bO08/i, "Office Event must link to its verified Stripe payment link");
   assert.doesNotMatch(tiers, /Paid kit checkout is paused/i);
   assert.doesNotMatch(pricing, /checkout is paused/i);
   assert.match(tiers, /href=(?:"|)\/contact\//i);
