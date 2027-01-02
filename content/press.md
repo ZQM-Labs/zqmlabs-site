@@ -23,8 +23,11 @@ description: "Press and media resources for ZQM Labs and Z's Quests & Mischief: 
 ## The one-line pitch
 
 ZQM Labs develops browser-based scavenger-hunt experiences for communities,
-offices, and groups. The Wisp's Lost Lanterns browser demo is available;
-organizer-hosted events require separate confirmation of availability and terms.
+offices, and groups. The Wisp's Lost Lanterns browser demo is available for
+free at [the demo page](/games/hunt-for-wisps/play/?demo=1); paid kits are available through the [hosting tiers](/tiers/). Other named seasonal titles
+are not listed as separately playable releases, and no specific event dates
+or availability windows are confirmed. Organizer-hosted events require
+separate confirmation of availability and terms.
 
 ## The longer pitch
 

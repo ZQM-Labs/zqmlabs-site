@@ -62,7 +62,7 @@ disableKinds = ["taxonomy", "term"]
   url = "/locations/"
   weight = 36
 [[menus.main]]
-  name = "Resources"
+  name = "Open Shelves"
   url = "/patterns/"
   weight = 38
 [[menus.main]]

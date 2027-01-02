@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff7ea">
-{{- $isComputing := hasPrefix .RelPermalink "/computing/" -}}
+{{- $isComputing := or (hasPrefix .RelPermalink "/computing/") (hasPrefix .RelPermalink "/observatory/") -}}
 {{- $brandName := cond .IsHome "ZQM Computing + ZQM Labs" (cond $isComputing "ZQM Computing" "ZQM Labs") -}}
 {{- $seoTitle := .Params.seo_title -}}
 {{- if not $seoTitle -}}
@@ -38,7 +38,7 @@
 {{ dict "@context" "https://schema.org" "@type" "Organization" "name" "ZQM Labs" "url" ("labs/" | absURL) "description" .Site.Params.description "logo" ("img/logo-primary-evergreen.webp" | absURL) "sameAs" (slice "https://github.com/ZQM-Labs") | jsonify | safeJS }}
 {{ end }}
 </script>
-{{ if $isComputing }}{{ partial "professional-service-schema.html" . }}{{ end }}
+{{ if hasPrefix .RelPermalink "/computing/" }}{{ partial "professional-service-schema.html" . }}{{ end }}
 {{ partial "professional-profile-schema.html" . }}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <style>
@@ -113,6 +113,7 @@
   nav.mainnav a{margin:0;padding:6px 0}
   main{overflow-wrap:break-word}
 </style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b6b65d9d19874aa2a4a7782d4507e22e"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body class="{{ if .IsHome }}home{{ else if $isComputing }}computing{{ else }}labs{{ end }}">
 <a class="skip-link" href="#main-content">Skip to main content</a>

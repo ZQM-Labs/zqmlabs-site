@@ -1,5 +1,5 @@
 ---
-title: "Wisps Tracker — live event dashboard"
+title: "Wisps Tracker — companion organizer tool"
 description: "Wisps Tracker is a companion organizer-dashboard capability for Hunt for Wisps events; access and availability must be confirmed with ZQM Labs."
 status: "tool"
 weight: 3
@@ -19,4 +19,4 @@ Wisps Tracker is a companion organizer-dashboard capability for Hunt for Wisps. 
 
 ## Try it
 
-Do not assume the dashboard is live or publicly self-service. Contact ZQM Labs to confirm whether it is available for a specific event.
+Do not assume the dashboard is live or publicly self-service. There is no public live dashboard. Contact ZQM Labs to confirm whether it is available for a specific event.

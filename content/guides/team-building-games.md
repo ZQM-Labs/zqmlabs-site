@@ -11,9 +11,24 @@ faq:
     a: "Plan for one phone per team. Office Team ($349) and Office Event ($499) are the published workplace tiers; confirm the supported headcount, team format, venue and event window with the Lab before announcing an event."
   - q: "What if it rains?"
     a: "Agree weather, cancellation and any rescheduling arrangements before the event. Do not assume an automatic extension or a permitted indoor fallback; confirm the available options with the Lab."
+  - q: "Do players need to install an app?"
+    a: >-
+      No. ZQM Labs quests run in a phone browser — no app to install, one
+      phone per team. There is nothing for IT to approve.
+  - q: "How much does an office scavenger hunt cost?"
+    a: >-
+      Office Team $349 or Office Event $499 — one flat price for the whole
+      team, no per-player charge. The price does not grow with the headcount.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
+
+## Scavenger hunt for an office party — no app, flat price
+
+Office Team $349 or Office Event $499 — one flat price for the whole team, no per-person charge, no app to
+install, and nothing for IT to approve. One printed kit plus phones: teams play a six-stop story on one route,
+outdoors at any venue.
 
 ## Four formats, compared fairly
 
@@ -71,3 +86,46 @@ ZQM Labs is based in New Smyrna Beach, Volusia County, Florida. Local quests are
 ## Choose a kit and confirm arrangements
 
 Start with the [Office tiers](/tiers/) and [flat-fee pricing](/pricing/), then [contact the Lab](/contact/) with your team size, your dates, and your venue. The Lab will confirm the format, the price, and the event window before you announce anything.
+
+## Questions about office team building
+
+<details>
+<summary>How long does a ZQM Labs team-building quest take to set up?</summary>
+
+Setup depends on the kit, venue and agreed format. Review the current kit instructions and confirm the event
+window, stop placement and permissions before preparing the event. A flat-fee kit supplies a ready-made story
+rather than custom authorship or onsite facilitation.
+
+</details>
+
+<details>
+<summary>What group sizes work?</summary>
+
+Plan for one phone per team. Office Team ($349) and Office Event ($499) are the published workplace tiers;
+confirm the supported headcount, team format, venue and event window with the Lab before announcing an event.
+
+</details>
+
+<details>
+<summary>What if it rains?</summary>
+
+Agree weather, cancellation and any rescheduling arrangements before the event. Do not assume an automatic
+extension or a permitted indoor fallback; confirm the available options with the Lab.
+
+</details>
+
+<details>
+<summary>Do players need to install an app?</summary>
+
+No. ZQM Labs quests run in a phone browser — no app to install, one phone per team. There is nothing for IT
+to approve.
+
+</details>
+
+<details>
+<summary>How much does an office scavenger hunt cost?</summary>
+
+Office Team $349 or Office Event $499 — one flat price for the whole team, no per-player charge. The price
+does not grow with the headcount.
+
+</details>

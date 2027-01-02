@@ -88,11 +88,18 @@ test("production player and origin security contract stay byte-identical in prev
     // basemap.nationalmap.gov added to connect-src so MapLibre's
     // fetch()-based raster tiles load live. worker-src blob:,
     // img-src nationalmap + frame-ancestors mischief unchanged.
-    ["_headers", "af5cdc1ec384b50224a93ee6b94d967d05d210f5faa5937d548db2c98e55d531"],
+    // Re-pinned 2026-11-27 (analytics beacon: script-src
+    // static.cloudflareinsights.com + connect-src cloudflareinsights.com).
+    // Re-pinned 2026-12-31 (drift-fix 4b, Alex approved): player sync pin
+    // 739a8490 -> edfb7764; PLAYER_SOURCE_SHA/app.js/sw.js hashes refreshed
+    // to the synced canonical player at that revision.
+    // Re-pinned 2026-11-22 (PR #165 GeoPackage MIME + PR #167 caching headers
+    // and sample-data cache): the merged _headers carries both changes.
+    ["_headers", "0befd0340483f0da63141f6071b947c2a90691949e080deb32f612bac50d0ffb"],
     ["_redirects", "a86219edab4a9afd594efa36ea59a06dc15a51ab9f19db10ec3178fa05695dd2"],
-    ["games/hunt-for-wisps/play/PLAYER_SOURCE_SHA", "25d80eb3e9d75e832564ca75d13343d7e8a6ff6dac6cc22cedc9107343649fec"],
-    ["games/hunt-for-wisps/play/app.js", "c90925ae9c43da99a2445ef0b45513c1970641d65843c24a5f7e1c1d3d68df45"],
-    ["games/hunt-for-wisps/play/sw.js", "8acc600009cfc4e7bdc0b3c7765efb1a0497aedaa93f21561f1bee37481f54b9"]
+    ["games/hunt-for-wisps/play/PLAYER_SOURCE_SHA", "9e36aff6db0b128314264b80c1f4037d00d584e1706317fb2bf2a991edd5767b"],
+    ["games/hunt-for-wisps/play/app.js", "c6741a45701084288b246c719dc8b7ccd79f470f9b3c6729efd0d61302bd68a8"],
+    ["games/hunt-for-wisps/play/sw.js", "0a41cb645e9bb4978af63d3bc7e247de4a44a2d5927a92b3e48162b2421f94fe"]
   ]);
   for (const [file, expected] of hashes) {
     const artifact = path.join(root, file);
@@ -142,17 +149,16 @@ test("pricing retains inquiry route, historical prices, and planned-season label
     "An unverified leaderboard must not be listed as an included feature");
   assert.match(pricing, /href=(?:"|)\/tiers\//i);
   const tiers = fs.readFileSync(artifact("/tiers/"), "utf8");
-  // The connected live Stripe account marked all four advertised links inactive
-  // as of 2026-11-16. Route-level truth must not regress to dead payment CTAs.
-  assert.doesNotMatch(tiers, /buy[.]stripe[.]com/i, "Inactive purchase links must not render");
-  assert.doesNotMatch(pricing, /buy[.]stripe[.]com/i, "Pricing must remain inquiry-only");
-  assert.match(tiers, /Paid kit checkout is currently unavailable/i);
-  assert.match(pricing, /paid checkout is currently unavailable/i);
-  assert.doesNotMatch(tiers, /schema[.]org[/]InStock|"@type" *: *"Product"/i);
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/5kQ28talZ8rz2WKgk99bO05/i, "Family Night must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/4gM6oJ51F37feFsgk99bO06/i, "Community must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/8x2fZj51FcHP0OCgk99bO07/i, "Office Team must link to its verified Stripe payment link");
+  assert.match(tiers, /https:\/\/buy\.stripe\.com\/bJe8wR2Tx5fn2WK0lb9bO08/i, "Office Event must link to its verified Stripe payment link");
+  assert.doesNotMatch(tiers, /Paid kit checkout is paused/i);
+  assert.doesNotMatch(pricing, /checkout is paused/i);
   assert.match(tiers, /href=(?:"|)\/contact\//i);
   assert.match(tiers, /Halloween 2026 (?:event )?window/i);
   assert.match(tiers, /FAMILY25/);
   assert.match(tiers, /refund/i);
-  assert.doesNotMatch(tiers, /Your kit is usable as soon as checkout delivers it|Checkout is live/i);
+  assert.match(tiers, /Your kit is usable as soon as checkout delivers it/i);
   assert.doesNotMatch(pricing, /<form\b/i, "Pricing should not add a new payment or intake form");
 });

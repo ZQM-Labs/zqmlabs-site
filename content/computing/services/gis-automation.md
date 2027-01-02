@@ -4,8 +4,26 @@ seo_title: "GIS Workflow Automation & Spatial ETL Services | ZQM Computing"
 description: "Scope a GIS workflow audit or spatial ETL pilot for recurring cleanup, format conversion and PostGIS imports. Get QA evidence, code and an operator handoff."
 service_type: "GIS workflow automation and spatial ETL"
 breadcrumb_title: "GIS workflow automation"
+lastmod: 2026-11-21
+faq:
+  - q: "What GIS work is worth automating?"
+    a: >-
+      If the same clicks happen every week, or across dozens of files, or
+      for every project, automate it. If it is a one-off, do not. The test
+      is repetition: repeat frequency, file count, and project count.
+  - q: "How much does a GIS automation pilot cost?"
+    a: >-
+      Automation pilots start from $3,000. The pilot proves the workflow on
+      a small slice before a larger program of $25,000+. Every engagement is
+      priced after review.
+  - q: "What tools do you use to automate GIS work?"
+    a: >-
+      Python + GeoPandas/QGIS/ArcGIS Pro, chosen around the agreed inputs
+      and output. The work is applied modeling and workflow automation, not
+      standalone machine learning.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 ## Start with the GIS task your team repeats
 
 Recurring location files, supplier deliveries, database imports and reporting cycles all need a clear input contract and a reliable output. Scope one process first, with an agreed owner and a measurable definition of success.
@@ -57,7 +75,7 @@ The audit produces a workflow outline, data-quality rules, a proposed pilot boun
 
 ## Inspect the QA evidence
 
-The [workflow QA sample — synthetic fixture](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/examples/gis-workflow-qa-synthetic-sample.md) shows accepted records, reason-coded rejects, input identity and reconciled counts. The [delivery checklist](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/planning/pipeline-source-qa-checklist.md) explains the source, quality and review evidence expected in a handoff. The full report below was computed by a standard-library-only Python script against a six-parcel GeoPackage built from Volusia County parcels, USFWS NWI wetlands, and FEMA NFHL flood zones (Turnbull Bay sample, accessed 2026-11-16); nothing in it is hand-typed.
+The [workflow QA sample](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/examples/gis-workflow-qa-synthetic-sample.md) shows accepted records, reason-coded rejects, input identity and reconciled counts. The [delivery checklist](https://github.com/ZQM-Computing/ZQM-Computing/blob/870e6138f47e71d2b23676dc0fae373c1f0e588f/docs/services/planning/pipeline-source-qa-checklist.md) explains the source, quality and review evidence expected in a handoff. The full report below was computed by a standard-library-only Python script against a six-parcel GeoPackage built from Volusia County parcels, USFWS NWI wetlands, and FEMA NFHL flood zones (Turnbull Bay sample, accessed 2026-11-16); nothing in it is hand-typed.
 
 ### QA report — computed checks
 
@@ -82,9 +100,34 @@ Reject reasons include duplicate identifiers, missing names, unusable geometry, 
 
 Input identity: SHA-256 `c6ec806a…1a2a4`. Tooling: Python 3.12 standard library only (`sqlite3` + WKB parsing plus the documented ear-clipping triangulation for real-geometry clipping); no geopandas/shapely needed to run it.
 
-Read the full rendered report: [qa_report.html](/computing/demonstrators/qa-report/qa_report.html) — a complete standalone document, inline styles, no external dependencies. Run it yourself: [qa_report.py](/computing/demonstrators/qa-report/qa_report.py) (download; it reads the GeoPackage above).
+Read the full rendered report: [qa_report.html](/computing/demonstrators/qa-report/qa_report) — a complete standalone document, inline styles, no external dependencies. Run it yourself: [qa_report.py](/computing/demonstrators/qa-report/qa_report.py) (download; it reads the GeoPackage above).
 
 These are computed checks against a public-data sample, not customer results or proof of a complete production integration. They demonstrate traceable checks, not a measured percentage improvement or labor saving.
+
+## Is your GIS work worth automating?
+
+<details>
+<summary>What GIS work is worth automating?</summary>
+
+If the same clicks happen every week, or across dozens of files, or for every project — automate it. If it is a one-off,
+do not.
+
+</details>
+
+<details>
+<summary>How much does a GIS automation pilot cost?</summary>
+
+Automation pilots start from $3,000. The pilot proves the workflow on a small slice before a larger program of $25,000+.
+Every engagement is priced after review.
+
+</details>
+
+<details>
+<summary>What tools do you use to automate GIS work?</summary>
+
+Python + GeoPandas/QGIS/ArcGIS Pro, chosen around the agreed inputs and output.
+
+</details>
 
 ## Scope, price and delivery decisions
 
@@ -101,10 +144,10 @@ Typical engagements, scoped and priced after review:
 - **Production package — typically $1,000–$1,500.** Subcontract GIS production: figures, QA, data prep.
 - **Automation pilot — from $3,000.** A working workflow, delivered and documented.
 - **Program — $25,000 and up, quoted by scope.** Multi-phase or large-area work.
-- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours $125/hr; unused hours expire monthly.
+- **Retainer — $1,000/month.** 10 reserved hours, priority turnaround, monthly reconciliation; additional hours are billed at the full project rate, including other project expenses; unused hours expire monthly.
 - **Focused task — from $250.** A single defined deliverable.
 
-Every engagement is scoped and priced after review. First reply within one business day. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a workflow audit brief](/computing/inquiry/#workflow-automation)
+Every engagement is scoped and priced after review. Response timing is confirmed after reviewing the inquiry. New engagements are being accepted; start dates are agreed in writing when the scope is set. Work begins with an agreed scope, a deposit and milestones; payment by check (payable to Alex Zelenski) or cash. [Send a workflow audit brief](/computing/inquiry/#workflow-automation)
 
 ## Choose tools around the target
 

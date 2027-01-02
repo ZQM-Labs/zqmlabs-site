@@ -1,7 +1,14 @@
-<aside class="waitlist-note" role="note" data-waitlist-status="paused">
-  <p><strong>Notification signup is currently paused.</strong> This planned game is not
-  available to play or book. Launch emails and event dates are not confirmed.
-  We are not collecting new signup addresses on this page.</p>
-  <p>For general questions, <a href="/contact/">contact ZQM Labs</a>.
-  The <a href="/games/hunt-for-wisps/play/?demo=1">free Wisp demo</a> remains available.</p>
-</aside>
+{{ $game := .Get "game" | default "snowflake-secret" }}
+{{ $source := .Get "source" | default "site" }}
+<!-- markdownlint-disable MD033 -->
+<form class="waitlist-form" data-game="{{ $game }}" data-source="{{ $source }}">
+  <fieldset>
+    <legend>Join the waitlist for the next edition. We will email you when it launches. One email per game; we do not sell, share, or add your address to unrelated lists.</legend>
+    <label for="waitlist-email-{{ $source }}">Your email</label>
+    <input type="email" id="waitlist-email-{{ $source }}" name="email" required maxlength="254" autocomplete="email">
+    <p class="waitlist-form-status" aria-live="polite"></p>
+    <button type="submit">Join the waitlist</button>
+  </fieldset>
+</form>
+<script src="/waitlist-form.js" defer></script>
+<!-- markdownlint-enable MD033 -->

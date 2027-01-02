@@ -13,6 +13,8 @@ faq:
     a: "A hosted location quest scales best: one flat fee covers the group, and teams play the same route in parallel. City template hunts and GPS hunts are built for small groups or solo players, and per-person pricing gets expensive fast at group size."
 ---
 
+**Paid kits are live** — use the [tiers page](/tiers/) to buy a kit.
+
 ![Illustrated quest map across a neighborhood and park, with routes, pins, and families on the trail](/img/games-evergreen.webp)
 
 ## Four formats, one idea

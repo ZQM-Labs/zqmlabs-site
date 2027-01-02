@@ -3,8 +3,26 @@ title: "Desktop Wetland Screening vs. Field Delineation"
 seo_title: "Desktop Wetland Screening vs. Delineation | ZQM Computing"
 description: "Understand mapped wetland indicators, source-coverage gaps and why preliminary desktop wetland GIS screening is not a field delineation or agency determination."
 breadcrumb_title: "Wetland screening limits"
+faq:
+  - q: "How much does a wetland screening cost?"
+    a: >-
+      A desktop screen is maps + databases only, drawing on sources such as
+      FEMA FIRMs, the National Wetlands Inventory, and soil surveys in
+      Florida. Small scoped tasks from $250 are the entry point, and typical
+      engagements run $1,000–$1,500. Every engagement is priced after review.
+  - q: "How long does a wetland delineation take?"
+    a: >-
+      A field delineation is a separate process done by appropriately
+      qualified personnel, and this page does not promise a timeline for it.
+      A desktop screening flags likely wetlands but does not prove them —
+      only a field delineation does.
+  - q: "Can a desktop screen replace a delineation for a permit?"
+    a: >-
+      No. Do not present a desktop screen as a substitute for a delineation
+      where a permit depends on it.
 ---
 
+<!-- markdownlint-disable MD013 MD033 -->
 A preliminary **desktop wetland screening** uses available maps and datasets to flag questions for follow-up. A **field wetland delineation** evaluates site conditions under applicable methods. A **formal jurisdictional or agency determination** is a distinct regulatory process. These activities should not be described interchangeably.
 
 ## What each stage can establish
@@ -40,3 +58,29 @@ For a clearly identified parcel or project boundary, a desktop GIS production sc
 **Do not infer “wetland-free,” “buildable,” “permittable” or “jurisdictionally cleared” from this desktop output.** ZQM Computing's preliminary screening service does not include field delineation, legal or engineering opinions, Phase I ESA or regulatory signoff.
 
 For consultant figure packages, see the [environmental permit map checklist](/computing/resources/environmental-permit-map-checklist/). To request a limited desktop review or map production, [discuss an environmental GIS task](/computing/inquiry/#map-production) and review the [service boundaries](/computing/services/environmental-screening/).
+
+## Questions about wetland screening costs and timelines
+
+<details>
+<summary>How much does a wetland screening cost?</summary>
+
+A desktop screen is maps + databases only, drawing on sources such as FEMA FIRMs, the National Wetlands Inventory,
+and soil surveys in Florida. Small scoped tasks from $250 are the entry point, and typical engagements run
+$1,000–$1,500. Every engagement is priced after review.
+
+</details>
+
+<details>
+<summary>How long does a wetland delineation take?</summary>
+
+A field delineation is a separate process done by appropriately qualified personnel, and this page does not promise a
+timeline for it. A desktop screening flags likely wetlands but does not prove them — only a field delineation does.
+
+</details>
+
+<details>
+<summary>Can a desktop screen replace a delineation for a permit?</summary>
+
+No. Do not present a desktop screen as a substitute for a delineation where a permit depends on it.
+
+</details>

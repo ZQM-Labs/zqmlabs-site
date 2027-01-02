@@ -74,20 +74,30 @@ test("all three Computing services exist without activating forms or checkout", 
   }
 });
 
-test("Computing inquiries remain brand-specific, form-plus-mailto and noncommittal", () => {
+test("Computing inquiries remain brand-specific and noncommittal, with the brief form wired to the store", () => {
   const file = path.join(root, "public/computing/inquiry/index.html");
   assert.ok(fs.existsSync(file), "Computing inquiry route missing");
   const page = fs.readFileSync(file, "utf8");
   assert.match(page, /ZQM Computing/);
   assert.match(page, /mailto:zqmcomputing@gmail.com/);
   assert.match(page, /booking, order confirmation/i);
-  // D2 form (step 3): the brief form posts to the PocketBase brief hook;
-  // mailto stays as the fallback. Checkout links are still forbidden.
+  // Brief form restored now that the briefs store exists (briefs collection
+  // live on Node-3, POST /api/lantern/brief routed by the Worker). The form
+  // submits in-page with no action attribute; email stays as the fallback.
+  // Note: Hugo --minify strips attribute quotes, so match id with or
+  // without quotes (built HTML renders <form id=brief-form>).
   assert.match(page, /<form\b[^>]*id="?brief-form"?/);
+  assert.doesNotMatch(page, /<form\b[^>]*\baction\s*=/);
   assert.match(page, /brief-form\.js/);
-  const script = path.join(root, "public/computing/brief-form.js");
-  assert.ok(fs.existsSync(script), "Brief form script missing");
-  assert.match(fs.readFileSync(script, "utf8"), /\/api\/lantern\/brief/);
+  assert.match(page, /brief-form-status/);
+  // Structured inquiries form: a second, separate form posting to
+  // POST /api/inquiries, returning a reference number. Same no-action rule
+  // (checked above for the whole page). The honeypot field is rendered
+  // hidden; the hook ignores an empty value and silently drops a filled one.
+  assert.match(page, /<form\b[^>]*id="?inquiry-form"?/);
+  assert.match(page, /inquiry-form\.js/);
+  assert.match(page, /inquiry-form-status/);
+  assert.match(page, /id="?inquiry-website"?/);
   assert.doesNotMatch(page, /checkout\.stripe\.com|buy\.stripe\.com/i);
   assert.match(page, /First reply within one business day/i);
   assert.ok(hasLink(page, "/labs/"));

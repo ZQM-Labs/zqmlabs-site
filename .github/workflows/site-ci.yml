@@ -11,10 +11,12 @@ permissions:
 
 jobs:
   validate:
+    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository }}
     runs-on: [self-hosted, Linux, X64, zqm-linux]
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "22"
       - name: Validate isolated Daily Geo Mystery prototype
@@ -24,6 +26,9 @@ jobs:
         with:
           hugo-version: "0.165.0"
           extended: true
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
       - name: Verify pinned production static restore safety (offline fixtures)
         run: python3 -m unittest discover -s tests -p 'test_restore_production_static.py' -v
       - name: Verify source inventory schema and historical comparison negative tests
@@ -31,7 +36,7 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_source_inventory_schema.py' -v
           node --test tests/review-public-release-delta.test.cjs
       - name: Sync canonical player into site bundle
-        run: bash scripts/sync-player.sh 739a8490c0c1ce5df5f8e6c8b5ce57033ccc7749
+        run: bash scripts/sync-player.sh edfb7764096875296f8952a71e655343602407f3
       - name: Run player regression checks against synchronized canonical source
         run: node scripts/test-player-source.cjs
       - name: Syntax-check player scripts

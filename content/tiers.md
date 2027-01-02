@@ -1,8 +1,25 @@
 ---
 title: "Scavenger Hunt Kits for Families, Communities & Teams — ZQM Labs"
 seo_title: "Scavenger Hunt Kits for Families, Communities & Teams — ZQM Labs"
-h1: "Wisp kit formats — purchase unavailable"
-description: "Review reference prices and formats for Wisp scavenger hunt kits. Paid checkout is currently unavailable; the free browser demo remains playable."
+h1: "Location quest hosting tiers — buy your kit"
+description: "Ready-made location quest kits for families, communities and office teams, any time of year: browser-based play, no app installation, and published one-time hosting tiers. Checkout is live."
+products:
+  - name: "Family Night"
+    price: 49
+    url: "https://buy.stripe.com/5kQ28talZ8rz2WKgk99bO05"
+    description: "One household; six-stop quest with printable signs, puzzles and hints."
+  - name: "Community"
+    price: 199
+    url: "https://buy.stripe.com/4gM6oJ51F37feFsgk99bO06"
+    description: "Neighborhoods, HOAs, PTAs and community groups; unlimited families."
+  - name: "Office Team"
+    price: 349
+    url: "https://buy.stripe.com/8x2fZj51FcHP0OCgk99bO07"
+    description: "Coworker team-building package for company teams and departments."
+  - name: "Office Event"
+    price: 499
+    url: "https://buy.stripe.com/bJe8wR2Tx5fn2WK0lb9bO08"
+    description: "Larger company or organization-wide event package."
 ---
 
 <!-- markdownlint-disable MD013 -->
@@ -11,39 +28,45 @@ Looking for a **ready-made scavenger hunt kit** rather than a scavenger hunt app
 
 [Try the free browser demo](/games/hunt-for-wisps/play/?demo=1) · [Compare scavenger hunt apps and kits](/compare/scavenger-hunt-apps/) · [Read the no-app hosting guide](/guides/host-your-first-scavenger-hunt/).
 
-These packages describe **Wisp’s Lost Lanterns**, the Halloween 2026 experience. They are not universal pricing for every ZQM Labs game; future titles may have different formats, access models, and prices.
+These packages host **Wisp’s Lost Lanterns** — ZQM Labs’ Halloween 2026 edition, now an evergreen location quest you can run in any season for your own event window. They are not universal pricing for every ZQM Labs game; future titles may have different formats, access models, and prices.
 
-**Paid kit checkout is currently unavailable.** The Stripe purchase links are inactive, and no new kit order or automatic delivery is being offered. The Halloween 2026 window (October 30–November 1) has ended. The amounts below are prior published reference prices, **not active offers**. [Contact the Lab](/contact/) to discuss possible future arrangements; the [free browser demo](/games/hunt-for-wisps/play/?demo=1) remains available.
+**Paid kit checkout is live.** Buy your kit below — a one-time flat fee for your event window. After checkout, your kit access details are emailed to you. The Halloween 2026 window ran October 30–November 1, 2026 and has ended; kits are now available for your own event window.
+
+## Waitlist for The Snowflake Secret
+
+The Snowflake Secret, a winter edition in development, is not on sale yet. Wisp's Lost Lanterns kits above are live now, and the free demo remains playable year-round. Join the Snowflake waitlist and we'll email you when that edition launches.
+
+{{< waitlist game="snowflake-secret" source="tiers" >}}
 
 ## Required game coordination
 
 **To organize or participate in a kit-based Wisp game, coordinate with [zqmcomputing@gmail.com](mailto:zqmcomputing@gmail.com?subject=Wisp%20Game%20Coordination).** One designated organizer may email on behalf of the whole group. Include the kit format, requested date and time (with time zone), city or proposed venue, approximate team/participant count, and any accessibility or support needs.
 
-ZQM Labs must confirm the event window, route/venue arrangements, delivery method and support availability **in writing before your group announces or begins the event**. A payment, when checkout becomes available, does not by itself reserve a date, approve a physical route, or guarantee onsite support. Do not email credit-card numbers or sensitive participant information.
+ZQM Labs must confirm the event window, route/venue arrangements, delivery method and support availability **in writing before your group announces or begins the event**. A payment does not by itself reserve a date, approve a physical route, or guarantee onsite support. Do not email credit-card numbers or sensitive participant information.
 
 The Great Pumpkin Roll and The Snowflake Secret remain **in development**. They are not included as separately playable editions in these offers.
 
 ![Team celebrating at the finish of an outdoor quest at golden hour](/img/tiers-evergreen.webp)
 
-## 🏠 Family Night — $49 prior reference
+## 🏠 Family Night — $49 flat
 
-A six-stop quest for one household, including printable signs, puzzles and hints. **Purchases are currently unavailable.** [Ask about future availability](/contact/).
+A six-stop quest for one household, including printable signs, puzzles and hints. [Buy Family Night](https://buy.stripe.com/5kQ28talZ8rz2WKgk99bO05). Your kit is usable as soon as checkout delivers it.
 
-The earlier code **FAMILY25** was a Halloween 2026 promotion and is no longer valid. **$49 is a prior listed price, not a current checkout offer.**
+The earlier code **FAMILY25** was a Halloween 2026 promotion and is no longer valid. Family Night is $49 at checkout.
 
-## 🏘️ Community — $199 prior reference
+## 🏘️ Community — $199 flat
 
-A neighborhood, HOA, PTA, church or community-group format for unlimited families during a future agreed event window. **Purchases are currently unavailable.** [Ask about future availability](/contact/).
+A neighborhood, HOA, PTA, church or community-group format for unlimited families during your event window. [Buy Community](https://buy.stripe.com/4gM6oJ51F37feFsgk99bO06). Your kit is usable as soon as checkout delivers it.
 
 The prior fundraiser split was an illustration, not a current offer or payout commitment. Any fundraiser arrangement needs written scope and terms before promotion.
 
-## 🏢 Office Team — $349 prior reference
+## 🏢 Office Team — $349 flat
 
-**Office scavenger hunt kit for team building.** A prospective team-building format for coworkers. **Purchases are currently unavailable.** [Ask about future availability](/contact/) and confirm group size, mechanics, and terms before announcing an event.
+**Office scavenger hunt kit for team building.** A team-building format for coworkers. [Buy Office Team](https://buy.stripe.com/8x2fZj51FcHP0OCgk99bO07). Confirm group size, mechanics, and availability with the Lab before announcing an event.
 
-## 🎪 Office Event — $499 prior reference
+## 🎪 Office Event — $499 flat
 
-**Team-building scavenger hunt for a larger workplace group.** A prospective format for a larger company or organization-wide event. **Purchases are currently unavailable.** [Ask about future availability](/contact/) and confirm group size, mechanics, and terms before announcing an event.
+**Team-building scavenger hunt for a larger workplace group.** A package for a larger company or organization-wide event. [Buy Office Event](https://buy.stripe.com/bJe8wR2Tx5fn2WK0lb9bO08). Confirm group size, mechanics, and availability with the Lab before announcing an event.
 
 ## 🧭 Youth Groups and 🎉 Form-Your-Own
 
@@ -51,7 +74,7 @@ The prior fundraiser split was an illustration, not a current offer or payout co
 
 ## Before arranging your event
 
-- **Checkout is unavailable.** No new paid-kit purchase or automatic entitlement is being offered. Contact the Lab about future dates and terms.
+- **Checkout is live.** Buy your kit above; your kit access details are emailed to you after checkout.
 - **Refunds for non-delivery.** Orders that cannot be fulfilled are eligible for refund; applicable law and agreed terms control other refund or reschedule requests.
 - **Kit access follows the event window.** Kit access expires after the event window agreed with the Lab (October 30–November 1, 2026 was the Halloween 2026 window). Coordinate with the Lab on current availability before announcing an event.
 
